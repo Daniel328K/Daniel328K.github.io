@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Daniel Ma 的个人主页，记录学业、工作与兴趣。"
+    />
+    <title>Daniel Ma · 个人主页</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="home-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="返回主页">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-copy">
+          <strong>Daniel Ma</strong>
+          <small>Personal Space</small>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="主导航">
+        <a class="nav-link is-active" href="index.html" aria-current="page">
+          <span class="nav-index">01</span>
+          <span>主页</span>
+        </a>
+        <a class="nav-link" href="travel.html">
+          <span class="nav-index">02</span>
+          <span>旅行</span>
+        </a>
+      </nav>
+
+      <div class="header-note" aria-hidden="true">
+        <span class="status-dot"></span>
+        <span>Keep curious</span>
+      </div>
+    </header>
+
+    <main class="home-layout">
+      <aside class="profile-panel" aria-label="个人简介">
+        <div class="profile-top">
+          <div class="avatar-wrap">
+            <img
+              src="assets/avatar.svg"
+              alt="Daniel Ma 的头像"
+              class="avatar"
+              width="160"
+              height="160"
+            />
+            <span class="avatar-status" title="目前状态"></span>
+          </div>
+
+          <p class="eyebrow light">HELLO, WORLD</p>
+          <h1>Daniel Ma</h1>
+          <p class="profile-tagline">
+            在学习、工作与生活之间，持续记录，也持续向前。
+          </p>
+        </div>
+
+        <dl class="profile-facts">
+          <div class="fact-item">
+            <dt>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3.5 8.5 12 4l8.5 4.5L12 13 3.5 8.5Z" />
+                <path d="M6.5 10.5v5.2c1.6 1.6 3.6 2.4 5.5 2.4s3.9-.8 5.5-2.4v-5.2" />
+                <path d="M20.5 8.5v6" />
+              </svg>
+              学习 / 工作单位
+            </dt>
+            <dd>单位或学校名称<small>这里填写你的单位 / 学校</small></dd>
+          </div>
+
+          <div class="fact-item">
+            <dt>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3.5" y="7" width="17" height="12.5" rx="2.5" />
+                <path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3.5 12h17" />
+                <path d="M10 12v2h4v-2" />
+              </svg>
+              当前岗位
+            </dt>
+            <dd>岗位名称<small>这里填写你的岗位 / 身份</small></dd>
+          </div>
+
+          <div class="fact-item">
+            <dt>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5.5" width="18" height="13" rx="2.5" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
+              联系邮件
+            </dt>
+            <dd>
+              <a href="mailto:1250105066@qq.com">1250105066@qq.com</a>
+              <small>点击即可发送邮件</small>
+            </dd>
+          </div>
+        </dl>
+
+        <div class="profile-footer">
+          <span>© <span id="current-year">2026</span> Daniel Ma</span>
+          <span class="footer-line"></span>
+          <span>Built with care</span>
+        </div>
+      </aside>
+
+      <section class="content-scroll" aria-label="个人信息" tabindex="0">
+        <div class="content-inner">
+          <section class="intro-section reveal">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>很高兴认识你，<br />我是 Daniel Ma。</h2>
+              </div>
+              <span class="section-number">01</span>
+            </div>
+            <div class="intro-copy">
+              <p>
+                我关注技术如何把想法变成真实、好用的东西，也喜欢在学习与实践中不断拓宽自己的边界。
+                这里是我的个人空间，用来整理经历、兴趣和正在发生的事情。
+              </p>
+              <div class="quick-tags" aria-label="关键词">
+                <span>持续学习</span>
+                <span>保持好奇</span>
+                <span>热爱生活</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="info-section reveal" aria-labelledby="education-title">
+            <div class="section-title-row">
+              <div>
+                <p class="eyebrow">EDUCATION</p>
+                <h2 id="education-title">学业情况</h2>
+              </div>
+              <span class="section-number">02</span>
+            </div>
+
+            <div class="timeline-card">
+              <div class="timeline-item">
+                <div class="timeline-date">
+                  <span>2022</span>
+                  <i></i>
+                  <span>至今</span>
+                </div>
+                <div class="timeline-content">
+                  <span class="item-badge">当前阶段</span>
+                  <h3>学校名称 · 专业名称</h3>
+                  <p>
+                    在这里填写你的学历阶段、研究方向或主修课程。可以记录最重要的一段学习经历与收获。
+                  </p>
+                  <div class="meta-row">
+                    <span>学历 / 学位</span>
+                    <span>研究方向</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">
+                  <span>2019</span>
+                  <i></i>
+                  <span>2022</span>
+                </div>
+                <div class="timeline-content">
+                  <h3>学校名称 · 专业名称</h3>
+                  <p>
+                    填写上一阶段的学习经历，可以补充课程、项目、竞赛或让你印象深刻的一次成长。
+                  </p>
+                  <div class="meta-row">
+                    <span>学历 / 学位</span>
+                    <span>相关方向</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="info-section reveal" aria-labelledby="work-title">
+            <div class="section-title-row">
+              <div>
+                <p class="eyebrow">EXPERIENCE</p>
+                <h2 id="work-title">岗位情况</h2>
+              </div>
+              <span class="section-number">03</span>
+            </div>
+
+            <div class="experience-grid">
+              <article class="experience-card featured">
+                <div class="card-top">
+                  <span class="item-badge warm">目前</span>
+                  <span class="card-period">2024 — 至今</span>
+                </div>
+                <h3>岗位名称</h3>
+                <p class="company">工作单位名称 · 所在城市</p>
+                <p>
+                  简要描述你的工作职责、参与的项目，以及你在这个岗位上持续创造的价值。
+                </p>
+                <div class="card-tags">
+                  <span>核心职责</span>
+                  <span>项目协作</span>
+                  <span>专业能力</span>
+                </div>
+              </article>
+
+              <article class="experience-card">
+                <div class="card-top">
+                  <span class="item-badge muted">经历</span>
+                  <span class="card-period">2022 — 2024</span>
+                </div>
+                <h3>岗位 / 项目名称</h3>
+                <p class="company">单位或团队名称 · 所在城市</p>
+                <p>
+                  记录一段重要经历。建议用两三句话说明你负责什么、完成什么，以及留下了什么结果。
+                </p>
+                <div class="card-tags">
+                  <span>经历概述</span>
+                  <span>成果亮点</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="info-section reveal" aria-labelledby="interests-title">
+            <div class="section-title-row">
+              <div>
+                <p class="eyebrow">FOR FUN</p>
+                <h2 id="interests-title">兴趣爱好</h2>
+              </div>
+              <span class="section-number">04</span>
+            </div>
+
+            <div class="interest-grid">
+              <article class="interest-card">
+                <div class="interest-icon icon-orange" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 20.5S4 15.3 4 9.3A4.3 4.3 0 0 1 12 6.8a4.3 4.3 0 0 1 8 2.5c0 6-8 11.2-8 11.2Z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>运动与户外</h3>
+                  <p>把脚步放进风里，换一个角度看城市，也让自己保持能量。</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon icon-green" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 5.5h6a2.5 2.5 0 0 1 2 1.2 2.5 2.5 0 0 1 2-1.2h6v13h-6a2.5 2.5 0 0 0-2 1.2 2.5 2.5 0 0 0-2-1.2H4v-13Z" />
+                    <path d="M12 6.7v13" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>阅读与思考</h3>
+                  <p>在书里遇见不同的视角，把零散的问题慢慢整理成自己的答案。</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon icon-blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <rect x="3.5" y="5" width="17" height="13" rx="2.5" />
+                    <circle cx="12" cy="11.5" r="3.2" />
+                    <path d="M8 5.5 9.2 4h5.6L16 5.5" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>摄影与记录</h3>
+                  <p>收集日落、街道和偶然出现的瞬间，让普通的日子有迹可循。</p>
+                </div>
+              </article>
+
+              <article class="interest-card">
+                <div class="interest-icon icon-yellow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M8.5 14.5 5 18v-7.2a7 7 0 1 1 10.8 5.8l-4 3.4H8.5Z" />
+                    <path d="M9 10.5h6M12 7.5v6" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>探索与尝试</h3>
+                  <p>对新工具、新地方和新体验保持好奇，在尝试中认识更大的世界。</p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="info-section closing-section reveal" aria-labelledby="currently-title">
+            <div class="closing-card">
+              <div>
+                <p class="eyebrow light">CURRENTLY</p>
+                <h2 id="currently-title">此刻，正在认真生活。</h2>
+              </div>
+              <p>
+                正在学习新的知识，也在把手边的事情一件件做好。如果你对经历、合作或某个共同话题感兴趣，欢迎写信给我。
+              </p>
+              <a class="email-button" href="mailto:1250105066@qq.com">
+                <span>发一封邮件</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
