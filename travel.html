@@ -1,22 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Daniel Ma 的个人旅行地图——用 3D 交互式地球仪记录去过的地方与旅途故事。"
+      content="Daniel Ma's travel atlas: an interactive 3D globe for exploring visited countries, cities, photos, and travel notes."
     />
-    <title>Daniel Ma · Travel</title>
+    <title>Daniel Ma | Travel</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="travel.css" />
+    <script>
+      // Independent failsafe: even if a script fails before travel.js runs,
+      // the loading overlay must never remain on screen forever.
+      window.__travelStartupTimer = window.setTimeout(function () {
+        var loading = document.getElementById("globe-loading");
+        var fallback = document.getElementById("globe-fallback");
+        var message = document.getElementById("globe-fallback-message");
+        var experience = document.getElementById("travel-experience");
+        if (loading && !loading.classList.contains("is-hidden") && fallback) {
+          loading.classList.add("is-hidden");
+          fallback.hidden = false;
+          if (message) {
+            message.textContent =
+              "The globe took too long to start. Please check your connection and try again.";
+          }
+          if (experience) {
+            experience.setAttribute("aria-busy", "false");
+          }
+        }
+      }, 40000);
+    </script>
     <script src="assets/vendor/globe.gl.min.js" defer></script>
     <script src="travel.js" defer></script>
   </head>
   <body class="travel-page">
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="返回主页">
+      <a class="brand" href="index.html" aria-label="Back to home">
         <span class="brand-mark" aria-hidden="true">D</span>
         <span class="brand-copy">
           <strong>Daniel Ma</strong>
@@ -24,14 +45,14 @@
         </span>
       </a>
 
-      <nav class="top-nav" aria-label="主导航">
+      <nav class="top-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html">
           <span class="nav-index">01</span>
-          <span>主页</span>
+          <span>Home</span>
         </a>
         <a class="nav-link is-active" href="travel.html" aria-current="page">
           <span class="nav-index">02</span>
-          <span>旅行</span>
+          <span>Travel</span>
         </a>
       </nav>
 
@@ -45,14 +66,14 @@
       <section
         id="travel-experience"
         class="travel-experience"
-        aria-label="3D 交互式旅行地球仪"
+        aria-label="Interactive 3D travel globe"
         aria-busy="true"
       >
         <div class="travel-cosmos" aria-hidden="true"></div>
         <div class="travel-aurora" aria-hidden="true"></div>
 
         <header class="travel-hero-copy">
-          <p class="travel-eyebrow">TRAVEL ATLAS · 02</p>
+          <p class="travel-eyebrow">TRAVEL ATLAS / 02</p>
           <h1>Places that<br /><em>stay with us.</em></h1>
           <p class="travel-hero-copy__body">
             A living map of journeys taken, cities found, and stories still
@@ -65,14 +86,14 @@
           class="globe-viewport"
           tabindex="0"
           role="application"
-          aria-label="可拖动和缩放的三维地球。拖动旋转，滚轮缩放，点击国家查看旅行记录。"
+          aria-label="Interactive 3D globe. Drag to rotate, scroll or pinch to zoom, and select a country to view its travel journal."
         >
           <div id="globe-container" class="globe-container"></div>
         </div>
 
         <div class="globe-vignette" aria-hidden="true"></div>
 
-        <div class="travel-legend" aria-label="地图图例">
+        <div class="travel-legend" aria-label="Map legend">
           <span class="travel-legend__title">MAP KEY</span>
           <span class="legend-item">
             <i class="legend-swatch legend-swatch--visited"></i>
@@ -109,14 +130,14 @@
           </dl>
         </aside>
 
-        <div class="travel-controls" aria-label="地球仪控制">
+        <div class="travel-controls" aria-label="Globe controls">
           <button
             id="rotation-toggle"
             class="globe-control"
             type="button"
-            aria-label="暂停自动旋转"
+            aria-label="Pause automatic rotation"
             aria-pressed="true"
-            title="暂停自动旋转"
+            title="Pause automatic rotation"
           >
             <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M8.5 6.5v11M15.5 6.5v11" />
@@ -129,8 +150,8 @@
             id="reset-view"
             class="globe-control"
             type="button"
-            aria-label="重置地球视角"
-            title="重置视角"
+            aria-label="Reset globe view"
+            title="Reset view"
           >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M19 8.5V4m0 0h-4.5M19 4l-3.3 3.3A7 7 0 1 0 19 12" />
@@ -142,7 +163,7 @@
           <svg viewBox="0 0 24 24">
             <path d="M8.5 11V7.5a1.5 1.5 0 0 1 3 0V10m0-4.5a1.5 1.5 0 0 1 3 0V10m0-3a1.5 1.5 0 0 1 3 0v4m0-2a1.5 1.5 0 0 1 3 0v4.5c0 4.2-2.8 7-7 7h-1.2c-2.1 0-3.4-.7-4.7-2.2L4 14.2a1.6 1.6 0 0 1 2.4-2.1l2.1 2.1" />
           </svg>
-          <span>Drag to explore · Scroll to zoom</span>
+          <span>Drag to explore / Scroll to zoom</span>
         </div>
 
         <div
@@ -152,13 +173,13 @@
           aria-live="polite"
         >
           <span class="globe-loading__orbit" aria-hidden="true"><i></i></span>
-          <span>Assembling your world…</span>
+          <span id="globe-loading-label">Assembling your world...</span>
         </div>
 
         <div id="data-notice" class="data-notice" role="status" hidden></div>
 
         <div id="globe-fallback" class="globe-fallback" hidden>
-          <span class="globe-fallback__mark" aria-hidden="true">◎</span>
+          <span class="globe-fallback__mark" aria-hidden="true">O</span>
           <h2>The globe could not be loaded</h2>
           <p id="globe-fallback-message">
             Check your network connection and try loading the page again.
@@ -171,7 +192,7 @@
         id="drawer-scrim"
         class="drawer-scrim"
         type="button"
-        aria-label="关闭国家详情"
+        aria-label="Close country details"
         tabindex="-1"
         hidden
       ></button>
@@ -185,14 +206,14 @@
       >
         <header class="travel-drawer__bar">
           <div class="drawer-bar__meta">
-            <span id="drawer-country-code">—</span>
+            <span id="drawer-country-code">--</span>
             <span id="drawer-status-label">COUNTRY PROFILE</span>
           </div>
           <button
             id="drawer-close"
             class="drawer-close"
             type="button"
-            aria-label="关闭详情面板"
+            aria-label="Close details panel"
           >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="m6.5 6.5 11 11m0-11-11 11" />
@@ -202,12 +223,12 @@
         <div id="drawer-content" class="travel-drawer__content"></div>
       </aside>
 
-      <dialog id="photo-lightbox" class="photo-lightbox" aria-label="旅行照片浏览">
+      <dialog id="photo-lightbox" class="photo-lightbox" aria-label="Travel photo viewer">
         <button
           id="lightbox-close"
           class="lightbox-close"
           type="button"
-          aria-label="关闭照片"
+          aria-label="Close photo"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m6.5 6.5 11 11m0-11-11 11" />
@@ -217,7 +238,7 @@
           id="lightbox-prev"
           class="lightbox-nav lightbox-nav--prev"
           type="button"
-          aria-label="上一张照片"
+          aria-label="Previous photo"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m14.5 6-6 6 6 6" />
@@ -239,7 +260,7 @@
           id="lightbox-next"
           class="lightbox-nav lightbox-nav--next"
           type="button"
-          aria-label="下一张照片"
+          aria-label="Next photo"
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="m9.5 6 6 6-6 6" />

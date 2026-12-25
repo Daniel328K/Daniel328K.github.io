@@ -1,23 +1,4873 @@
 {
-  "schemaVersion": 1,
-  "countries": [],
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25",
+  "countries": [
+    {
+      "countryCode": "AL",
+      "countryNameEn": "Albania",
+      "countryNameZh": "阿尔巴尼亚",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "tirana",
+          "name": "Tirana",
+          "nameZh": "地拉那",
+          "lat": 41.317211,
+          "lng": 19.817076,
+          "visitDate": "2025-02-12",
+          "firstVisit": "2025-02-12",
+          "lastVisit": "2025-02-13",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-163608-B6079D1E.jpg",
+              "takenAt": "2025-02-12T16:36:08",
+              "caption": "Feb 12, 2025 · 16:36",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.41685,
+              "lng": 19.700122
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-175727-B10BE37E.jpg",
+              "takenAt": "2025-02-12T17:57:27",
+              "caption": "Feb 12, 2025 · 17:57",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.317095,
+              "lng": 19.817289
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-182601-EF4C2C0D.jpg",
+              "takenAt": "2025-02-12T18:26:01",
+              "caption": "Feb 12, 2025 · 18:26",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.316889,
+              "lng": 19.816725
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-192349-9E084C94.jpg",
+              "takenAt": "2025-02-12T19:23:49",
+              "caption": "Feb 12, 2025 · 19:23",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.317353,
+              "lng": 19.816817
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-192450-301D9AF8.jpg",
+              "takenAt": "2025-02-12T19:24:50",
+              "caption": "Feb 12, 2025 · 19:24",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.317325,
+              "lng": 19.817047
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250212-192711-A830826C.jpg",
+              "takenAt": "2025-02-12T19:27:11",
+              "caption": "Feb 12, 2025 · 19:27",
+              "alt": "Tirana travel photo, Feb 12, 2025",
+              "lat": 41.316731,
+              "lng": 19.817358
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-070849-CCDB7975.jpg",
+              "takenAt": "2025-02-13T07:08:49",
+              "caption": "Feb 13, 2025 · 07:08",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317272,
+              "lng": 19.80037
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-073051-7B263A40.jpg",
+              "takenAt": "2025-02-13T07:30:51",
+              "caption": "Feb 13, 2025 · 07:30",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317197,
+              "lng": 19.800542
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-074410-06127D9A.jpg",
+              "takenAt": "2025-02-13T07:44:10",
+              "caption": "Feb 13, 2025 · 07:44",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317347,
+              "lng": 19.817222
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-074642-7E701781.jpg",
+              "takenAt": "2025-02-13T07:46:42",
+              "caption": "Feb 13, 2025 · 07:46",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317225,
+              "lng": 19.817106
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-075540-0C8F640D.jpg",
+              "takenAt": "2025-02-13T07:55:40",
+              "caption": "Feb 13, 2025 · 07:55",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317117,
+              "lng": 19.817156
+            },
+            {
+              "src": "assets/travel/photos/al/tirana/20250213-075545-A5473B4D.jpg",
+              "takenAt": "2025-02-13T07:55:45",
+              "caption": "Feb 13, 2025 · 07:55",
+              "alt": "Tirana travel photo, Feb 13, 2025",
+              "lat": 41.317164,
+              "lng": 19.817183
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-12",
+      "visitDates": [
+        "2025-02-12",
+        "2025-02-13"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-12",
+          "endDate": "2025-02-13",
+          "cities": [
+            "Tirana"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "AT",
+      "countryNameEn": "Austria",
+      "countryNameZh": "奥地利",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "vienna",
+          "name": "Vienna",
+          "nameZh": "维也纳",
+          "lat": 48.200222,
+          "lng": 16.366936,
+          "visitDate": "2024-09-25",
+          "firstVisit": "2024-09-25",
+          "lastVisit": "2024-09-26",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-140255-4EAB171E.jpg",
+              "takenAt": "2024-09-25T14:02:55",
+              "caption": "Sep 25, 2024 · 14:02",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200222,
+              "lng": 16.366936
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-143612-4B471870.jpg",
+              "takenAt": "2024-09-25T14:36:12",
+              "caption": "Sep 25, 2024 · 14:36",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200214,
+              "lng": 16.366864
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-144012-7E2FA504.jpg",
+              "takenAt": "2024-09-25T14:40:12",
+              "caption": "Sep 25, 2024 · 14:40",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.20022,
+              "lng": 16.366972
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-144654-9D1E0797.jpg",
+              "takenAt": "2024-09-25T14:46:54",
+              "caption": "Sep 25, 2024 · 14:46",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200697,
+              "lng": 16.366706
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-155149-1534B3FE.jpg",
+              "takenAt": "2024-09-25T15:51:49",
+              "caption": "Sep 25, 2024 · 15:51",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200464,
+              "lng": 16.350406
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-174758-22FECB21.jpg",
+              "takenAt": "2024-09-25T17:47:58",
+              "caption": "Sep 25, 2024 · 17:47",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200528,
+              "lng": 16.367103
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240925-182511-78A54121.jpg",
+              "takenAt": "2024-09-25T18:25:11",
+              "caption": "Sep 25, 2024 · 18:25",
+              "alt": "Vienna travel photo, Sep 25, 2024",
+              "lat": 48.200258,
+              "lng": 16.366958
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240926-062734-B697BB53.jpg",
+              "takenAt": "2024-09-26T06:27:34",
+              "caption": "Sep 26, 2024 · 06:27",
+              "alt": "Vienna travel photo, Sep 26, 2024",
+              "lat": 48.183778,
+              "lng": 16.333406
+            },
+            {
+              "src": "assets/travel/photos/at/vienna/20240926-072247-BB984D32.jpg",
+              "takenAt": "2024-09-26T07:22:47",
+              "caption": "Sep 26, 2024 · 07:22",
+              "alt": "Vienna travel photo, Sep 26, 2024",
+              "lat": 48.183889,
+              "lng": 16.40017
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-09-25",
+      "visitDates": [
+        "2024-09-25",
+        "2024-09-26"
+      ],
+      "visits": [
+        {
+          "date": "2024-09-25",
+          "endDate": "2024-09-26",
+          "cities": [
+            "Vienna"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "BE",
+      "countryNameEn": "Belgium",
+      "countryNameZh": "比利时",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "brussels",
+          "name": "Brussels",
+          "nameZh": "布鲁塞尔",
+          "lat": 50.833776,
+          "lng": 4.342016,
+          "visitDate": "2025-02-13",
+          "firstVisit": "2025-02-13",
+          "lastVisit": "2025-02-13",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/be/brussels/20250213-161443-A246FFF7.jpg",
+              "takenAt": "2025-02-13T16:14:43",
+              "caption": "Feb 13, 2025 · 16:14",
+              "alt": "Brussels travel photo, Feb 13, 2025",
+              "lat": 50.833881,
+              "lng": 4.367286
+            },
+            {
+              "src": "assets/travel/photos/be/brussels/20250213-171232-78809B95.jpg",
+              "takenAt": "2025-02-13T17:12:32",
+              "caption": "Feb 13, 2025 · 17:12",
+              "alt": "Brussels travel photo, Feb 13, 2025",
+              "lat": 50.833631,
+              "lng": 4.333511
+            },
+            {
+              "src": "assets/travel/photos/be/brussels/20250213-171414-A768969A.jpg",
+              "takenAt": "2025-02-13T17:14:14",
+              "caption": "Feb 13, 2025 · 17:14",
+              "alt": "Brussels travel photo, Feb 13, 2025",
+              "lat": 50.83367,
+              "lng": 4.333989
+            },
+            {
+              "src": "assets/travel/photos/be/brussels/20250213-181215-C912E803.jpg",
+              "takenAt": "2025-02-13T18:12:15",
+              "caption": "Feb 13, 2025 · 18:12",
+              "alt": "Brussels travel photo, Feb 13, 2025",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/be/brussels/20250213-201555-D166EEFD.jpg",
+              "takenAt": "2025-02-13T20:15:55",
+              "caption": "Feb 13, 2025 · 20:15",
+              "alt": "Brussels travel photo, Feb 13, 2025",
+              "lat": 50.833986,
+              "lng": 4.350042
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-13",
+      "visitDates": [
+        "2025-02-13"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-13",
+          "endDate": "2025-02-13",
+          "cities": [
+            "Brussels"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "KH",
+      "countryNameEn": "Cambodia",
+      "countryNameZh": "柬埔寨",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "siem-reap",
+          "name": "Siem Reap",
+          "nameZh": "暹粒",
+          "lat": 13.433492,
+          "lng": 103.850469,
+          "visitDate": "2026-10-05",
+          "firstVisit": "2026-10-05",
+          "lastVisit": "2026-10-06",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261005-201130-87842334.jpg",
+              "takenAt": "2026-10-05T20:11:30",
+              "caption": "Oct 5, 2026 · 20:11",
+              "alt": "Siem Reap travel photo, Oct 5, 2026",
+              "lat": 13.350353,
+              "lng": 103.85025
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-084212-EE8A8E23.jpg",
+              "takenAt": "2026-10-06T08:42:12",
+              "caption": "Oct 6, 2026 · 08:42",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.40027,
+              "lng": 103.850145
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-091057-00D6331A.jpg",
+              "takenAt": "2026-10-06T09:10:57",
+              "caption": "Oct 6, 2026 · 09:10",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.400581,
+              "lng": 103.867103
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-114228-658FE9C6.jpg",
+              "takenAt": "2026-10-06T11:42:28",
+              "caption": "Oct 6, 2026 · 11:42",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.417253,
+              "lng": 103.850375
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-120125-534DDB81.jpg",
+              "takenAt": "2026-10-06T12:01:25",
+              "caption": "Oct 6, 2026 · 12:01",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433497,
+              "lng": 103.850245
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-120205-92FFF89E.jpg",
+              "takenAt": "2026-10-06T12:02:05",
+              "caption": "Oct 6, 2026 · 12:02",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433506,
+              "lng": 103.850222
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-124233-C86ABF88.jpg",
+              "takenAt": "2026-10-06T12:42:33",
+              "caption": "Oct 6, 2026 · 12:42",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433631,
+              "lng": 103.850311
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-125733-5267DAFD.jpg",
+              "takenAt": "2026-10-06T12:57:33",
+              "caption": "Oct 6, 2026 · 12:57",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.43392,
+              "lng": 103.850414
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-130831-4348B5BF.jpg",
+              "takenAt": "2026-10-06T13:08:31",
+              "caption": "Oct 6, 2026 · 13:08",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433864,
+              "lng": 103.850522
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-131323-434F2947.jpg",
+              "takenAt": "2026-10-06T13:13:23",
+              "caption": "Oct 6, 2026 · 13:13",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433492,
+              "lng": 103.850383
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-140511-8C68FCC3.jpg",
+              "takenAt": "2026-10-06T14:05:11",
+              "caption": "Oct 6, 2026 · 14:05",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.450428,
+              "lng": 103.866944
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-142009-96C2BFE5.jpg",
+              "takenAt": "2026-10-06T14:20:09",
+              "caption": "Oct 6, 2026 · 14:20",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.450109,
+              "lng": 103.867358
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-160109-24D18F87.jpg",
+              "takenAt": "2026-10-06T16:01:09",
+              "caption": "Oct 6, 2026 · 16:01",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433936,
+              "lng": 103.883464
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-161518-39C19CC1.jpg",
+              "takenAt": "2026-10-06T16:15:18",
+              "caption": "Oct 6, 2026 · 16:15",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433694,
+              "lng": 103.884022
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-162344-4612713D.jpg",
+              "takenAt": "2026-10-06T16:23:44",
+              "caption": "Oct 6, 2026 · 16:23",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433467,
+              "lng": 103.883639
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-162537-8C2BB638.jpg",
+              "takenAt": "2026-10-06T16:25:37",
+              "caption": "Oct 6, 2026 · 16:25",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433481,
+              "lng": 103.883992
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-162845-24B881A6.jpg",
+              "takenAt": "2026-10-06T16:28:45",
+              "caption": "Oct 6, 2026 · 16:28",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.433472,
+              "lng": 103.883925
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-172029-B0F47C38.jpg",
+              "takenAt": "2026-10-06T17:20:29",
+              "caption": "Oct 6, 2026 · 17:20",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.350453,
+              "lng": 103.850008
+            },
+            {
+              "src": "assets/travel/photos/kh/siem-reap/20261006-223603-F402FD9A.jpg",
+              "takenAt": "2026-10-06T22:36:03",
+              "caption": "Oct 6, 2026 · 22:36",
+              "alt": "Siem Reap travel photo, Oct 6, 2026",
+              "lat": 13.350564,
+              "lng": 103.850469
+            }
+          ]
+        },
+        {
+          "id": "phnom-penh",
+          "name": "Phnom Penh",
+          "nameZh": "金边",
+          "lat": 11.533925,
+          "lng": 104.916947,
+          "visitDate": "2026-10-07",
+          "firstVisit": "2026-10-07",
+          "lastVisit": "2026-10-07",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-072656-7C435184.jpg",
+              "takenAt": "2026-10-07T07:26:56",
+              "caption": "Oct 7, 2026 · 07:26",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.550034,
+              "lng": 104.917097
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-074142-6332B1F8.jpg",
+              "takenAt": "2026-10-07T07:41:42",
+              "caption": "Oct 7, 2026 · 07:41",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.550336,
+              "lng": 104.917097
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-085804-7DB9167F.jpg",
+              "takenAt": "2026-10-07T08:58:04",
+              "caption": "Oct 7, 2026 · 08:58",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.533925,
+              "lng": 104.916869
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-090953-23C0B478.jpg",
+              "takenAt": "2026-10-07T09:09:53",
+              "caption": "Oct 7, 2026 · 09:09",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.533645,
+              "lng": 104.916753
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-101243-8E01B7A4.jpg",
+              "takenAt": "2026-10-07T10:12:43",
+              "caption": "Oct 7, 2026 · 10:12",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.534003,
+              "lng": 104.9168
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-101730-24A026F0.jpg",
+              "takenAt": "2026-10-07T10:17:30",
+              "caption": "Oct 7, 2026 · 10:17",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.533397,
+              "lng": 104.916983
+            },
+            {
+              "src": "assets/travel/photos/kh/phnom-penh/20261007-173446-66F8CDB2.jpg",
+              "takenAt": "2026-10-07T17:34:46",
+              "caption": "Oct 7, 2026 · 17:34",
+              "alt": "Phnom Penh travel photo, Oct 7, 2026",
+              "lat": 11.433603,
+              "lng": 104.916947
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "notes": "",
+      "visitDate": "2026-10-05",
+      "visitDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07"
+      ],
+      "visits": [
+        {
+          "date": "2026-10-05",
+          "endDate": "2026-10-07",
+          "cities": [
+            "Siem Reap",
+            "Phnom Penh"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "countryCode": "FR",
+      "countryNameEn": "France",
+      "countryNameZh": "法国",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "paris",
+          "name": "Paris",
+          "nameZh": "巴黎",
+          "lat": 48.850314,
+          "lng": 2.300253,
+          "visitDate": "2024-10-31",
+          "firstVisit": "2024-10-31",
+          "lastVisit": "2024-11-01",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-125403-F9726BC2.jpg",
+              "takenAt": "2024-10-31T12:54:03",
+              "caption": "Oct 31, 2024 · 12:54",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850356,
+              "lng": 2.283517
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-141340-1CF3C661.jpg",
+              "takenAt": "2024-10-31T14:13:40",
+              "caption": "Oct 31, 2024 · 14:13",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850622,
+              "lng": 2.300461
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-141922-F660A480.jpg",
+              "takenAt": "2024-10-31T14:19:22",
+              "caption": "Oct 31, 2024 · 14:19",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850703,
+              "lng": 2.300464
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-150241-452AAA2C.jpg",
+              "takenAt": "2024-10-31T15:02:41",
+              "caption": "Oct 31, 2024 · 15:02",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850228,
+              "lng": 2.300275
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-152433-92CF4285.jpg",
+              "takenAt": "2024-10-31T15:24:33",
+              "caption": "Oct 31, 2024 · 15:24",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850253,
+              "lng": 2.300031
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-170909-2DC2DE2B.jpg",
+              "takenAt": "2024-10-31T17:09:09",
+              "caption": "Oct 31, 2024 · 17:09",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850189,
+              "lng": 2.31712
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-191812-2985EC01.jpg",
+              "takenAt": "2024-10-31T19:18:12",
+              "caption": "Oct 31, 2024 · 19:18",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.833853,
+              "lng": 2.300231
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241031-202810-29D4AA74.jpg",
+              "takenAt": "2024-10-31T20:28:10",
+              "caption": "Oct 31, 2024 · 20:28",
+              "alt": "Paris travel photo, Oct 31, 2024",
+              "lat": 48.850683,
+              "lng": 2.283406
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241101-113730-7F926178.jpg",
+              "takenAt": "2024-11-01T11:37:30",
+              "caption": "Nov 1, 2024 · 11:37",
+              "alt": "Paris travel photo, Nov 1, 2024",
+              "lat": 48.866928,
+              "lng": 2.283895
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241101-134829-B6F82865.jpg",
+              "takenAt": "2024-11-01T13:48:29",
+              "caption": "Nov 1, 2024 · 13:48",
+              "alt": "Paris travel photo, Nov 1, 2024",
+              "lat": 48.850186,
+              "lng": 2.333861
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241101-150251-93F4F23D.jpg",
+              "takenAt": "2024-11-01T15:02:51",
+              "caption": "Nov 1, 2024 · 15:02",
+              "alt": "Paris travel photo, Nov 1, 2024",
+              "lat": 48.850472,
+              "lng": 2.333878
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241101-154710-866E9249.jpg",
+              "takenAt": "2024-11-01T15:47:10",
+              "caption": "Nov 1, 2024 · 15:47",
+              "alt": "Paris travel photo, Nov 1, 2024",
+              "lat": 48.850561,
+              "lng": 2.333714
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/20241101-193841-BF0877FD.jpg",
+              "takenAt": "2024-11-01T19:38:41",
+              "caption": "Nov 1, 2024 · 19:38",
+              "alt": "Paris travel photo, Nov 1, 2024",
+              "lat": 48.85002,
+              "lng": 2.283436
+            },
+            {
+              "src": "assets/travel/photos/fr/paris/undated-4DB3C48F.jpg",
+              "takenAt": "",
+              "caption": "Undated",
+              "alt": "Paris travel photo, undated",
+              "lat": 48.850272,
+              "lng": 2.283725
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-10-31",
+      "visitDates": [
+        "2024-10-31",
+        "2024-11-01"
+      ],
+      "visits": [
+        {
+          "date": "2024-10-31",
+          "endDate": "2024-11-01",
+          "cities": [
+            "Paris"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "DE",
+      "countryNameEn": "Germany",
+      "countryNameZh": "德国",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "berlin",
+          "name": "Berlin",
+          "nameZh": "柏林",
+          "lat": 52.500355,
+          "lng": 13.383785,
+          "visitDate": "2025-01-03",
+          "firstVisit": "2025-01-03",
+          "lastVisit": "2025-01-04",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/de/berlin/20250103-152719-6FAF7523.jpg",
+              "takenAt": "2025-01-03T15:27:19",
+              "caption": "Jan 3, 2025 · 15:27",
+              "alt": "Berlin travel photo, Jan 3, 2025",
+              "lat": 52.517297,
+              "lng": 13.366692
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250103-220953-DE32BD47.jpg",
+              "takenAt": "2025-01-03T22:09:53",
+              "caption": "Jan 3, 2025 · 22:09",
+              "alt": "Berlin travel photo, Jan 3, 2025",
+              "lat": 52.516767,
+              "lng": 13.35027
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-080507-BF95C2F6.jpg",
+              "takenAt": "2025-01-04T08:05:07",
+              "caption": "Jan 4, 2025 · 08:05",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.533864,
+              "lng": 13.433472
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-084705-F2A84BBE.jpg",
+              "takenAt": "2025-01-04T08:47:05",
+              "caption": "Jan 4, 2025 · 08:47",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500017,
+              "lng": 13.433806
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-085245-F04726DF.jpg",
+              "takenAt": "2025-01-04T08:52:45",
+              "caption": "Jan 4, 2025 · 08:52",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500247,
+              "lng": 13.433797
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-085643-17DAA744.jpg",
+              "takenAt": "2025-01-04T08:56:43",
+              "caption": "Jan 4, 2025 · 08:56",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500317,
+              "lng": 13.433608
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-093338-B5CEF9A0.jpg",
+              "takenAt": "2025-01-04T09:33:38",
+              "caption": "Jan 4, 2025 · 09:33",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500392,
+              "lng": 13.384022
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-100510-D7EF5FF8.jpg",
+              "takenAt": "2025-01-04T10:05:10",
+              "caption": "Jan 4, 2025 · 10:05",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500131,
+              "lng": 13.383547
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-102603-C487F4BB.jpg",
+              "takenAt": "2025-01-04T10:26:03",
+              "caption": "Jan 4, 2025 · 10:26",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500234,
+              "lng": 13.367039
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-103735-546BA4A3.jpg",
+              "takenAt": "2025-01-04T10:37:35",
+              "caption": "Jan 4, 2025 · 10:37",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.500647,
+              "lng": 13.366714
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-115408-05236012.jpg",
+              "takenAt": "2025-01-04T11:54:08",
+              "caption": "Jan 4, 2025 · 11:54",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.533375,
+              "lng": 13.350403
+            },
+            {
+              "src": "assets/travel/photos/de/berlin/20250104-161122-259D4B23.jpg",
+              "takenAt": "2025-01-04T16:11:22",
+              "caption": "Jan 4, 2025 · 16:11",
+              "alt": "Berlin travel photo, Jan 4, 2025",
+              "lat": 52.366911,
+              "lng": 13.500653
+            }
+          ]
+        },
+        {
+          "id": "cologne",
+          "name": "Cologne",
+          "nameZh": "科隆",
+          "lat": 50.933472,
+          "lng": 6.950261,
+          "visitDate": "2025-02-14",
+          "firstVisit": "2025-02-14",
+          "lastVisit": "2025-02-14",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/de/cologne/20250214-004214-C19F3DF6.jpg",
+              "takenAt": "2025-02-14T00:42:14",
+              "caption": "Feb 14, 2025 · 00:42",
+              "alt": "Cologne travel photo, Feb 14, 2025",
+              "lat": 50.883395,
+              "lng": 6.950617
+            },
+            {
+              "src": "assets/travel/photos/de/cologne/20250214-012116-0EFE11EC.jpg",
+              "takenAt": "2025-02-14T01:21:16",
+              "caption": "Feb 14, 2025 · 01:21",
+              "alt": "Cologne travel photo, Feb 14, 2025",
+              "lat": 50.916736,
+              "lng": 6.950061
+            },
+            {
+              "src": "assets/travel/photos/de/cologne/20250214-014900-AF2358FA.jpg",
+              "takenAt": "2025-02-14T01:49:00",
+              "caption": "Feb 14, 2025 · 01:49",
+              "alt": "Cologne travel photo, Feb 14, 2025",
+              "lat": 50.933739,
+              "lng": 6.950167
+            },
+            {
+              "src": "assets/travel/photos/de/cologne/20250214-015153-E49855BE.jpg",
+              "takenAt": "2025-02-14T01:51:53",
+              "caption": "Feb 14, 2025 · 01:51",
+              "alt": "Cologne travel photo, Feb 14, 2025",
+              "lat": 50.933517,
+              "lng": 6.950522
+            },
+            {
+              "src": "assets/travel/photos/de/cologne/20250214-020940-BF849AAC.jpg",
+              "takenAt": "2025-02-14T02:09:40",
+              "caption": "Feb 14, 2025 · 02:09",
+              "alt": "Cologne travel photo, Feb 14, 2025",
+              "lat": 50.933472,
+              "lng": 6.950261
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-01-03",
+      "visitDates": [
+        "2025-01-03",
+        "2025-01-04",
+        "2025-02-14"
+      ],
+      "visits": [
+        {
+          "date": "2025-01-03",
+          "endDate": "2025-01-04",
+          "cities": [
+            "Berlin"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2025-02-14",
+          "endDate": "2025-02-14",
+          "cities": [
+            "Cologne"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "GR",
+      "countryNameEn": "Greece",
+      "countryNameZh": "希腊",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "athens",
+          "name": "Athens",
+          "nameZh": "雅典",
+          "lat": 37.967265,
+          "lng": 23.717263,
+          "visitDate": "2025-02-11",
+          "firstVisit": "2025-02-11",
+          "lastVisit": "2025-02-12",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-132207-99CD6CE8.jpg",
+              "takenAt": "2025-02-11T13:22:07",
+              "caption": "Feb 11, 2025 · 13:22",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.967019,
+              "lng": 23.716809
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-142411-6C0CE0AC.jpg",
+              "takenAt": "2025-02-11T14:24:11",
+              "caption": "Feb 11, 2025 · 14:24",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.966733,
+              "lng": 23.717317
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-143416-E829214E.jpg",
+              "takenAt": "2025-02-11T14:34:16",
+              "caption": "Feb 11, 2025 · 14:34",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.967222,
+              "lng": 23.717289
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-154733-A97BBF8B.jpg",
+              "takenAt": "2025-02-11T15:47:33",
+              "caption": "Feb 11, 2025 · 15:47",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.967308,
+              "lng": 23.733967
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-155343-A8E3C95E.jpg",
+              "takenAt": "2025-02-11T15:53:43",
+              "caption": "Feb 11, 2025 · 15:53",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.967014,
+              "lng": 23.733975
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-155606-45915D12.jpg",
+              "takenAt": "2025-02-11T15:56:06",
+              "caption": "Feb 11, 2025 · 15:56",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.966975,
+              "lng": 23.733828
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-181925-EB8FD384.jpg",
+              "takenAt": "2025-02-11T18:19:25",
+              "caption": "Feb 11, 2025 · 18:19",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.983533,
+              "lng": 23.717225
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-183803-3B920EC1.jpg",
+              "takenAt": "2025-02-11T18:38:03",
+              "caption": "Feb 11, 2025 · 18:38",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.98342,
+              "lng": 23.717375
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-183846-319D0EF8.jpg",
+              "takenAt": "2025-02-11T18:38:46",
+              "caption": "Feb 11, 2025 · 18:38",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.983386,
+              "lng": 23.717139
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-184240-7D7C8A98.jpg",
+              "takenAt": "2025-02-11T18:42:40",
+              "caption": "Feb 11, 2025 · 18:42",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.983945,
+              "lng": 23.717197
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-184742-1613F25C.jpg",
+              "takenAt": "2025-02-11T18:47:42",
+              "caption": "Feb 11, 2025 · 18:47",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.983742,
+              "lng": 23.717236
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250211-192320-BCD8BAC1.jpg",
+              "takenAt": "2025-02-11T19:23:20",
+              "caption": "Feb 11, 2025 · 19:23",
+              "alt": "Athens travel photo, Feb 11, 2025",
+              "lat": 37.983336,
+              "lng": 23.717122
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250212-114359-C0FF4E95.jpg",
+              "takenAt": "2025-02-12T11:43:59",
+              "caption": "Feb 12, 2025 · 11:43",
+              "alt": "Athens travel photo, Feb 12, 2025",
+              "lat": 37.9671,
+              "lng": 23.717306
+            },
+            {
+              "src": "assets/travel/photos/gr/athens/20250212-125522-807CB373.jpg",
+              "takenAt": "2025-02-12T12:55:22",
+              "caption": "Feb 12, 2025 · 12:55",
+              "alt": "Athens travel photo, Feb 12, 2025",
+              "lat": 37.966911,
+              "lng": 23.71692
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-11",
+      "visitDates": [
+        "2025-02-11",
+        "2025-02-12"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-11",
+          "endDate": "2025-02-12",
+          "cities": [
+            "Athens"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "HK",
+      "countryNameEn": "Hong Kong",
+      "countryNameZh": "中国",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "hong-kong",
+          "name": "Hong Kong",
+          "nameZh": "香港",
+          "lat": 22.267069,
+          "lng": 114.150541,
+          "visitDate": "2025-02-20",
+          "firstVisit": "2025-02-20",
+          "lastVisit": "2025-02-20",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-174955-14E12ABD.jpg",
+              "takenAt": "2025-02-20T17:49:55",
+              "caption": "Feb 20, 2025 · 17:49",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.266747,
+              "lng": 114.167017
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-182055-380DC10B.jpg",
+              "takenAt": "2025-02-20T18:20:55",
+              "caption": "Feb 20, 2025 · 18:20",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.267361,
+              "lng": 114.167033
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-183843-9B341B5F.jpg",
+              "takenAt": "2025-02-20T18:38:43",
+              "caption": "Feb 20, 2025 · 18:38",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.267034,
+              "lng": 114.150434
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-183952-325E596B.jpg",
+              "takenAt": "2025-02-20T18:39:52",
+              "caption": "Feb 20, 2025 · 18:39",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.266764,
+              "lng": 114.150395
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-184945-5A0116B4.jpg",
+              "takenAt": "2025-02-20T18:49:45",
+              "caption": "Feb 20, 2025 · 18:49",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.267103,
+              "lng": 114.150464
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-185210-CF8FDA42.jpg",
+              "takenAt": "2025-02-20T18:52:10",
+              "caption": "Feb 20, 2025 · 18:52",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.266853,
+              "lng": 114.150059
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-191003-3A1EADBA.jpg",
+              "takenAt": "2025-02-20T19:10:03",
+              "caption": "Feb 20, 2025 · 19:10",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.283636,
+              "lng": 114.150617
+            },
+            {
+              "src": "assets/travel/photos/hk/hong-kong/20250220-192905-53B9A563.jpg",
+              "takenAt": "2025-02-20T19:29:05",
+              "caption": "Feb 20, 2025 · 19:29",
+              "alt": "Hong Kong travel photo, Feb 20, 2025",
+              "lat": 22.284036,
+              "lng": 114.167072
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-20",
+      "visitDates": [
+        "2025-02-20"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-20",
+          "endDate": "2025-02-20",
+          "cities": [
+            "Hong Kong"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "HU",
+      "countryNameEn": "Hungary",
+      "countryNameZh": "匈牙利",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "budapest",
+          "name": "Budapest",
+          "nameZh": "布达佩斯",
+          "lat": 47.500333,
+          "lng": 19.033747,
+          "visitDate": "2024-10-11",
+          "firstVisit": "2024-10-11",
+          "lastVisit": "2024-10-12",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/hu/budapest/20241011-152253-297CD76C.jpg",
+              "takenAt": "2024-10-11T15:22:53",
+              "caption": "Oct 11, 2024 · 15:22",
+              "alt": "Budapest travel photo, Oct 11, 2024",
+              "lat": 47.500597,
+              "lng": 19.033853
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241011-152708-984A9C06.jpg",
+              "takenAt": "2024-10-11T15:27:08",
+              "caption": "Oct 11, 2024 · 15:27",
+              "alt": "Budapest travel photo, Oct 11, 2024",
+              "lat": 47.500567,
+              "lng": 19.033811
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241011-154419-CC6C0EAB.jpg",
+              "takenAt": "2024-10-11T15:44:19",
+              "caption": "Oct 11, 2024 · 15:44",
+              "alt": "Budapest travel photo, Oct 11, 2024",
+              "lat": 47.500333,
+              "lng": 19.033911
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241011-203808-F376F41C.jpg",
+              "takenAt": "2024-10-11T20:38:08",
+              "caption": "Oct 11, 2024 · 20:38",
+              "alt": "Budapest travel photo, Oct 11, 2024",
+              "lat": 47.500133,
+              "lng": 19.033764
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241011-205204-4F72941E.jpg",
+              "takenAt": "2024-10-11T20:52:04",
+              "caption": "Oct 11, 2024 · 20:52",
+              "alt": "Budapest travel photo, Oct 11, 2024",
+              "lat": 47.500083,
+              "lng": 19.033742
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241012-171759-13EF7D40.jpg",
+              "takenAt": "2024-10-12T17:17:59",
+              "caption": "Oct 12, 2024 · 17:17",
+              "alt": "Budapest travel photo, Oct 12, 2024",
+              "lat": 47.500681,
+              "lng": 19.033419
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241012-171844-E6734FCB.jpg",
+              "takenAt": "2024-10-12T17:18:44",
+              "caption": "Oct 12, 2024 · 17:18",
+              "alt": "Budapest travel photo, Oct 12, 2024",
+              "lat": 47.500025,
+              "lng": 19.033397
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241012-211532-637CB6DF.jpg",
+              "takenAt": "2024-10-12T21:15:32",
+              "caption": "Oct 12, 2024 · 21:15",
+              "alt": "Budapest travel photo, Oct 12, 2024",
+              "lat": 47.500028,
+              "lng": 19.033747
+            },
+            {
+              "src": "assets/travel/photos/hu/budapest/20241012-211852-1B4665C4.jpg",
+              "takenAt": "2024-10-12T21:18:52",
+              "caption": "Oct 12, 2024 · 21:18",
+              "alt": "Budapest travel photo, Oct 12, 2024",
+              "lat": 47.500522,
+              "lng": 19.033578
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-10-11",
+      "visitDates": [
+        "2024-10-11",
+        "2024-10-12"
+      ],
+      "visits": [
+        {
+          "date": "2024-10-11",
+          "endDate": "2024-10-12",
+          "cities": [
+            "Budapest"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "IS",
+      "countryNameEn": "Iceland",
+      "countryNameZh": "冰岛",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "reykjavik",
+          "name": "Reykjavík",
+          "nameZh": "雷克雅未克",
+          "lat": 64.133645,
+          "lng": -21.917297,
+          "visitDate": "2025-01-16",
+          "firstVisit": "2025-01-16",
+          "lastVisit": "2025-01-20",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/reykjavik/20250116-171500-C9069D76.jpg",
+              "takenAt": "2025-01-16T17:15:00",
+              "caption": "Jan 16, 2025 · 17:15",
+              "alt": "Reykjavík travel photo, Jan 16, 2025",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/is/reykjavik/20250116-214713-F1BC7B68.jpg",
+              "takenAt": "2025-01-16T21:47:13",
+              "caption": "Jan 16, 2025 · 21:47",
+              "alt": "Reykjavík travel photo, Jan 16, 2025",
+              "lat": 64.133908,
+              "lng": -21.917236
+            },
+            {
+              "src": "assets/travel/photos/is/reykjavik/20250120-143014-29FC8BB1.jpg",
+              "takenAt": "2025-01-20T14:30:14",
+              "caption": "Jan 20, 2025 · 14:30",
+              "alt": "Reykjavík travel photo, Jan 20, 2025",
+              "lat": 64.133381,
+              "lng": -21.917358
+            }
+          ]
+        },
+        {
+          "id": "blaskogabyggd",
+          "name": "Bláskógabyggð",
+          "nameZh": "布拉斯科加比格兹",
+          "lat": 64.250261,
+          "lng": -20.533697,
+          "visitDate": "2025-01-17",
+          "firstVisit": "2025-01-17",
+          "lastVisit": "2025-01-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-094151-935AAF3C.jpg",
+              "takenAt": "2025-01-17T09:41:51",
+              "caption": "Jan 17, 2025 · 09:41",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-100619-AC8EBD0B.jpg",
+              "takenAt": "2025-01-17T10:06:19",
+              "caption": "Jan 17, 2025 · 10:06",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.216981,
+              "lng": -21.183525
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-104343-3156A7A6.jpg",
+              "takenAt": "2025-01-17T10:43:43",
+              "caption": "Jan 17, 2025 · 10:43",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.250261,
+              "lng": -21.116817
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-112819-0F6E5E2F.jpg",
+              "takenAt": "2025-01-17T11:28:19",
+              "caption": "Jan 17, 2025 · 11:28",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.250095,
+              "lng": -21.117119
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-112828-E86C4D6C.jpg",
+              "takenAt": "2025-01-17T11:28:28",
+              "caption": "Jan 17, 2025 · 11:28",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.250095,
+              "lng": -21.117139
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-114215-5BFB0CD4.jpg",
+              "takenAt": "2025-01-17T11:42:15",
+              "caption": "Jan 17, 2025 · 11:42",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.2668,
+              "lng": -21.100584
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-130727-4476E87C.jpg",
+              "takenAt": "2025-01-17T13:07:27",
+              "caption": "Jan 17, 2025 · 13:07",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.234017,
+              "lng": -20.533697
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-132716-8E5392E2.jpg",
+              "takenAt": "2025-01-17T13:27:16",
+              "caption": "Jan 17, 2025 · 13:27",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.250006,
+              "lng": -20.500617
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-144326-67B62D2F.jpg",
+              "takenAt": "2025-01-17T14:43:26",
+              "caption": "Jan 17, 2025 · 14:43",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.300342,
+              "lng": -20.283586
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-144634-8CD9281E.jpg",
+              "takenAt": "2025-01-17T14:46:34",
+              "caption": "Jan 17, 2025 · 14:46",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.300006,
+              "lng": -20.300419
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-144901-72B99E62.jpg",
+              "takenAt": "2025-01-17T14:49:01",
+              "caption": "Jan 17, 2025 · 14:49",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.300197,
+              "lng": -20.300111
+            },
+            {
+              "src": "assets/travel/photos/is/blaskogabyggd/20250117-162057-145973DD.jpg",
+              "takenAt": "2025-01-17T16:20:57",
+              "caption": "Jan 17, 2025 · 16:20",
+              "alt": "Bláskógabyggð travel photo, Jan 17, 2025",
+              "lat": 64.300564,
+              "lng": -20.250597
+            }
+          ]
+        },
+        {
+          "id": "hrunamannahreppur",
+          "name": "Hrunamannahreppur",
+          "nameZh": "赫鲁纳曼纳县",
+          "lat": 64.317162,
+          "lng": -20.117128,
+          "visitDate": "2025-01-17",
+          "firstVisit": "2025-01-17",
+          "lastVisit": "2025-01-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/hrunamannahreppur/20250117-152720-126EFB5E.jpg",
+              "takenAt": "2025-01-17T15:27:20",
+              "caption": "Jan 17, 2025 · 15:27",
+              "alt": "Hrunamannahreppur travel photo, Jan 17, 2025",
+              "lat": 64.317003,
+              "lng": -20.117186
+            },
+            {
+              "src": "assets/travel/photos/is/hrunamannahreppur/20250117-154956-9E2656D8.jpg",
+              "takenAt": "2025-01-17T15:49:56",
+              "caption": "Jan 17, 2025 · 15:49",
+              "alt": "Hrunamannahreppur travel photo, Jan 17, 2025",
+              "lat": 64.317295,
+              "lng": -20.116892
+            },
+            {
+              "src": "assets/travel/photos/is/hrunamannahreppur/20250117-155422-B6E1C677.jpg",
+              "takenAt": "2025-01-17T15:54:22",
+              "caption": "Jan 17, 2025 · 15:54",
+              "alt": "Hrunamannahreppur travel photo, Jan 17, 2025",
+              "lat": 64.317267,
+              "lng": -20.11707
+            },
+            {
+              "src": "assets/travel/photos/is/hrunamannahreppur/20250117-160154-E6F08361.jpg",
+              "takenAt": "2025-01-17T16:01:54",
+              "caption": "Jan 17, 2025 · 16:01",
+              "alt": "Hrunamannahreppur travel photo, Jan 17, 2025",
+              "lat": 64.317058,
+              "lng": -20.117217
+            }
+          ]
+        },
+        {
+          "id": "rangarthing-eystra",
+          "name": "Rangárþing eystra",
+          "nameZh": "东朗加河",
+          "lat": 63.600022,
+          "lng": -19.983558,
+          "visitDate": "2025-01-18",
+          "firstVisit": "2025-01-18",
+          "lastVisit": "2025-01-18",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/rangarthing-eystra/20250118-123011-22E57585.jpg",
+              "takenAt": "2025-01-18T12:30:11",
+              "caption": "Jan 18, 2025 · 12:30",
+              "alt": "Rangárþing eystra travel photo, Jan 18, 2025",
+              "lat": 63.600009,
+              "lng": -19.983467
+            },
+            {
+              "src": "assets/travel/photos/is/rangarthing-eystra/20250118-123306-EBAB6BEC.jpg",
+              "takenAt": "2025-01-18T12:33:06",
+              "caption": "Jan 18, 2025 · 12:33",
+              "alt": "Rangárþing eystra travel photo, Jan 18, 2025",
+              "lat": 63.600025,
+              "lng": -19.983558
+            },
+            {
+              "src": "assets/travel/photos/is/rangarthing-eystra/20250118-123452-4AD3DACD.jpg",
+              "takenAt": "2025-01-18T12:34:52",
+              "caption": "Jan 18, 2025 · 12:34",
+              "alt": "Rangárþing eystra travel photo, Jan 18, 2025",
+              "lat": 63.600022,
+              "lng": -19.983575
+            },
+            {
+              "src": "assets/travel/photos/is/rangarthing-eystra/20250118-125344-351C3B36.jpg",
+              "takenAt": "2025-01-18T12:53:44",
+              "caption": "Jan 18, 2025 · 12:53",
+              "alt": "Rangárþing eystra travel photo, Jan 18, 2025",
+              "lat": 63.616703,
+              "lng": -19.983808
+            },
+            {
+              "src": "assets/travel/photos/is/rangarthing-eystra/20250118-135049-205030A3.jpg",
+              "takenAt": "2025-01-18T13:50:49",
+              "caption": "Jan 18, 2025 · 13:50",
+              "alt": "Rangárþing eystra travel photo, Jan 18, 2025",
+              "lat": 63.5168,
+              "lng": -19.58352
+            }
+          ]
+        },
+        {
+          "id": "vik",
+          "name": "Vík",
+          "nameZh": "维克",
+          "lat": 63.450456,
+          "lng": -19.350528,
+          "visitDate": "2025-01-18",
+          "firstVisit": "2025-01-18",
+          "lastVisit": "2025-01-18",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/vik/20250118-153034-09DE8EE8.jpg",
+              "takenAt": "2025-01-18T15:30:34",
+              "caption": "Jan 18, 2025 · 15:30",
+              "alt": "Vík travel photo, Jan 18, 2025",
+              "lat": 63.450453,
+              "lng": -19.350528
+            },
+            {
+              "src": "assets/travel/photos/is/vik/20250118-153035-DF60DA06.jpg",
+              "takenAt": "2025-01-18T15:30:35",
+              "caption": "Jan 18, 2025 · 15:30",
+              "alt": "Vík travel photo, Jan 18, 2025",
+              "lat": 63.450456,
+              "lng": -19.350534
+            },
+            {
+              "src": "assets/travel/photos/is/vik/20250118-154643-BD618D26.jpg",
+              "takenAt": "2025-01-18T15:46:43",
+              "caption": "Jan 18, 2025 · 15:46",
+              "alt": "Vík travel photo, Jan 18, 2025",
+              "lat": 63.450578,
+              "lng": -19.35017
+            }
+          ]
+        },
+        {
+          "id": "borgarbyggd",
+          "name": "Borgarbyggð",
+          "nameZh": "博尔加比格兹",
+          "lat": 64.767145,
+          "lng": -22.266736,
+          "visitDate": "2025-01-19",
+          "firstVisit": "2025-01-19",
+          "lastVisit": "2025-01-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/borgarbyggd/20250119-123446-A4DA6A81.jpg",
+              "takenAt": "2025-01-19T12:34:46",
+              "caption": "Jan 19, 2025 · 12:34",
+              "alt": "Borgarbyggð travel photo, Jan 19, 2025",
+              "lat": 64.767145,
+              "lng": -22.266736
+            },
+            {
+              "src": "assets/travel/photos/is/borgarbyggd/20250119-133654-9C64B63F.jpg",
+              "takenAt": "2025-01-19T13:36:54",
+              "caption": "Jan 19, 2025 · 13:36",
+              "alt": "Borgarbyggð travel photo, Jan 19, 2025",
+              "lat": null,
+              "lng": null
+            }
+          ]
+        },
+        {
+          "id": "snaefellsbaer",
+          "name": "Snæfellsbær",
+          "nameZh": "斯奈山半岛",
+          "lat": 64.766831,
+          "lng": -23.616967,
+          "visitDate": "2025-01-19",
+          "firstVisit": "2025-01-19",
+          "lastVisit": "2025-01-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/snaefellsbaer/20250119-153857-D1A4CB9C.jpg",
+              "takenAt": "2025-01-19T15:38:57",
+              "caption": "Jan 19, 2025 · 15:38",
+              "alt": "Snæfellsbær travel photo, Jan 19, 2025",
+              "lat": 64.750114,
+              "lng": -23.616789
+            },
+            {
+              "src": "assets/travel/photos/is/snaefellsbaer/20250119-154538-C4B00EC8.jpg",
+              "takenAt": "2025-01-19T15:45:38",
+              "caption": "Jan 19, 2025 · 15:45",
+              "alt": "Snæfellsbær travel photo, Jan 19, 2025",
+              "lat": 64.750586,
+              "lng": -23.616995
+            },
+            {
+              "src": "assets/travel/photos/is/snaefellsbaer/20250119-155009-0337B0ED.jpg",
+              "takenAt": "2025-01-19T15:50:09",
+              "caption": "Jan 19, 2025 · 15:50",
+              "alt": "Snæfellsbær travel photo, Jan 19, 2025",
+              "lat": 64.766831,
+              "lng": -23.61682
+            },
+            {
+              "src": "assets/travel/photos/is/snaefellsbaer/20250119-155423-6027F006.jpg",
+              "takenAt": "2025-01-19T15:54:23",
+              "caption": "Jan 19, 2025 · 15:54",
+              "alt": "Snæfellsbær travel photo, Jan 19, 2025",
+              "lat": 64.766958,
+              "lng": -23.616967
+            },
+            {
+              "src": "assets/travel/photos/is/snaefellsbaer/20250119-171435-E252E620.jpg",
+              "takenAt": "2025-01-19T17:14:35",
+              "caption": "Jan 19, 2025 · 17:14",
+              "alt": "Snæfellsbær travel photo, Jan 19, 2025",
+              "lat": 64.900283,
+              "lng": -23.850422
+            }
+          ]
+        },
+        {
+          "id": "eyja-miklaholtshreppur",
+          "name": "Eyja- og Miklaholtshreppur",
+          "nameZh": "埃亚和米克拉霍尔特",
+          "lat": 64.866985,
+          "lng": -22.758629,
+          "visitDate": "2025-01-20",
+          "firstVisit": "2025-01-20",
+          "lastVisit": "2025-01-20",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/eyja-miklaholtshreppur/20250120-120246-37FC9822.jpg",
+              "takenAt": "2025-01-20T12:02:46",
+              "caption": "Jan 20, 2025 · 12:02",
+              "alt": "Eyja- og Miklaholtshreppur travel photo, Jan 20, 2025",
+              "lat": 64.900194,
+              "lng": -22.850217
+            },
+            {
+              "src": "assets/travel/photos/is/eyja-miklaholtshreppur/20250120-121106-298FDB54.jpg",
+              "takenAt": "2025-01-20T12:11:06",
+              "caption": "Jan 20, 2025 · 12:11",
+              "alt": "Eyja- og Miklaholtshreppur travel photo, Jan 20, 2025",
+              "lat": 64.833775,
+              "lng": -22.667042
+            }
+          ]
+        },
+        {
+          "id": "grundarfjordur",
+          "name": "Grundarfjörður",
+          "nameZh": "格伦达菲厄泽",
+          "lat": 64.916714,
+          "lng": -23.300536,
+          "visitDate": "2025-01-20",
+          "firstVisit": "2025-01-20",
+          "lastVisit": "2025-01-20",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/is/grundarfjordur/20250120-111304-526286EC.jpg",
+              "takenAt": "2025-01-20T11:13:04",
+              "caption": "Jan 20, 2025 · 11:13",
+              "alt": "Grundarfjörður travel photo, Jan 20, 2025",
+              "lat": 64.916714,
+              "lng": -23.300536
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-01-16",
+      "visitDates": [
+        "2025-01-16",
+        "2025-01-17",
+        "2025-01-18",
+        "2025-01-19",
+        "2025-01-20"
+      ],
+      "visits": [
+        {
+          "date": "2025-01-16",
+          "endDate": "2025-01-20",
+          "cities": [
+            "Reykjavík",
+            "Bláskógabyggð",
+            "Hrunamannahreppur",
+            "Rangárþing eystra",
+            "Vík",
+            "Borgarbyggð",
+            "Snæfellsbær",
+            "Grundarfjörður",
+            "Eyja- og Miklaholtshreppur"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "IT",
+      "countryNameEn": "Italy",
+      "countryNameZh": "意大利",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "venice",
+          "name": "Venice",
+          "nameZh": "威尼斯",
+          "lat": 45.433708,
+          "lng": 12.317014,
+          "visitDate": "2024-10-26",
+          "firstVisit": "2024-10-26",
+          "lastVisit": "2024-10-26",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/it/venice/20241026-161253-109E9C54.jpg",
+              "takenAt": "2024-10-26T16:12:53",
+              "caption": "Oct 26, 2024 · 16:12",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433925,
+              "lng": 12.317294
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-162254-99E9C9E7.jpg",
+              "takenAt": "2024-10-26T16:22:54",
+              "caption": "Oct 26, 2024 · 16:22",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433428,
+              "lng": 12.316992
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-162509-0B487BFA.jpg",
+              "takenAt": "2024-10-26T16:25:09",
+              "caption": "Oct 26, 2024 · 16:25",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433358,
+              "lng": 12.317014
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-164130-FA058125.jpg",
+              "takenAt": "2024-10-26T16:41:30",
+              "caption": "Oct 26, 2024 · 16:41",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433361,
+              "lng": 12.31702
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-170928-BDA40C21.jpg",
+              "takenAt": "2024-10-26T17:09:28",
+              "caption": "Oct 26, 2024 · 17:09",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433911,
+              "lng": 12.316689
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-173830-085B0BF8.jpg",
+              "takenAt": "2024-10-26T17:38:30",
+              "caption": "Oct 26, 2024 · 17:38",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433981,
+              "lng": 12.316808
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-181721-73A1DF3E.jpg",
+              "takenAt": "2024-10-26T18:17:21",
+              "caption": "Oct 26, 2024 · 18:17",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": 45.433708,
+              "lng": 12.317072
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-183420-B0058FA3.jpg",
+              "takenAt": "2024-10-26T18:34:20",
+              "caption": "Oct 26, 2024 · 18:34",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/it/venice/20241026-183429-5366C21B.jpg",
+              "takenAt": "2024-10-26T18:34:29",
+              "caption": "Oct 26, 2024 · 18:34",
+              "alt": "Venice travel photo, Oct 26, 2024",
+              "lat": null,
+              "lng": null
+            }
+          ]
+        },
+        {
+          "id": "milan",
+          "name": "Milan",
+          "nameZh": "米兰",
+          "lat": 45.450642,
+          "lng": 9.167156,
+          "visitDate": "2024-10-27",
+          "firstVisit": "2024-10-27",
+          "lastVisit": "2024-10-27",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/it/milan/20241027-142524-2CC006B8.jpg",
+              "takenAt": "2024-10-27T14:25:24",
+              "caption": "Oct 27, 2024 · 14:25",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.46692,
+              "lng": 9.166881
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-145902-D93C1C3D.jpg",
+              "takenAt": "2024-10-27T14:59:02",
+              "caption": "Oct 27, 2024 · 14:59",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.467081,
+              "lng": 9.167128
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-154958-0CE19DC5.jpg",
+              "takenAt": "2024-10-27T15:49:58",
+              "caption": "Oct 27, 2024 · 15:49",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.450122,
+              "lng": 9.183589
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-161632-542117DB.jpg",
+              "takenAt": "2024-10-27T16:16:32",
+              "caption": "Oct 27, 2024 · 16:16",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.450709,
+              "lng": 9.18355
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-164615-E46A3122.jpg",
+              "takenAt": "2024-10-27T16:46:15",
+              "caption": "Oct 27, 2024 · 16:46",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.4505,
+              "lng": 9.183978
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-171714-4BBA2E55.jpg",
+              "takenAt": "2024-10-27T17:17:14",
+              "caption": "Oct 27, 2024 · 17:17",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.450642,
+              "lng": 9.1668
+            },
+            {
+              "src": "assets/travel/photos/it/milan/20241027-174624-69B38469.jpg",
+              "takenAt": "2024-10-27T17:46:24",
+              "caption": "Oct 27, 2024 · 17:46",
+              "alt": "Milan travel photo, Oct 27, 2024",
+              "lat": 45.450053,
+              "lng": 9.167156
+            }
+          ]
+        },
+        {
+          "id": "rome",
+          "name": "Rome",
+          "nameZh": "罗马",
+          "lat": 41.883882,
+          "lng": 12.475178,
+          "visitDate": "2025-02-08",
+          "firstVisit": "2025-02-08",
+          "lastVisit": "2025-02-09",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/it/rome/20250208-230525-79775548.jpg",
+              "takenAt": "2025-02-08T23:05:25",
+              "caption": "Feb 8, 2025 · 23:05",
+              "alt": "Rome travel photo, Feb 8, 2025",
+              "lat": 41.900061,
+              "lng": 12.483406
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250208-231559-5604DB41.jpg",
+              "takenAt": "2025-02-08T23:15:59",
+              "caption": "Feb 8, 2025 · 23:15",
+              "alt": "Rome travel photo, Feb 8, 2025",
+              "lat": 41.900153,
+              "lng": 12.4669
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250208-232348-1B650569.jpg",
+              "takenAt": "2025-02-08T23:23:48",
+              "caption": "Feb 8, 2025 · 23:23",
+              "alt": "Rome travel photo, Feb 8, 2025",
+              "lat": 41.900153,
+              "lng": 12.466839
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-080633-B3CC2FAE.jpg",
+              "takenAt": "2025-02-09T08:06:33",
+              "caption": "Feb 9, 2025 · 08:06",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.88345,
+              "lng": 12.483917
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-090844-034E886E.jpg",
+              "takenAt": "2025-02-09T09:08:44",
+              "caption": "Feb 9, 2025 · 09:08",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883383,
+              "lng": 12.483622
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-091449-99DC4742.jpg",
+              "takenAt": "2025-02-09T09:14:49",
+              "caption": "Feb 9, 2025 · 09:14",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883639,
+              "lng": 12.483778
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-092044-CC4EC725.jpg",
+              "takenAt": "2025-02-09T09:20:44",
+              "caption": "Feb 9, 2025 · 09:20",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883983,
+              "lng": 12.48385
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-093551-230164EC.jpg",
+              "takenAt": "2025-02-09T09:35:51",
+              "caption": "Feb 9, 2025 · 09:35",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883531,
+              "lng": 12.483592
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-104736-F0B07C5D.jpg",
+              "takenAt": "2025-02-09T10:47:36",
+              "caption": "Feb 9, 2025 · 10:47",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883903,
+              "lng": 12.483792
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-115239-5AEF88BC.jpg",
+              "takenAt": "2025-02-09T11:52:39",
+              "caption": "Feb 9, 2025 · 11:52",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883381,
+              "lng": 12.46695
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-120752-EE65CABF.jpg",
+              "takenAt": "2025-02-09T12:07:52",
+              "caption": "Feb 9, 2025 · 12:07",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883861,
+              "lng": 12.483494
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-133513-D1AC5F3B.jpg",
+              "takenAt": "2025-02-09T13:35:13",
+              "caption": "Feb 9, 2025 · 13:35",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883614,
+              "lng": 12.466814
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-150606-95827CBF.jpg",
+              "takenAt": "2025-02-09T15:06:06",
+              "caption": "Feb 9, 2025 · 15:06",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.883511,
+              "lng": 12.466736
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-150737-79CBFDF1.jpg",
+              "takenAt": "2025-02-09T15:07:37",
+              "caption": "Feb 9, 2025 · 15:07",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.884034,
+              "lng": 12.466678
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-165736-F720AAFD.jpg",
+              "takenAt": "2025-02-09T16:57:36",
+              "caption": "Feb 9, 2025 · 16:57",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.900053,
+              "lng": 12.450192
+            },
+            {
+              "src": "assets/travel/photos/it/rome/20250209-171612-14B8DEB8.jpg",
+              "takenAt": "2025-02-09T17:16:12",
+              "caption": "Feb 9, 2025 · 17:16",
+              "alt": "Rome travel photo, Feb 9, 2025",
+              "lat": 41.900144,
+              "lng": 12.450672
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-10-26",
+      "visitDates": [
+        "2024-10-26",
+        "2024-10-27",
+        "2025-02-08",
+        "2025-02-09"
+      ],
+      "visits": [
+        {
+          "date": "2024-10-26",
+          "endDate": "2024-10-27",
+          "cities": [
+            "Venice",
+            "Milan"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2025-02-08",
+          "endDate": "2025-02-09",
+          "cities": [
+            "Rome"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "LA",
+      "countryNameEn": "Laos",
+      "countryNameZh": "老挝",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "luang-prabang",
+          "name": "Luang Prabang",
+          "nameZh": "琅勃拉邦",
+          "lat": 19.883772,
+          "lng": 102.133369,
+          "visitDate": "2025-12-30",
+          "firstVisit": "2025-12-30",
+          "lastVisit": "2026-01-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251230-160531-01F21E60.jpg",
+              "takenAt": "2025-12-30T16:05:31",
+              "caption": "Dec 30, 2025 · 16:05",
+              "alt": "Luang Prabang travel photo, Dec 30, 2025",
+              "lat": 19.884039,
+              "lng": 102.133756
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-061152-22CE93C6.jpg",
+              "takenAt": "2025-12-31T06:11:52",
+              "caption": "Dec 31, 2025 · 06:11",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883925,
+              "lng": 102.133711
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-132503-0E748CF8.jpg",
+              "takenAt": "2025-12-31T13:25:03",
+              "caption": "Dec 31, 2025 · 13:25",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883381,
+              "lng": 102.117345
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-132524-60A5CA4A.jpg",
+              "takenAt": "2025-12-31T13:25:24",
+              "caption": "Dec 31, 2025 · 13:25",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883508,
+              "lng": 102.11717
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-165105-C7454ADF.jpg",
+              "takenAt": "2025-12-31T16:51:05",
+              "caption": "Dec 31, 2025 · 16:51",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883686,
+              "lng": 102.134003
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-165422-D0A6A2AF.jpg",
+              "takenAt": "2025-12-31T16:54:22",
+              "caption": "Dec 31, 2025 · 16:54",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.88377,
+              "lng": 102.133408
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-170055-5A9B53F0.jpg",
+              "takenAt": "2025-12-31T17:00:55",
+              "caption": "Dec 31, 2025 · 17:00",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883825,
+              "lng": 102.133369
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-172525-63EEF77D.jpg",
+              "takenAt": "2025-12-31T17:25:25",
+              "caption": "Dec 31, 2025 · 17:25",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883797,
+              "lng": 102.133361
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-174726-14FF7C58.jpg",
+              "takenAt": "2025-12-31T17:47:26",
+              "caption": "Dec 31, 2025 · 17:47",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883811,
+              "lng": 102.134019
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20251231-180231-182F7DCF.jpg",
+              "takenAt": "2025-12-31T18:02:31",
+              "caption": "Dec 31, 2025 · 18:02",
+              "alt": "Luang Prabang travel photo, Dec 31, 2025",
+              "lat": 19.883772,
+              "lng": 102.133353
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260101-000105-04004C6F.jpg",
+              "takenAt": "2026-01-01T00:01:05",
+              "caption": "Jan 1, 2026 · 00:01",
+              "alt": "Luang Prabang travel photo, Jan 1, 2026",
+              "lat": 19.8836,
+              "lng": 102.133361
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260116-113908-9F88F3ED.jpg",
+              "takenAt": "2026-01-16T11:39:08",
+              "caption": "Jan 16, 2026 · 11:39",
+              "alt": "Luang Prabang travel photo, Jan 16, 2026",
+              "lat": 19.750119,
+              "lng": 101.983475
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260116-130859-D611CDF7.jpg",
+              "takenAt": "2026-01-16T13:08:59",
+              "caption": "Jan 16, 2026 · 13:08",
+              "alt": "Luang Prabang travel photo, Jan 16, 2026",
+              "lat": 19.73385,
+              "lng": 101.983445
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260116-140053-CA8D9657.jpg",
+              "takenAt": "2026-01-16T14:00:53",
+              "caption": "Jan 16, 2026 · 14:00",
+              "alt": "Luang Prabang travel photo, Jan 16, 2026",
+              "lat": 19.783997,
+              "lng": 101.983481
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260116-141051-D15105BA.jpg",
+              "takenAt": "2026-01-16T14:10:51",
+              "caption": "Jan 16, 2026 · 14:10",
+              "alt": "Luang Prabang travel photo, Jan 16, 2026",
+              "lat": 19.783497,
+              "lng": 101.983342
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260116-161736-DB2DCDAF.jpg",
+              "takenAt": "2026-01-16T16:17:36",
+              "caption": "Jan 16, 2026 · 16:17",
+              "alt": "Luang Prabang travel photo, Jan 16, 2026",
+              "lat": 19.88395,
+              "lng": 102.133503
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260117-083724-7598E424.jpg",
+              "takenAt": "2026-01-17T08:37:24",
+              "caption": "Jan 17, 2026 · 08:37",
+              "alt": "Luang Prabang travel photo, Jan 17, 2026",
+              "lat": 19.917147,
+              "lng": 102.167353
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260117-084638-691BE348.jpg",
+              "takenAt": "2026-01-17T08:46:38",
+              "caption": "Jan 17, 2026 · 08:46",
+              "alt": "Luang Prabang travel photo, Jan 17, 2026",
+              "lat": 19.933633,
+              "lng": 102.200658
+            },
+            {
+              "src": "assets/travel/photos/la/luang-prabang/20260117-084736-4C0AEFA7.jpg",
+              "takenAt": "2026-01-17T08:47:36",
+              "caption": "Jan 17, 2026 · 08:47",
+              "alt": "Luang Prabang travel photo, Jan 17, 2026",
+              "lat": 19.933508,
+              "lng": 102.200408
+            }
+          ]
+        },
+        {
+          "id": "ngoi",
+          "name": "Ngoi",
+          "nameZh": "恩戈伊",
+          "lat": 20.566829,
+          "lng": 102.61711,
+          "visitDate": "2026-01-02",
+          "firstVisit": "2026-01-02",
+          "lastVisit": "2026-01-14",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/la/ngoi/20260102-100202-C4712F1B.jpg",
+              "takenAt": "2026-01-02T10:02:02",
+              "caption": "Jan 2, 2026 · 10:02",
+              "alt": "Ngoi travel photo, Jan 2, 2026",
+              "lat": 20.566861,
+              "lng": 102.617272
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260102-132428-982D4885.jpg",
+              "takenAt": "2026-01-02T13:24:28",
+              "caption": "Jan 2, 2026 · 13:24",
+              "alt": "Ngoi travel photo, Jan 2, 2026",
+              "lat": 20.550422,
+              "lng": 102.61715
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260102-152021-D882DEE5.jpg",
+              "takenAt": "2026-01-02T15:20:21",
+              "caption": "Jan 2, 2026 · 15:20",
+              "alt": "Ngoi travel photo, Jan 2, 2026",
+              "lat": 20.550347,
+              "lng": 102.61695
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260102-180402-D0A592C4.jpg",
+              "takenAt": "2026-01-02T18:04:02",
+              "caption": "Jan 2, 2026 · 18:04",
+              "alt": "Ngoi travel photo, Jan 2, 2026",
+              "lat": 20.566767,
+              "lng": 102.617364
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260103-082637-5035A38D.jpg",
+              "takenAt": "2026-01-03T08:26:37",
+              "caption": "Jan 3, 2026 · 08:26",
+              "alt": "Ngoi travel photo, Jan 3, 2026",
+              "lat": 20.566789,
+              "lng": 102.617286
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260104-100231-DC55A00D.jpg",
+              "takenAt": "2026-01-04T10:02:31",
+              "caption": "Jan 4, 2026 · 10:02",
+              "alt": "Ngoi travel photo, Jan 4, 2026",
+              "lat": 20.566881,
+              "lng": 102.617308
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260104-100243-391780EB.jpg",
+              "takenAt": "2026-01-04T10:02:43",
+              "caption": "Jan 4, 2026 · 10:02",
+              "alt": "Ngoi travel photo, Jan 4, 2026",
+              "lat": 20.566872,
+              "lng": 102.617317
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260104-181931-675B18D0.jpg",
+              "takenAt": "2026-01-04T18:19:31",
+              "caption": "Jan 4, 2026 · 18:19",
+              "alt": "Ngoi travel photo, Jan 4, 2026",
+              "lat": 20.56685,
+              "lng": 102.617364
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260106-082627-06628CF0.jpg",
+              "takenAt": "2026-01-06T08:26:27",
+              "caption": "Jan 6, 2026 · 08:26",
+              "alt": "Ngoi travel photo, Jan 6, 2026",
+              "lat": 20.566808,
+              "lng": 102.617211
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260107-205500-338BC35F.jpg",
+              "takenAt": "2026-01-07T20:55:00",
+              "caption": "Jan 7, 2026 · 20:55",
+              "alt": "Ngoi travel photo, Jan 7, 2026",
+              "lat": 20.550303,
+              "lng": 102.616967
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260108-195019-7672A7F2.jpg",
+              "takenAt": "2026-01-08T19:50:19",
+              "caption": "Jan 8, 2026 · 19:50",
+              "alt": "Ngoi travel photo, Jan 8, 2026",
+              "lat": 20.550445,
+              "lng": 102.616958
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260110-071535-DFB450B6.jpg",
+              "takenAt": "2026-01-10T07:15:35",
+              "caption": "Jan 10, 2026 · 07:15",
+              "alt": "Ngoi travel photo, Jan 10, 2026",
+              "lat": 20.567261,
+              "lng": 102.600464
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260114-073551-FAF99D0C.jpg",
+              "takenAt": "2026-01-14T07:35:51",
+              "caption": "Jan 14, 2026 · 07:35",
+              "alt": "Ngoi travel photo, Jan 14, 2026",
+              "lat": 20.566806,
+              "lng": 102.616975
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260114-075513-908E4FCC.jpg",
+              "takenAt": "2026-01-14T07:55:13",
+              "caption": "Jan 14, 2026 · 07:55",
+              "alt": "Ngoi travel photo, Jan 14, 2026",
+              "lat": 20.567211,
+              "lng": 102.61707
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260114-085635-4012766C.jpg",
+              "takenAt": "2026-01-14T08:56:35",
+              "caption": "Jan 14, 2026 · 08:56",
+              "alt": "Ngoi travel photo, Jan 14, 2026",
+              "lat": 20.5672,
+              "lng": 102.616947
+            },
+            {
+              "src": "assets/travel/photos/la/ngoi/20260114-102228-0025C6EE.jpg",
+              "takenAt": "2026-01-14T10:22:28",
+              "caption": "Jan 14, 2026 · 10:22",
+              "alt": "Ngoi travel photo, Jan 14, 2026",
+              "lat": 20.567172,
+              "lng": 102.616933
+            }
+          ]
+        },
+        {
+          "id": "hongsa",
+          "name": "Hongsa",
+          "nameZh": "洪沙",
+          "lat": 19.908671,
+          "lng": 101.692027,
+          "visitDate": "2026-01-17",
+          "firstVisit": "2026-01-17",
+          "lastVisit": "2026-01-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/la/hongsa/20260117-130519-48E06588.jpg",
+              "takenAt": "2026-01-17T13:05:19",
+              "caption": "Jan 17, 2026 · 13:05",
+              "alt": "Hongsa travel photo, Jan 17, 2026",
+              "lat": 19.917267,
+              "lng": 101.700569
+            },
+            {
+              "src": "assets/travel/photos/la/hongsa/20260117-131035-829A6EEB.jpg",
+              "takenAt": "2026-01-17T13:10:35",
+              "caption": "Jan 17, 2026 · 13:10",
+              "alt": "Hongsa travel photo, Jan 17, 2026",
+              "lat": 19.900075,
+              "lng": 101.683486
+            }
+          ]
+        },
+        {
+          "id": "muang-ngeun",
+          "name": "Muang Ngeun",
+          "nameZh": "孟银",
+          "lat": 19.883722,
+          "lng": 101.117016,
+          "visitDate": "2026-01-17",
+          "firstVisit": "2026-01-17",
+          "lastVisit": "2026-01-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/la/muang-ngeun/20260117-171248-2C8809F8.jpg",
+              "takenAt": "2026-01-17T17:12:48",
+              "caption": "Jan 17, 2026 · 17:12",
+              "alt": "Muang Ngeun travel photo, Jan 17, 2026",
+              "lat": 19.88347,
+              "lng": 101.1169
+            },
+            {
+              "src": "assets/travel/photos/la/muang-ngeun/20260117-173536-114DE3D3.jpg",
+              "takenAt": "2026-01-17T17:35:36",
+              "caption": "Jan 17, 2026 · 17:35",
+              "alt": "Muang Ngeun travel photo, Jan 17, 2026",
+              "lat": 19.88402,
+              "lng": 101.116884
+            },
+            {
+              "src": "assets/travel/photos/la/muang-ngeun/20260117-175131-E74FC502.jpg",
+              "takenAt": "2026-01-17T17:51:31",
+              "caption": "Jan 17, 2026 · 17:51",
+              "alt": "Muang Ngeun travel photo, Jan 17, 2026",
+              "lat": 19.883486,
+              "lng": 101.117225
+            },
+            {
+              "src": "assets/travel/photos/la/muang-ngeun/20260117-181937-355E102A.jpg",
+              "takenAt": "2026-01-17T18:19:37",
+              "caption": "Jan 17, 2026 · 18:19",
+              "alt": "Muang Ngeun travel photo, Jan 17, 2026",
+              "lat": 19.883958,
+              "lng": 101.117131
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "notes": "",
+      "visitDate": "2025-12-30",
+      "visitDates": [
+        "2025-12-30",
+        "2025-12-31",
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-04",
+        "2026-01-06",
+        "2026-01-07",
+        "2026-01-08",
+        "2026-01-10",
+        "2026-01-14",
+        "2026-01-16",
+        "2026-01-17"
+      ],
+      "visits": [
+        {
+          "date": "2025-12-30",
+          "endDate": "2026-01-10",
+          "cities": [
+            "Luang Prabang",
+            "Ngoi"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2026-01-14",
+          "endDate": "2026-01-17",
+          "cities": [
+            "Ngoi",
+            "Luang Prabang",
+            "Hongsa",
+            "Muang Ngeun"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "countryCode": "MO",
+      "countryNameEn": "Macau",
+      "countryNameZh": "中国",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "macau",
+          "name": "Macau",
+          "nameZh": "澳门",
+          "lat": 22.133844,
+          "lng": 113.566862,
+          "visitDate": "2026-02-02",
+          "firstVisit": "2026-02-02",
+          "lastVisit": "2026-02-03",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-165742-93AB17BA.jpg",
+              "takenAt": "2026-02-02T16:57:42",
+              "caption": "Feb 2, 2026 · 16:57",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133914,
+              "lng": 113.566795
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-170038-E32C2D0E.jpg",
+              "takenAt": "2026-02-02T17:00:38",
+              "caption": "Feb 2, 2026 · 17:00",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133845,
+              "lng": 113.567342
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-170404-0CC42A6A.jpg",
+              "takenAt": "2026-02-02T17:04:04",
+              "caption": "Feb 2, 2026 · 17:04",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133861,
+              "lng": 113.566719
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-181738-A693A9FC.jpg",
+              "takenAt": "2026-02-02T18:17:38",
+              "caption": "Feb 2, 2026 · 18:17",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133895,
+              "lng": 113.566928
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-183810-0831E47A.jpg",
+              "takenAt": "2026-02-02T18:38:10",
+              "caption": "Feb 2, 2026 · 18:38",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133842,
+              "lng": 113.567347
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-192637-D1BFF96C.jpg",
+              "takenAt": "2026-02-02T19:26:37",
+              "caption": "Feb 2, 2026 · 19:26",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133681,
+              "lng": 113.550447
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-193431-16E1AE2E.jpg",
+              "takenAt": "2026-02-02T19:34:31",
+              "caption": "Feb 2, 2026 · 19:34",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133422,
+              "lng": 113.550697
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-194545-C8EF0BDE.jpg",
+              "takenAt": "2026-02-02T19:45:45",
+              "caption": "Feb 2, 2026 · 19:45",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133984,
+              "lng": 113.550259
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-225709-11A1368C.jpg",
+              "takenAt": "2026-02-02T22:57:09",
+              "caption": "Feb 2, 2026 · 22:57",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.183503,
+              "lng": 113.533797
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260202-234417-EC916634.jpg",
+              "takenAt": "2026-02-02T23:44:17",
+              "caption": "Feb 2, 2026 · 23:44",
+              "alt": "Macau travel photo, Feb 2, 2026",
+              "lat": 22.133556,
+              "lng": 113.567244
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260203-000201-1BE68824.jpg",
+              "takenAt": "2026-02-03T00:02:01",
+              "caption": "Feb 3, 2026 · 00:02",
+              "alt": "Macau travel photo, Feb 3, 2026",
+              "lat": 22.133778,
+              "lng": 113.567142
+            },
+            {
+              "src": "assets/travel/photos/mo/macau/20260203-000214-B5C9A92A.jpg",
+              "takenAt": "2026-02-03T00:02:14",
+              "caption": "Feb 3, 2026 · 00:02",
+              "alt": "Macau travel photo, Feb 3, 2026",
+              "lat": 22.133775,
+              "lng": 113.56715
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "notes": "",
+      "visitDate": "2026-02-02",
+      "visitDates": [
+        "2026-02-02",
+        "2026-02-03"
+      ],
+      "visits": [
+        {
+          "date": "2026-02-02",
+          "endDate": "2026-02-03",
+          "cities": [
+            "Macau"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "countryCode": "NL",
+      "countryNameEn": "Netherlands",
+      "countryNameZh": "荷兰",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "stein",
+          "name": "Stein",
+          "nameZh": "斯泰因",
+          "lat": 50.93392,
+          "lng": 5.767199,
+          "visitDate": "2025-02-13",
+          "firstVisit": "2025-02-13",
+          "lastVisit": "2025-02-13",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-134853-672F01C5.jpg",
+              "takenAt": "2025-02-13T13:48:53",
+              "caption": "Feb 13, 2025 · 13:48",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.933717,
+              "lng": 5.783819
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-134948-59560F53.jpg",
+              "takenAt": "2025-02-13T13:49:48",
+              "caption": "Feb 13, 2025 · 13:49",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.934009,
+              "lng": 5.783467
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-140108-71860B19.jpg",
+              "takenAt": "2025-02-13T14:01:08",
+              "caption": "Feb 13, 2025 · 14:01",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.933922,
+              "lng": 5.766692
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-140124-17012A16.jpg",
+              "takenAt": "2025-02-13T14:01:24",
+              "caption": "Feb 13, 2025 · 14:01",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.933917,
+              "lng": 5.767022
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-140141-B371798F.jpg",
+              "takenAt": "2025-02-13T14:01:41",
+              "caption": "Feb 13, 2025 · 14:01",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.93397,
+              "lng": 5.766714
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-140402-A12709D0.jpg",
+              "takenAt": "2025-02-13T14:04:02",
+              "caption": "Feb 13, 2025 · 14:04",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.933795,
+              "lng": 5.767375
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-140724-C8257A3F.jpg",
+              "takenAt": "2025-02-13T14:07:24",
+              "caption": "Feb 13, 2025 · 14:07",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.93355,
+              "lng": 5.766772
+            },
+            {
+              "src": "assets/travel/photos/nl/stein/20250213-142658-D528F894.jpg",
+              "takenAt": "2025-02-13T14:26:58",
+              "caption": "Feb 13, 2025 · 14:26",
+              "alt": "Stein travel photo, Feb 13, 2025",
+              "lat": 50.950531,
+              "lng": 5.783472
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-13",
+      "visitDates": [
+        "2025-02-13"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-13",
+          "endDate": "2025-02-13",
+          "cities": [
+            "Stein"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "NO",
+      "countryNameEn": "Norway",
+      "countryNameZh": "挪威",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "tromso",
+          "name": "Tromsø",
+          "nameZh": "特罗姆瑟",
+          "lat": 69.683828,
+          "lng": 18.8835,
+          "visitDate": "2025-01-07",
+          "firstVisit": "2025-01-07",
+          "lastVisit": "2025-01-09",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/no/tromso/20250107-232152-CA30EC20.jpg",
+              "takenAt": "2025-01-07T23:21:52",
+              "caption": "Jan 7, 2025 · 23:21",
+              "alt": "Tromsø travel photo, Jan 7, 2025",
+              "lat": 69.700222,
+              "lng": 18.883922
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250107-233046-18E09D1D.jpg",
+              "takenAt": "2025-01-07T23:30:46",
+              "caption": "Jan 7, 2025 · 23:30",
+              "alt": "Tromsø travel photo, Jan 7, 2025",
+              "lat": 69.700122,
+              "lng": 18.883536
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-001948-60AAA5DB.jpg",
+              "takenAt": "2025-01-08T00:19:48",
+              "caption": "Jan 8, 2025 · 00:19",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.70025,
+              "lng": 18.86715
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-003058-F92F9B9C.jpg",
+              "takenAt": "2025-01-08T00:30:58",
+              "caption": "Jan 8, 2025 · 00:30",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.700594,
+              "lng": 18.867275
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-010400-C99EC7AC.jpg",
+              "takenAt": "2025-01-08T01:04:00",
+              "caption": "Jan 8, 2025 · 01:04",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.700386,
+              "lng": 18.867011
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-012210-4BB1BDA0.jpg",
+              "takenAt": "2025-01-08T01:22:10",
+              "caption": "Jan 8, 2025 · 01:22",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.700178,
+              "lng": 18.883914
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-091726-F1FEA348.jpg",
+              "takenAt": "2025-01-08T09:17:26",
+              "caption": "Jan 8, 2025 · 09:17",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.700139,
+              "lng": 18.8835
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-110031-9044B77E.jpg",
+              "takenAt": "2025-01-08T11:00:31",
+              "caption": "Jan 8, 2025 · 11:00",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.633831,
+              "lng": 18.98372
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-112629-4ABEC644.jpg",
+              "takenAt": "2025-01-08T11:26:29",
+              "caption": "Jan 8, 2025 · 11:26",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.617242,
+              "lng": 18.98337
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-130630-92B714AE.jpg",
+              "takenAt": "2025-01-08T13:06:30",
+              "caption": "Jan 8, 2025 · 13:06",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.600528,
+              "lng": 19.000225
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-130710-8BC7123B.jpg",
+              "takenAt": "2025-01-08T13:07:10",
+              "caption": "Jan 8, 2025 · 13:07",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.600511,
+              "lng": 19.000239
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-130948-968D70FB.jpg",
+              "takenAt": "2025-01-08T13:09:48",
+              "caption": "Jan 8, 2025 · 13:09",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.600528,
+              "lng": 19.000081
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-131114-78C6F9D6.jpg",
+              "takenAt": "2025-01-08T13:11:14",
+              "caption": "Jan 8, 2025 · 13:11",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.600511,
+              "lng": 19.000042
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-142147-4A0727A0.jpg",
+              "takenAt": "2025-01-08T14:21:47",
+              "caption": "Jan 8, 2025 · 14:21",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.633808,
+              "lng": 18.983997
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-142501-DDF332E6.jpg",
+              "takenAt": "2025-01-08T14:25:01",
+              "caption": "Jan 8, 2025 · 14:25",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": 69.633936,
+              "lng": 18.983867
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-185335-32CEBA00.jpg",
+              "takenAt": "2025-01-08T18:53:35",
+              "caption": "Jan 8, 2025 · 18:53",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250108-185357-0B21D329.jpg",
+              "takenAt": "2025-01-08T18:53:57",
+              "caption": "Jan 8, 2025 · 18:53",
+              "alt": "Tromsø travel photo, Jan 8, 2025",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-114003-5292573D.jpg",
+              "takenAt": "2025-01-09T11:40:03",
+              "caption": "Jan 9, 2025 · 11:40",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683836,
+              "lng": 18.617175
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-114014-C0A56DFB.jpg",
+              "takenAt": "2025-01-09T11:40:14",
+              "caption": "Jan 9, 2025 · 11:40",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683828,
+              "lng": 18.617169
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-114027-E9E5F28B.jpg",
+              "takenAt": "2025-01-09T11:40:27",
+              "caption": "Jan 9, 2025 · 11:40",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683828,
+              "lng": 18.61715
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-122803-B53144D1.jpg",
+              "takenAt": "2025-01-09T12:28:03",
+              "caption": "Jan 9, 2025 · 12:28",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683897,
+              "lng": 18.617219
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-124016-10DD1079.jpg",
+              "takenAt": "2025-01-09T12:40:16",
+              "caption": "Jan 9, 2025 · 12:40",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683739,
+              "lng": 18.616939
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-125717-B27D37B5.jpg",
+              "takenAt": "2025-01-09T12:57:17",
+              "caption": "Jan 9, 2025 · 12:57",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.68387,
+              "lng": 18.61692
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-130620-64E6A25B.jpg",
+              "takenAt": "2025-01-09T13:06:20",
+              "caption": "Jan 9, 2025 · 13:06",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.683711,
+              "lng": 18.616908
+            },
+            {
+              "src": "assets/travel/photos/no/tromso/20250109-130900-270A6C54.jpg",
+              "takenAt": "2025-01-09T13:09:00",
+              "caption": "Jan 9, 2025 · 13:09",
+              "alt": "Tromsø travel photo, Jan 9, 2025",
+              "lat": 69.68365,
+              "lng": 18.616989
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-01-07",
+      "visitDates": [
+        "2025-01-07",
+        "2025-01-08",
+        "2025-01-09"
+      ],
+      "visits": [
+        {
+          "date": "2025-01-07",
+          "endDate": "2025-01-09",
+          "cities": [
+            "Tromsø"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "PL",
+      "countryNameEn": "Poland",
+      "countryNameZh": "波兰",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "krakow",
+          "name": "Kraków",
+          "nameZh": "克拉科夫",
+          "lat": 50.050664,
+          "lng": 19.900592,
+          "visitDate": "2024-09-30",
+          "firstVisit": "2024-09-30",
+          "lastVisit": "2025-01-14",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/pl/krakow/20240930-132528-EE1D733B.jpg",
+              "takenAt": "2024-09-30T13:25:28",
+              "caption": "Sep 30, 2024 · 13:25",
+              "alt": "Kraków travel photo, Sep 30, 2024",
+              "lat": 50.050211,
+              "lng": 19.916856
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241005-160754-45236719.jpg",
+              "takenAt": "2024-10-05T16:07:54",
+              "caption": "Oct 5, 2024 · 16:07",
+              "alt": "Kraków travel photo, Oct 5, 2024",
+              "lat": 50.033345,
+              "lng": 19.900414
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241005-160917-54D1CCC2.jpg",
+              "takenAt": "2024-10-05T16:09:17",
+              "caption": "Oct 5, 2024 · 16:09",
+              "alt": "Kraków travel photo, Oct 5, 2024",
+              "lat": 50.033508,
+              "lng": 19.900136
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241005-170105-06ED55A4.jpg",
+              "takenAt": "2024-10-05T17:01:05",
+              "caption": "Oct 5, 2024 · 17:01",
+              "alt": "Kraków travel photo, Oct 5, 2024",
+              "lat": 50.033814,
+              "lng": 19.900211
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241005-170423-751D80CA.jpg",
+              "takenAt": "2024-10-05T17:04:23",
+              "caption": "Oct 5, 2024 · 17:04",
+              "alt": "Kraków travel photo, Oct 5, 2024",
+              "lat": 50.033581,
+              "lng": 19.900111
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241005-192625-C0546B90.jpg",
+              "takenAt": "2024-10-05T19:26:25",
+              "caption": "Oct 5, 2024 · 19:26",
+              "alt": "Kraków travel photo, Oct 5, 2024",
+              "lat": 50.033711,
+              "lng": 20.000661
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241008-063250-74386450.jpg",
+              "takenAt": "2024-10-08T06:32:50",
+              "caption": "Oct 8, 2024 · 06:32",
+              "alt": "Kraków travel photo, Oct 8, 2024",
+              "lat": 50.066794,
+              "lng": 19.900395
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241016-142342-FBB062E3.jpg",
+              "takenAt": "2024-10-16T14:23:42",
+              "caption": "Oct 16, 2024 · 14:23",
+              "alt": "Kraków travel photo, Oct 16, 2024",
+              "lat": 50.067139,
+              "lng": 19.900553
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241025-160340-1B1D3F9E.jpg",
+              "takenAt": "2024-10-25T16:03:40",
+              "caption": "Oct 25, 2024 · 16:03",
+              "alt": "Kraków travel photo, Oct 25, 2024",
+              "lat": 50.033531,
+              "lng": 19.933561
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241026-102723-87B8DDD1.jpg",
+              "takenAt": "2024-10-26T10:27:23",
+              "caption": "Oct 26, 2024 · 10:27",
+              "alt": "Kraków travel photo, Oct 26, 2024",
+              "lat": 50.066922,
+              "lng": 19.800531
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241106-143257-8E32DC92.jpg",
+              "takenAt": "2024-11-06T14:32:57",
+              "caption": "Nov 6, 2024 · 14:32",
+              "alt": "Kraków travel photo, Nov 6, 2024",
+              "lat": 50.066714,
+              "lng": 19.900153
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241111-190025-CF4D1962.jpg",
+              "takenAt": "2024-11-11T19:00:25",
+              "caption": "Nov 11, 2024 · 19:00",
+              "alt": "Kraków travel photo, Nov 11, 2024",
+              "lat": 50.050136,
+              "lng": 19.933842
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241111-190132-2969FD4B.jpg",
+              "takenAt": "2024-11-11T19:01:32",
+              "caption": "Nov 11, 2024 · 19:01",
+              "alt": "Kraków travel photo, Nov 11, 2024",
+              "lat": 50.050367,
+              "lng": 19.934008
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241121-135942-38A24A46.jpg",
+              "takenAt": "2024-11-21T13:59:42",
+              "caption": "Nov 21, 2024 · 13:59",
+              "alt": "Kraków travel photo, Nov 21, 2024",
+              "lat": 50.050231,
+              "lng": 19.900297
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241206-171726-A60EE3E2.jpg",
+              "takenAt": "2024-12-06T17:17:26",
+              "caption": "Dec 6, 2024 · 17:17",
+              "alt": "Kraków travel photo, Dec 6, 2024",
+              "lat": 50.05067,
+              "lng": 19.933753
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241206-172446-CD965E4E.jpg",
+              "takenAt": "2024-12-06T17:24:46",
+              "caption": "Dec 6, 2024 · 17:24",
+              "alt": "Kraków travel photo, Dec 6, 2024",
+              "lat": 50.050686,
+              "lng": 19.933403
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241206-173217-D6F2919E.jpg",
+              "takenAt": "2024-12-06T17:32:17",
+              "caption": "Dec 6, 2024 · 17:32",
+              "alt": "Kraków travel photo, Dec 6, 2024",
+              "lat": 50.050681,
+              "lng": 19.933433
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241206-173302-13F898D9.jpg",
+              "takenAt": "2024-12-06T17:33:02",
+              "caption": "Dec 6, 2024 · 17:33",
+              "alt": "Kraków travel photo, Dec 6, 2024",
+              "lat": 50.050664,
+              "lng": 19.933395
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241206-181332-91238C2A.jpg",
+              "takenAt": "2024-12-06T18:13:32",
+              "caption": "Dec 6, 2024 · 18:13",
+              "alt": "Kraków travel photo, Dec 6, 2024",
+              "lat": 50.050414,
+              "lng": 19.933814
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241209-151652-D62A4B42.jpg",
+              "takenAt": "2024-12-09T15:16:52",
+              "caption": "Dec 9, 2024 · 15:16",
+              "alt": "Kraków travel photo, Dec 9, 2024",
+              "lat": 50.067261,
+              "lng": 19.900484
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241211-154801-C683D0B7.jpg",
+              "takenAt": "2024-12-11T15:48:01",
+              "caption": "Dec 11, 2024 · 15:48",
+              "alt": "Kraków travel photo, Dec 11, 2024",
+              "lat": 50.06675,
+              "lng": 19.900153
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241216-231831-5A1966AF.jpg",
+              "takenAt": "2024-12-16T23:18:31",
+              "caption": "Dec 16, 2024 · 23:18",
+              "alt": "Kraków travel photo, Dec 16, 2024",
+              "lat": 50.05065,
+              "lng": 19.933561
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241216-234933-4A3EE0D8.jpg",
+              "takenAt": "2024-12-16T23:49:33",
+              "caption": "Dec 16, 2024 · 23:49",
+              "alt": "Kraków travel photo, Dec 16, 2024",
+              "lat": 50.067225,
+              "lng": 19.900592
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241217-111022-80868C9C.jpg",
+              "takenAt": "2024-12-17T11:10:22",
+              "caption": "Dec 17, 2024 · 11:10",
+              "alt": "Kraków travel photo, Dec 17, 2024",
+              "lat": 50.050264,
+              "lng": 19.900522
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241217-155516-7B963161.jpg",
+              "takenAt": "2024-12-17T15:55:16",
+              "caption": "Dec 17, 2024 · 15:55",
+              "alt": "Kraków travel photo, Dec 17, 2024",
+              "lat": 50.067092,
+              "lng": 19.900097
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241229-232947-D3429FAF.jpg",
+              "takenAt": "2024-12-29T23:29:47",
+              "caption": "Dec 29, 2024 · 23:29",
+              "alt": "Kraków travel photo, Dec 29, 2024",
+              "lat": 50.066881,
+              "lng": 19.900231
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241230-154406-FC2F5847.jpg",
+              "takenAt": "2024-12-30T15:44:06",
+              "caption": "Dec 30, 2024 · 15:44",
+              "alt": "Kraków travel photo, Dec 30, 2024",
+              "lat": 50.066897,
+              "lng": 19.900692
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241231-235735-846F5C70.jpg",
+              "takenAt": "2024-12-31T23:57:35",
+              "caption": "Dec 31, 2024 · 23:57",
+              "alt": "Kraków travel photo, Dec 31, 2024",
+              "lat": 50.050267,
+              "lng": 19.933958
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20241231-235738-D480FF66.jpg",
+              "takenAt": "2024-12-31T23:57:38",
+              "caption": "Dec 31, 2024 · 23:57",
+              "alt": "Kraków travel photo, Dec 31, 2024",
+              "lat": 50.050256,
+              "lng": 19.933978
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20250103-045433-0DD0E36E.jpg",
+              "takenAt": "2025-01-03T04:54:33",
+              "caption": "Jan 3, 2025 · 04:54",
+              "alt": "Kraków travel photo, Jan 3, 2025",
+              "lat": 50.066858,
+              "lng": 19.900325
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20250104-172542-F446D89B.jpg",
+              "takenAt": "2025-01-04T17:25:42",
+              "caption": "Jan 4, 2025 · 17:25",
+              "alt": "Kraków travel photo, Jan 4, 2025",
+              "lat": 50.100286,
+              "lng": 20.050147
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20250113-180316-8E997384.jpg",
+              "takenAt": "2025-01-13T18:03:16",
+              "caption": "Jan 13, 2025 · 18:03",
+              "alt": "Kraków travel photo, Jan 13, 2025",
+              "lat": 50.067194,
+              "lng": 19.900036
+            },
+            {
+              "src": "assets/travel/photos/pl/krakow/20250114-214603-8B308E2A.jpg",
+              "takenAt": "2025-01-14T21:46:03",
+              "caption": "Jan 14, 2025 · 21:46",
+              "alt": "Kraków travel photo, Jan 14, 2025",
+              "lat": 50.050608,
+              "lng": 19.933625
+            }
+          ]
+        },
+        {
+          "id": "warsaw",
+          "name": "Warsaw",
+          "nameZh": "华沙",
+          "lat": 52.225431,
+          "lng": 20.992244,
+          "visitDate": "2024-11-19",
+          "firstVisit": "2024-11-19",
+          "lastVisit": "2025-01-07",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/pl/warsaw/20241119-201103-00615A6A.jpg",
+              "takenAt": "2024-11-19T20:11:03",
+              "caption": "Nov 19, 2024 · 20:11",
+              "alt": "Warsaw travel photo, Nov 19, 2024",
+              "lat": 52.233608,
+              "lng": 20.983986
+            },
+            {
+              "src": "assets/travel/photos/pl/warsaw/20241120-010800-FDE7E5DE.jpg",
+              "takenAt": "2024-11-20T01:08:00",
+              "caption": "Nov 20, 2024 · 01:08",
+              "alt": "Warsaw travel photo, Nov 20, 2024",
+              "lat": 52.21727,
+              "lng": 20.98375
+            },
+            {
+              "src": "assets/travel/photos/pl/warsaw/20241120-123118-52D1DD6E.jpg",
+              "takenAt": "2024-11-20T12:31:18",
+              "caption": "Nov 20, 2024 · 12:31",
+              "alt": "Warsaw travel photo, Nov 20, 2024",
+              "lat": 52.233592,
+              "lng": 21.017033
+            },
+            {
+              "src": "assets/travel/photos/pl/warsaw/20250107-103914-FD17D871.jpg",
+              "takenAt": "2025-01-07T10:39:14",
+              "caption": "Jan 7, 2025 · 10:39",
+              "alt": "Warsaw travel photo, Jan 7, 2025",
+              "lat": 52.21672,
+              "lng": 21.000503
+            }
+          ]
+        },
+        {
+          "id": "wieliczka",
+          "name": "Wieliczka",
+          "nameZh": "维利奇卡",
+          "lat": 49.967359,
+          "lng": 20.0505,
+          "visitDate": "2024-12-22",
+          "firstVisit": "2024-12-22",
+          "lastVisit": "2024-12-22",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/pl/wieliczka/20241222-161405-74AD0BC2.jpg",
+              "takenAt": "2024-12-22T16:14:05",
+              "caption": "Dec 22, 2024 · 16:14",
+              "alt": "Wieliczka travel photo, Dec 22, 2024",
+              "lat": 49.967359,
+              "lng": 20.0505
+            }
+          ]
+        },
+        {
+          "id": "myslenice",
+          "name": "Myślenice",
+          "nameZh": "梅希莱尼采",
+          "lat": 49.750343,
+          "lng": 19.967001,
+          "visitDate": "2024-12-24",
+          "firstVisit": "2024-12-24",
+          "lastVisit": "2024-12-25",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/pl/myslenice/20241224-200812-21DB6CFC.jpg",
+              "takenAt": "2024-12-24T20:08:12",
+              "caption": "Dec 24, 2024 · 20:08",
+              "alt": "Myślenice travel photo, Dec 24, 2024",
+              "lat": 49.750678,
+              "lng": 19.967034
+            },
+            {
+              "src": "assets/travel/photos/pl/myslenice/20241225-015939-3D04C7DE.jpg",
+              "takenAt": "2024-12-25T01:59:39",
+              "caption": "Dec 25, 2024 · 01:59",
+              "alt": "Myślenice travel photo, Dec 25, 2024",
+              "lat": 49.750008,
+              "lng": 19.966967
+            }
+          ]
+        },
+        {
+          "id": "gdansk",
+          "name": "Gdańsk",
+          "nameZh": "格但斯克",
+          "lat": 54.350008,
+          "lng": 18.633972,
+          "visitDate": "2025-01-07",
+          "firstVisit": "2025-01-07",
+          "lastVisit": "2025-01-07",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/pl/gdansk/20250107-144058-571183BD.jpg",
+              "takenAt": "2025-01-07T14:40:58",
+              "caption": "Jan 7, 2025 · 14:40",
+              "alt": "Gdańsk travel photo, Jan 7, 2025",
+              "lat": 54.350008,
+              "lng": 18.633972
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-09-30",
+      "visitDates": [
+        "2024-09-30",
+        "2024-10-05",
+        "2024-10-08",
+        "2024-10-16",
+        "2024-10-25",
+        "2024-10-26",
+        "2024-11-06",
+        "2024-11-11",
+        "2024-11-19",
+        "2024-11-20",
+        "2024-11-21",
+        "2024-12-06",
+        "2024-12-09",
+        "2024-12-11",
+        "2024-12-16",
+        "2024-12-17",
+        "2024-12-22",
+        "2024-12-24",
+        "2024-12-25",
+        "2024-12-29",
+        "2024-12-30",
+        "2024-12-31",
+        "2025-01-03",
+        "2025-01-04",
+        "2025-01-07",
+        "2025-01-13",
+        "2025-01-14"
+      ],
+      "visits": [
+        {
+          "date": "2024-09-30",
+          "endDate": "2024-09-30",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-10-05",
+          "endDate": "2024-10-08",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-10-16",
+          "endDate": "2024-10-16",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-10-25",
+          "endDate": "2024-10-26",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-11-06",
+          "endDate": "2024-11-06",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-11-11",
+          "endDate": "2024-11-11",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-11-19",
+          "endDate": "2024-11-21",
+          "cities": [
+            "Warsaw",
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-12-06",
+          "endDate": "2024-12-11",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-12-16",
+          "endDate": "2024-12-17",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-12-22",
+          "endDate": "2024-12-25",
+          "cities": [
+            "Wieliczka",
+            "Myślenice"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2024-12-29",
+          "endDate": "2025-01-07",
+          "cities": [
+            "Kraków",
+            "Warsaw",
+            "Gdańsk"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2025-01-13",
+          "endDate": "2025-01-14",
+          "cities": [
+            "Kraków"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "SK",
+      "countryNameEn": "Slovakia",
+      "countryNameZh": "斯洛伐克",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "ruzomberok",
+          "name": "Ružomberok",
+          "nameZh": "鲁容贝罗克",
+          "lat": 49.133747,
+          "lng": 19.283524,
+          "visitDate": "2024-10-11",
+          "firstVisit": "2024-10-11",
+          "lastVisit": "2024-10-11",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/sk/ruzomberok/20241011-084423-3BACA4BE.jpg",
+              "takenAt": "2024-10-11T08:44:23",
+              "caption": "Oct 11, 2024 · 08:44",
+              "alt": "Ružomberok travel photo, Oct 11, 2024",
+              "lat": 49.133681,
+              "lng": 19.283519
+            },
+            {
+              "src": "assets/travel/photos/sk/ruzomberok/20241011-084514-0FBDC068.jpg",
+              "takenAt": "2024-10-11T08:45:14",
+              "caption": "Oct 11, 2024 · 08:45",
+              "alt": "Ružomberok travel photo, Oct 11, 2024",
+              "lat": 49.133814,
+              "lng": 19.283528
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-10-11",
+      "visitDates": [
+        "2024-10-11"
+      ],
+      "visits": [
+        {
+          "date": "2024-10-11",
+          "endDate": "2024-10-11",
+          "cities": [
+            "Ružomberok"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "ES",
+      "countryNameEn": "Spain",
+      "countryNameZh": "西班牙",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "barcelona",
+          "name": "Barcelona",
+          "nameZh": "巴塞罗那",
+          "lat": 41.383981,
+          "lng": 2.16672,
+          "visitDate": "2025-02-10",
+          "firstVisit": "2025-02-10",
+          "lastVisit": "2025-02-10",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/es/barcelona/20250210-122201-320EACCE.jpg",
+              "takenAt": "2025-02-10T12:22:01",
+              "caption": "Feb 10, 2025 · 12:22",
+              "alt": "Barcelona travel photo, Feb 10, 2025",
+              "lat": 41.383495,
+              "lng": 2.166978
+            },
+            {
+              "src": "assets/travel/photos/es/barcelona/20250210-130748-45C4894B.jpg",
+              "takenAt": "2025-02-10T13:07:48",
+              "caption": "Feb 10, 2025 · 13:07",
+              "alt": "Barcelona travel photo, Feb 10, 2025",
+              "lat": 41.400636,
+              "lng": 2.16672
+            },
+            {
+              "src": "assets/travel/photos/es/barcelona/20250210-141323-64270F03.jpg",
+              "takenAt": "2025-02-10T14:13:23",
+              "caption": "Feb 10, 2025 · 14:13",
+              "alt": "Barcelona travel photo, Feb 10, 2025",
+              "lat": 41.4,
+              "lng": 2.166753
+            },
+            {
+              "src": "assets/travel/photos/es/barcelona/20250210-144814-A69E240F.jpg",
+              "takenAt": "2025-02-10T14:48:14",
+              "caption": "Feb 10, 2025 · 14:48",
+              "alt": "Barcelona travel photo, Feb 10, 2025",
+              "lat": 41.383981,
+              "lng": 2.150272
+            },
+            {
+              "src": "assets/travel/photos/es/barcelona/20250210-151108-5AA686CE.jpg",
+              "takenAt": "2025-02-10T15:11:08",
+              "caption": "Feb 10, 2025 · 15:11",
+              "alt": "Barcelona travel photo, Feb 10, 2025",
+              "lat": 41.383967,
+              "lng": 2.150025
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-10",
+      "visitDates": [
+        "2025-02-10"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-10",
+          "endDate": "2025-02-10",
+          "cities": [
+            "Barcelona"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "CH",
+      "countryNameEn": "Switzerland",
+      "countryNameZh": "瑞士",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "geneva",
+          "name": "Geneva",
+          "nameZh": "日内瓦",
+          "lat": 46.200586,
+          "lng": 6.133472,
+          "visitDate": "2024-11-15",
+          "firstVisit": "2024-11-15",
+          "lastVisit": "2024-11-15",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-134527-6FCA217B.jpg",
+              "takenAt": "2024-11-15T13:45:27",
+              "caption": "Nov 15, 2024 · 13:45",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.200431,
+              "lng": 6.133711
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-135118-E5559E5C.jpg",
+              "takenAt": "2024-11-15T13:51:18",
+              "caption": "Nov 15, 2024 · 13:51",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.200628,
+              "lng": 6.133467
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-142621-D6BE240A.jpg",
+              "takenAt": "2024-11-15T14:26:21",
+              "caption": "Nov 15, 2024 · 14:26",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.200586,
+              "lng": 6.150464
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-154321-5DE7BC8C.jpg",
+              "takenAt": "2024-11-15T15:43:21",
+              "caption": "Nov 15, 2024 · 15:43",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.216714,
+              "lng": 6.133345
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-154653-EAB59AAA.jpg",
+              "takenAt": "2024-11-15T15:46:53",
+              "caption": "Nov 15, 2024 · 15:46",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.217211,
+              "lng": 6.133828
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-171203-35B578B4.jpg",
+              "takenAt": "2024-11-15T17:12:03",
+              "caption": "Nov 15, 2024 · 17:12",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.200322,
+              "lng": 6.133472
+            },
+            {
+              "src": "assets/travel/photos/ch/geneva/20241115-172816-EEC68744.jpg",
+              "takenAt": "2024-11-15T17:28:16",
+              "caption": "Nov 15, 2024 · 17:28",
+              "alt": "Geneva travel photo, Nov 15, 2024",
+              "lat": 46.183767,
+              "lng": 6.11675
+            }
+          ]
+        },
+        {
+          "id": "grindelwald",
+          "name": "Grindelwald",
+          "nameZh": "格林德瓦",
+          "lat": 46.633748,
+          "lng": 8.033677,
+          "visitDate": "2024-11-16",
+          "firstVisit": "2024-11-16",
+          "lastVisit": "2024-11-16",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-123748-7652C720.jpg",
+              "takenAt": "2024-11-16T12:37:48",
+              "caption": "Nov 16, 2024 · 12:37",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.6171,
+              "lng": 8.017031
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-123757-C8EBB739.jpg",
+              "takenAt": "2024-11-16T12:37:57",
+              "caption": "Nov 16, 2024 · 12:37",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.617283,
+              "lng": 8.01695
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-133124-9A56D22B.jpg",
+              "takenAt": "2024-11-16T13:31:24",
+              "caption": "Nov 16, 2024 · 13:31",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.633789,
+              "lng": 8.033536
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-133133-DC2C133F.jpg",
+              "takenAt": "2024-11-16T13:31:33",
+              "caption": "Nov 16, 2024 · 13:31",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.633708,
+              "lng": 8.033453
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-134624-B2C3CA81.jpg",
+              "takenAt": "2024-11-16T13:46:24",
+              "caption": "Nov 16, 2024 · 13:46",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.633586,
+              "lng": 8.033897
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-135115-31FBDDBC.jpg",
+              "takenAt": "2024-11-16T13:51:15",
+              "caption": "Nov 16, 2024 · 13:51",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-140248-7B581C54.jpg",
+              "takenAt": "2024-11-16T14:02:48",
+              "caption": "Nov 16, 2024 · 14:02",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": null,
+              "lng": null
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-152006-06398A26.jpg",
+              "takenAt": "2024-11-16T15:20:06",
+              "caption": "Nov 16, 2024 · 15:20",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.650158,
+              "lng": 8.033817
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-160519-8E7F18E1.jpg",
+              "takenAt": "2024-11-16T16:05:19",
+              "caption": "Nov 16, 2024 · 16:05",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.650325,
+              "lng": 8.033972
+            },
+            {
+              "src": "assets/travel/photos/ch/grindelwald/20241116-162905-CAE0E0A2.jpg",
+              "takenAt": "2024-11-16T16:29:05",
+              "caption": "Nov 16, 2024 · 16:29",
+              "alt": "Grindelwald travel photo, Nov 16, 2024",
+              "lat": 46.633845,
+              "lng": 8.033886
+            }
+          ]
+        },
+        {
+          "id": "leissigen",
+          "name": "Leissigen",
+          "nameZh": "莱西根",
+          "lat": 46.650513,
+          "lng": 7.766903,
+          "visitDate": "2024-11-16",
+          "firstVisit": "2024-11-16",
+          "lastVisit": "2024-11-16",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/leissigen/20241116-094306-0DD62CB3.jpg",
+              "takenAt": "2024-11-16T09:43:06",
+              "caption": "Nov 16, 2024 · 09:43",
+              "alt": "Leissigen travel photo, Nov 16, 2024",
+              "lat": 46.65035,
+              "lng": 7.7671
+            },
+            {
+              "src": "assets/travel/photos/ch/leissigen/20241116-094311-AB5F5CAB.jpg",
+              "takenAt": "2024-11-16T09:43:11",
+              "caption": "Nov 16, 2024 · 09:43",
+              "alt": "Leissigen travel photo, Nov 16, 2024",
+              "lat": 46.650675,
+              "lng": 7.766706
+            }
+          ]
+        },
+        {
+          "id": "wilderswil",
+          "name": "Wilderswil",
+          "nameZh": "维尔德斯维尔",
+          "lat": 46.667141,
+          "lng": 7.858864,
+          "visitDate": "2024-11-16",
+          "firstVisit": "2024-11-16",
+          "lastVisit": "2024-11-16",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/wilderswil/20241116-095555-A905169D.jpg",
+              "takenAt": "2024-11-16T09:55:55",
+              "caption": "Nov 16, 2024 · 09:55",
+              "alt": "Wilderswil travel photo, Nov 16, 2024",
+              "lat": 46.66702,
+              "lng": 7.850531
+            },
+            {
+              "src": "assets/travel/photos/ch/wilderswil/20241116-120844-1144CF9A.jpg",
+              "takenAt": "2024-11-16T12:08:44",
+              "caption": "Nov 16, 2024 · 12:08",
+              "alt": "Wilderswil travel photo, Nov 16, 2024",
+              "lat": 46.667261,
+              "lng": 7.867197
+            }
+          ]
+        },
+        {
+          "id": "arth",
+          "name": "Arth",
+          "nameZh": "阿尔特",
+          "lat": 47.050083,
+          "lng": 8.483783,
+          "visitDate": "2024-11-17",
+          "firstVisit": "2024-11-17",
+          "lastVisit": "2024-11-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/arth/20241117-131055-7FD1386E.jpg",
+              "takenAt": "2024-11-17T13:10:55",
+              "caption": "Nov 17, 2024 · 13:10",
+              "alt": "Arth travel photo, Nov 17, 2024",
+              "lat": 47.050083,
+              "lng": 8.483783
+            }
+          ]
+        },
+        {
+          "id": "lucerne",
+          "name": "Lucerne",
+          "nameZh": "卢塞恩",
+          "lat": 47.033522,
+          "lng": 8.333981,
+          "visitDate": "2024-11-17",
+          "firstVisit": "2024-11-17",
+          "lastVisit": "2024-11-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/lucerne/20241117-112959-CE018A99.jpg",
+              "takenAt": "2024-11-17T11:29:59",
+              "caption": "Nov 17, 2024 · 11:29",
+              "alt": "Lucerne travel photo, Nov 17, 2024",
+              "lat": 47.033522,
+              "lng": 8.333981
+            }
+          ]
+        },
+        {
+          "id": "weggis",
+          "name": "Weggis",
+          "nameZh": "韦吉斯",
+          "lat": 47.016997,
+          "lng": 8.400295,
+          "visitDate": "2024-11-17",
+          "firstVisit": "2024-11-17",
+          "lastVisit": "2024-11-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/weggis/20241117-122919-AAFF5292.jpg",
+              "takenAt": "2024-11-17T12:29:19",
+              "caption": "Nov 17, 2024 · 12:29",
+              "alt": "Weggis travel photo, Nov 17, 2024",
+              "lat": 47.017281,
+              "lng": 8.400295
+            },
+            {
+              "src": "assets/travel/photos/ch/weggis/20241117-151203-010E0B76.jpg",
+              "takenAt": "2024-11-17T15:12:03",
+              "caption": "Nov 17, 2024 · 15:12",
+              "alt": "Weggis travel photo, Nov 17, 2024",
+              "lat": 47.016703,
+              "lng": 8.400656
+            },
+            {
+              "src": "assets/travel/photos/ch/weggis/20241117-151209-857EBB0F.jpg",
+              "takenAt": "2024-11-17T15:12:09",
+              "caption": "Nov 17, 2024 · 15:12",
+              "alt": "Weggis travel photo, Nov 17, 2024",
+              "lat": 47.016997,
+              "lng": 8.400295
+            }
+          ]
+        },
+        {
+          "id": "zurich",
+          "name": "Zürich",
+          "nameZh": "苏黎世",
+          "lat": 47.367014,
+          "lng": 8.533775,
+          "visitDate": "2024-11-17",
+          "firstVisit": "2024-11-17",
+          "lastVisit": "2024-11-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/ch/zurich/20241117-183331-98C5A2F8.jpg",
+              "takenAt": "2024-11-17T18:33:31",
+              "caption": "Nov 17, 2024 · 18:33",
+              "alt": "Zürich travel photo, Nov 17, 2024",
+              "lat": 47.367006,
+              "lng": 8.533759
+            },
+            {
+              "src": "assets/travel/photos/ch/zurich/20241117-183340-F4176566.jpg",
+              "takenAt": "2024-11-17T18:33:40",
+              "caption": "Nov 17, 2024 · 18:33",
+              "alt": "Zürich travel photo, Nov 17, 2024",
+              "lat": 47.367114,
+              "lng": 8.533775
+            },
+            {
+              "src": "assets/travel/photos/ch/zurich/20241117-184245-E22C090E.jpg",
+              "takenAt": "2024-11-17T18:42:45",
+              "caption": "Nov 17, 2024 · 18:42",
+              "alt": "Zürich travel photo, Nov 17, 2024",
+              "lat": 47.367014,
+              "lng": 8.533861
+            }
+          ]
+        }
+      ],
+      "visitDate": "2024-11-15",
+      "visitDates": [
+        "2024-11-15",
+        "2024-11-16",
+        "2024-11-17"
+      ],
+      "visits": [
+        {
+          "date": "2024-11-15",
+          "endDate": "2024-11-17",
+          "cities": [
+            "Geneva",
+            "Leissigen",
+            "Wilderswil",
+            "Grindelwald",
+            "Lucerne",
+            "Weggis",
+            "Arth",
+            "Zürich"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "TW",
+      "countryNameEn": "Taiwan",
+      "countryNameZh": "台湾",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "taipei",
+          "name": "Taipei",
+          "nameZh": "台北",
+          "lat": 25.033981,
+          "lng": 121.533406,
+          "visitDate": "2025-02-17",
+          "firstVisit": "2025-02-17",
+          "lastVisit": "2025-02-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/taipei/20250217-163201-A71CE4CC.jpg",
+              "takenAt": "2025-02-17T16:32:01",
+              "caption": "Feb 17, 2025 · 16:32",
+              "alt": "Taipei travel photo, Feb 17, 2025",
+              "lat": 25.033567,
+              "lng": 121.500664
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250217-172231-1F9306EF.jpg",
+              "takenAt": "2025-02-17T17:22:31",
+              "caption": "Feb 17, 2025 · 17:22",
+              "alt": "Taipei travel photo, Feb 17, 2025",
+              "lat": 25.033347,
+              "lng": 121.516731
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250217-172606-D5A2A3A7.jpg",
+              "takenAt": "2025-02-17T17:26:06",
+              "caption": "Feb 17, 2025 · 17:26",
+              "alt": "Taipei travel photo, Feb 17, 2025",
+              "lat": 25.033728,
+              "lng": 121.517364
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250217-173206-710DF60D.jpg",
+              "takenAt": "2025-02-17T17:32:06",
+              "caption": "Feb 17, 2025 · 17:32",
+              "alt": "Taipei travel photo, Feb 17, 2025",
+              "lat": 25.033981,
+              "lng": 121.516767
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250217-173215-B6BA351B.jpg",
+              "takenAt": "2025-02-17T17:32:15",
+              "caption": "Feb 17, 2025 · 17:32",
+              "alt": "Taipei travel photo, Feb 17, 2025",
+              "lat": 25.034022,
+              "lng": 121.516667
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-103114-24D84B30.jpg",
+              "takenAt": "2025-02-18T10:31:14",
+              "caption": "Feb 18, 2025 · 10:31",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033392,
+              "lng": 121.500561
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-103241-CAAABC14.jpg",
+              "takenAt": "2025-02-18T10:32:41",
+              "caption": "Feb 18, 2025 · 10:32",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033358,
+              "lng": 121.500334
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-122406-DD275AAB.jpg",
+              "takenAt": "2025-02-18T12:24:06",
+              "caption": "Feb 18, 2025 · 12:24",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100603,
+              "lng": 121.533786
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-123350-B11D8CD6.jpg",
+              "takenAt": "2025-02-18T12:33:50",
+              "caption": "Feb 18, 2025 · 12:33",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.1006,
+              "lng": 121.533461
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-125649-4CF6B60C.jpg",
+              "takenAt": "2025-02-18T12:56:49",
+              "caption": "Feb 18, 2025 · 12:56",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100092,
+              "lng": 121.533511
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-131453-2592FDEB.jpg",
+              "takenAt": "2025-02-18T13:14:53",
+              "caption": "Feb 18, 2025 · 13:14",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100369,
+              "lng": 121.534003
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-135334-F8DED304.jpg",
+              "takenAt": "2025-02-18T13:53:34",
+              "caption": "Feb 18, 2025 · 13:53",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100103,
+              "lng": 121.534003
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-135852-AC7AEEF8.jpg",
+              "takenAt": "2025-02-18T13:58:52",
+              "caption": "Feb 18, 2025 · 13:58",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100214,
+              "lng": 121.533345
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-142855-1C6EC2B4.jpg",
+              "takenAt": "2025-02-18T14:28:55",
+              "caption": "Feb 18, 2025 · 14:28",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100114,
+              "lng": 121.533406
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-143425-6033B0D2.jpg",
+              "takenAt": "2025-02-18T14:34:25",
+              "caption": "Feb 18, 2025 · 14:34",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.100647,
+              "lng": 121.533361
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-170038-9130F5EA.jpg",
+              "takenAt": "2025-02-18T17:00:38",
+              "caption": "Feb 18, 2025 · 17:00",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033506,
+              "lng": 121.550064
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250218-172046-58C9DEB2.jpg",
+              "takenAt": "2025-02-18T17:20:46",
+              "caption": "Feb 18, 2025 · 17:20",
+              "alt": "Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033542,
+              "lng": 121.550064
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250219-080546-0360F585.jpg",
+              "takenAt": "2025-02-19T08:05:46",
+              "caption": "Feb 19, 2025 · 08:05",
+              "alt": "Taipei travel photo, Feb 19, 2025",
+              "lat": 25.01682,
+              "lng": 121.567289
+            },
+            {
+              "src": "assets/travel/photos/tw/taipei/20250219-082105-DCA23779.jpg",
+              "takenAt": "2025-02-19T08:21:05",
+              "caption": "Feb 19, 2025 · 08:21",
+              "alt": "Taipei travel photo, Feb 19, 2025",
+              "lat": 25.016981,
+              "lng": 121.567172
+            }
+          ]
+        },
+        {
+          "id": "taoyuan",
+          "name": "Taoyuan",
+          "nameZh": "桃园",
+          "lat": 25.067066,
+          "lng": 121.233546,
+          "visitDate": "2025-02-17",
+          "firstVisit": "2025-02-17",
+          "lastVisit": "2025-02-17",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/taoyuan/20250217-145019-A47C3C0C.jpg",
+              "takenAt": "2025-02-17T14:50:19",
+              "caption": "Feb 17, 2025 · 14:50",
+              "alt": "Taoyuan travel photo, Feb 17, 2025",
+              "lat": 25.067197,
+              "lng": 121.233567
+            },
+            {
+              "src": "assets/travel/photos/tw/taoyuan/20250217-152629-4F1517C8.jpg",
+              "takenAt": "2025-02-17T15:26:29",
+              "caption": "Feb 17, 2025 · 15:26",
+              "alt": "Taoyuan travel photo, Feb 17, 2025",
+              "lat": 25.066936,
+              "lng": 121.233525
+            }
+          ]
+        },
+        {
+          "id": "new-taipei",
+          "name": "New Taipei",
+          "nameZh": "新北",
+          "lat": 25.033914,
+          "lng": 121.483587,
+          "visitDate": "2025-02-18",
+          "firstVisit": "2025-02-18",
+          "lastVisit": "2025-02-18",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/new-taipei/20250218-192428-ED1608E3.jpg",
+              "takenAt": "2025-02-18T19:24:28",
+              "caption": "Feb 18, 2025 · 19:24",
+              "alt": "New Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033975,
+              "lng": 121.483614
+            },
+            {
+              "src": "assets/travel/photos/tw/new-taipei/20250218-193131-8F46E628.jpg",
+              "takenAt": "2025-02-18T19:31:31",
+              "caption": "Feb 18, 2025 · 19:31",
+              "alt": "New Taipei travel photo, Feb 18, 2025",
+              "lat": 25.033853,
+              "lng": 121.483561
+            }
+          ]
+        },
+        {
+          "id": "changhua",
+          "name": "Changhua",
+          "nameZh": "彰化",
+          "lat": 24.066895,
+          "lng": 120.533406,
+          "visitDate": "2025-02-19",
+          "firstVisit": "2025-02-19",
+          "lastVisit": "2025-02-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/changhua/20250219-172436-F98FEEF7.jpg",
+              "takenAt": "2025-02-19T17:24:36",
+              "caption": "Feb 19, 2025 · 17:24",
+              "alt": "Changhua travel photo, Feb 19, 2025",
+              "lat": 24.066895,
+              "lng": 120.533406
+            }
+          ]
+        },
+        {
+          "id": "puli",
+          "name": "Puli",
+          "nameZh": "埔里",
+          "lat": 23.933575,
+          "lng": 120.933922,
+          "visitDate": "2025-02-19",
+          "firstVisit": "2025-02-19",
+          "lastVisit": "2025-02-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/puli/20250219-154426-A5587D20.jpg",
+              "takenAt": "2025-02-19T15:44:26",
+              "caption": "Feb 19, 2025 · 15:44",
+              "alt": "Puli travel photo, Feb 19, 2025",
+              "lat": 23.933575,
+              "lng": 120.933922
+            }
+          ]
+        },
+        {
+          "id": "tainan",
+          "name": "Tainan",
+          "nameZh": "台南",
+          "lat": 22.992006,
+          "lng": 120.183903,
+          "visitDate": "2025-02-19",
+          "firstVisit": "2025-02-19",
+          "lastVisit": "2025-02-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/tainan/20250219-222046-63DD5E90.jpg",
+              "takenAt": "2025-02-19T22:20:46",
+              "caption": "Feb 19, 2025 · 22:20",
+              "alt": "Tainan travel photo, Feb 19, 2025",
+              "lat": 22.983661,
+              "lng": 120.184022
+            },
+            {
+              "src": "assets/travel/photos/tw/tainan/20250219-232020-A5631F9C.jpg",
+              "takenAt": "2025-02-19T23:20:20",
+              "caption": "Feb 19, 2025 · 23:20",
+              "alt": "Tainan travel photo, Feb 19, 2025",
+              "lat": 23.00035,
+              "lng": 120.183783
+            }
+          ]
+        },
+        {
+          "id": "yuchi",
+          "name": "Yuchi",
+          "nameZh": "鱼池",
+          "lat": 23.850108,
+          "lng": 120.900078,
+          "visitDate": "2025-02-19",
+          "firstVisit": "2025-02-19",
+          "lastVisit": "2025-02-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/tw/yuchi/20250219-115625-D1522684.jpg",
+              "takenAt": "2025-02-19T11:56:25",
+              "caption": "Feb 19, 2025 · 11:56",
+              "alt": "Yuchi travel photo, Feb 19, 2025",
+              "lat": 23.850606,
+              "lng": 120.900297
+            },
+            {
+              "src": "assets/travel/photos/tw/yuchi/20250219-124426-108025A4.jpg",
+              "takenAt": "2025-02-19T12:44:26",
+              "caption": "Feb 19, 2025 · 12:44",
+              "alt": "Yuchi travel photo, Feb 19, 2025",
+              "lat": 23.850097,
+              "lng": 120.900047
+            },
+            {
+              "src": "assets/travel/photos/tw/yuchi/20250219-124520-DC192F7D.jpg",
+              "takenAt": "2025-02-19T12:45:20",
+              "caption": "Feb 19, 2025 · 12:45",
+              "alt": "Yuchi travel photo, Feb 19, 2025",
+              "lat": 23.850108,
+              "lng": 120.900078
+            }
+          ]
+        }
+      ],
+      "visitDate": "2025-02-17",
+      "visitDates": [
+        "2025-02-17",
+        "2025-02-18",
+        "2025-02-19"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-17",
+          "endDate": "2025-02-19",
+          "cities": [
+            "Taoyuan",
+            "Taipei",
+            "New Taipei",
+            "Yuchi",
+            "Puli",
+            "Changhua",
+            "Tainan"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "photos": [],
+      "notes": ""
+    },
+    {
+      "countryCode": "TH",
+      "countryNameEn": "Thailand",
+      "countryNameZh": "泰国",
+      "continent": "Asia",
+      "visited": true,
+      "cities": [
+        {
+          "id": "chiang-khong",
+          "name": "Chiang Khong",
+          "nameZh": "清孔",
+          "lat": 20.225167,
+          "lng": 100.425507,
+          "visitDate": "2026-01-18",
+          "firstVisit": "2026-01-18",
+          "lastVisit": "2026-01-19",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/chiang-khong/20260118-182917-05604481.jpg",
+              "takenAt": "2026-01-18T18:29:17",
+              "caption": "Jan 18, 2026 · 18:29",
+              "alt": "Chiang Khong travel photo, Jan 18, 2026",
+              "lat": 20.200106,
+              "lng": 100.450339
+            },
+            {
+              "src": "assets/travel/photos/th/chiang-khong/20260119-014103-83E4A1CA.jpg",
+              "takenAt": "2026-01-19T01:41:03",
+              "caption": "Jan 19, 2026 · 01:41",
+              "alt": "Chiang Khong travel photo, Jan 19, 2026",
+              "lat": 20.250228,
+              "lng": 100.400675
+            }
+          ]
+        },
+        {
+          "id": "chiang-mai",
+          "name": "Chiang Mai",
+          "nameZh": "清迈",
+          "lat": 18.775302,
+          "lng": 98.966909,
+          "visitDate": "2026-01-21",
+          "firstVisit": "2026-01-21",
+          "lastVisit": "2026-01-22",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/chiang-mai/20260121-191637-83819924.jpg",
+              "takenAt": "2026-01-21T19:16:37",
+              "caption": "Jan 21, 2026 · 19:16",
+              "alt": "Chiang Mai travel photo, Jan 21, 2026",
+              "lat": 18.783542,
+              "lng": 98.966672
+            },
+            {
+              "src": "assets/travel/photos/th/chiang-mai/20260122-180652-32C94975.jpg",
+              "takenAt": "2026-01-22T18:06:52",
+              "caption": "Jan 22, 2026 · 18:06",
+              "alt": "Chiang Mai travel photo, Jan 22, 2026",
+              "lat": 18.767061,
+              "lng": 98.967145
+            }
+          ]
+        },
+        {
+          "id": "lampang",
+          "name": "Lampang",
+          "nameZh": "南邦",
+          "lat": 18.250588,
+          "lng": 99.667014,
+          "visitDate": "2026-01-29",
+          "firstVisit": "2026-01-29",
+          "lastVisit": "2026-01-29",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/lampang/20260129-175130-B5A676E0.jpg",
+              "takenAt": "2026-01-29T17:51:30",
+              "caption": "Jan 29, 2026 · 17:51",
+              "alt": "Lampang travel photo, Jan 29, 2026",
+              "lat": 18.267236,
+              "lng": 99.466861
+            },
+            {
+              "src": "assets/travel/photos/th/lampang/20260129-190308-1049881C.jpg",
+              "takenAt": "2026-01-29T19:03:08",
+              "caption": "Jan 29, 2026 · 19:03",
+              "alt": "Lampang travel photo, Jan 29, 2026",
+              "lat": 18.233939,
+              "lng": 99.867167
+            }
+          ]
+        },
+        {
+          "id": "phitsanulok",
+          "name": "Phitsanulok",
+          "nameZh": "彭世洛",
+          "lat": 16.733839,
+          "lng": 100.250481,
+          "visitDate": "2026-01-29",
+          "firstVisit": "2026-01-29",
+          "lastVisit": "2026-01-29",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/phitsanulok/20260129-231022-8ED3A552.jpg",
+              "takenAt": "2026-01-29T23:10:22",
+              "caption": "Jan 29, 2026 · 23:10",
+              "alt": "Phitsanulok travel photo, Jan 29, 2026",
+              "lat": 16.733839,
+              "lng": 100.250481
+            }
+          ]
+        },
+        {
+          "id": "bangkok",
+          "name": "Bangkok",
+          "nameZh": "曼谷",
+          "lat": 13.733864,
+          "lng": 100.517183,
+          "visitDate": "2026-01-30",
+          "firstVisit": "2026-01-30",
+          "lastVisit": "2026-10-05",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/bangkok/20260130-063942-1D6E0E68.jpg",
+              "takenAt": "2026-01-30T06:39:42",
+              "caption": "Jan 30, 2026 · 06:39",
+              "alt": "Bangkok travel photo, Jan 30, 2026",
+              "lat": 13.767281,
+              "lng": 100.516895
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20260131-191814-0A722769.jpg",
+              "takenAt": "2026-01-31T19:18:14",
+              "caption": "Jan 31, 2026 · 19:18",
+              "alt": "Bangkok travel photo, Jan 31, 2026",
+              "lat": 13.733817,
+              "lng": 100.500511
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20260131-195542-655C04FC.jpg",
+              "takenAt": "2026-01-31T19:55:42",
+              "caption": "Jan 31, 2026 · 19:55",
+              "alt": "Bangkok travel photo, Jan 31, 2026",
+              "lat": 13.733342,
+              "lng": 100.500034
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20260131-201020-A70C4207.jpg",
+              "takenAt": "2026-01-31T20:10:20",
+              "caption": "Jan 31, 2026 · 20:10",
+              "alt": "Bangkok travel photo, Jan 31, 2026",
+              "lat": 13.733864,
+              "lng": 100.517286
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20260202-073348-A715D984.jpg",
+              "takenAt": "2026-02-02T07:33:48",
+              "caption": "Feb 2, 2026 · 07:33",
+              "alt": "Bangkok travel photo, Feb 2, 2026",
+              "lat": 13.750156,
+              "lng": 100.500136
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20260202-075708-B099612E.jpg",
+              "takenAt": "2026-02-02T07:57:08",
+              "caption": "Feb 2, 2026 · 07:57",
+              "alt": "Bangkok travel photo, Feb 2, 2026",
+              "lat": 13.750314,
+              "lng": 100.516975
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261002-150252-52DADD25.jpg",
+              "takenAt": "2026-10-02T15:02:52",
+              "caption": "Oct 2, 2026 · 15:02",
+              "alt": "Bangkok travel photo, Oct 2, 2026",
+              "lat": 13.733703,
+              "lng": 100.633817
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261002-150739-5F2DFE36.jpg",
+              "takenAt": "2026-10-02T15:07:39",
+              "caption": "Oct 2, 2026 · 15:07",
+              "alt": "Bangkok travel photo, Oct 2, 2026",
+              "lat": 13.733789,
+              "lng": 100.633397
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261002-155212-CB899926.jpg",
+              "takenAt": "2026-10-02T15:52:12",
+              "caption": "Oct 2, 2026 · 15:52",
+              "alt": "Bangkok travel photo, Oct 2, 2026",
+              "lat": 13.767139,
+              "lng": 100.616825
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261002-182246-BE21E4C0.jpg",
+              "takenAt": "2026-10-02T18:22:46",
+              "caption": "Oct 2, 2026 · 18:22",
+              "alt": "Bangkok travel photo, Oct 2, 2026",
+              "lat": 13.767169,
+              "lng": 100.616939
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261004-180455-368E1FDA.jpg",
+              "takenAt": "2026-10-04T18:04:55",
+              "caption": "Oct 4, 2026 · 18:04",
+              "alt": "Bangkok travel photo, Oct 4, 2026",
+              "lat": 13.750592,
+              "lng": 100.533933
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261005-101453-958E681B.jpg",
+              "takenAt": "2026-10-05T10:14:53",
+              "caption": "Oct 5, 2026 · 10:14",
+              "alt": "Bangkok travel photo, Oct 5, 2026",
+              "lat": 13.750461,
+              "lng": 100.517183
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261005-105445-6A39AD91.jpg",
+              "takenAt": "2026-10-05T10:54:45",
+              "caption": "Oct 5, 2026 · 10:54",
+              "alt": "Bangkok travel photo, Oct 5, 2026",
+              "lat": 13.716781,
+              "lng": 100.51687
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261005-114107-6F1CB044.jpg",
+              "takenAt": "2026-10-05T11:41:07",
+              "caption": "Oct 5, 2026 · 11:41",
+              "alt": "Bangkok travel photo, Oct 5, 2026",
+              "lat": 13.71725,
+              "lng": 100.517139
+            },
+            {
+              "src": "assets/travel/photos/th/bangkok/20261005-120157-6DF4B03D.jpg",
+              "takenAt": "2026-10-05T12:01:57",
+              "caption": "Oct 5, 2026 · 12:01",
+              "alt": "Bangkok travel photo, Oct 5, 2026",
+              "lat": 13.717333,
+              "lng": 100.517292
+            }
+          ]
+        },
+        {
+          "id": "pattaya",
+          "name": "Pattaya",
+          "nameZh": "芭提雅",
+          "lat": 12.933447,
+          "lng": 100.891921,
+          "visitDate": "2026-10-03",
+          "firstVisit": "2026-10-03",
+          "lastVisit": "2026-10-03",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-080833-BB4E736D.jpg",
+              "takenAt": "2026-10-03T08:08:33",
+              "caption": "Oct 3, 2026 · 08:08",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933947,
+              "lng": 100.900356
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-081538-AD4E082E.jpg",
+              "takenAt": "2026-10-03T08:15:38",
+              "caption": "Oct 3, 2026 · 08:15",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933711,
+              "lng": 100.883347
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-093054-FA2E762A.jpg",
+              "takenAt": "2026-10-03T09:30:54",
+              "caption": "Oct 3, 2026 · 09:30",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.950381,
+              "lng": 100.883606
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-093208-0B0C289C.jpg",
+              "takenAt": "2026-10-03T09:32:08",
+              "caption": "Oct 3, 2026 · 09:32",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.950147,
+              "lng": 100.883428
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-095504-06C98287.jpg",
+              "takenAt": "2026-10-03T09:55:04",
+              "caption": "Oct 3, 2026 · 09:55",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.917328,
+              "lng": 100.850117
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-105600-146B9454.jpg",
+              "takenAt": "2026-10-03T10:56:00",
+              "caption": "Oct 3, 2026 · 10:56",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.817239,
+              "lng": 100.900606
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-114539-B7F3C223.jpg",
+              "takenAt": "2026-10-03T11:45:39",
+              "caption": "Oct 3, 2026 · 11:45",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.833875,
+              "lng": 100.900236
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-115500-59F47C41.jpg",
+              "takenAt": "2026-10-03T11:55:00",
+              "caption": "Oct 3, 2026 · 11:55",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.833695,
+              "lng": 100.900442
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-143520-3B578C72.jpg",
+              "takenAt": "2026-10-03T14:35:20",
+              "caption": "Oct 3, 2026 · 14:35",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933522,
+              "lng": 100.867117
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-162709-8E35323C.jpg",
+              "takenAt": "2026-10-03T16:27:09",
+              "caption": "Oct 3, 2026 · 16:27",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933464,
+              "lng": 100.883411
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-170214-7A34FA54.jpg",
+              "takenAt": "2026-10-03T17:02:14",
+              "caption": "Oct 3, 2026 · 17:02",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933395,
+              "lng": 100.916939
+            },
+            {
+              "src": "assets/travel/photos/th/pattaya/20261003-174349-3C43C209.jpg",
+              "takenAt": "2026-10-03T17:43:49",
+              "caption": "Oct 3, 2026 · 17:43",
+              "alt": "Pattaya travel photo, Oct 3, 2026",
+              "lat": 12.933431,
+              "lng": 100.916839
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "notes": "",
+      "visitDate": "2026-01-18",
+      "visitDates": [
+        "2026-01-18",
+        "2026-01-19",
+        "2026-01-21",
+        "2026-01-22",
+        "2026-01-29",
+        "2026-01-30",
+        "2026-01-31",
+        "2026-02-02",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05"
+      ],
+      "visits": [
+        {
+          "date": "2026-01-18",
+          "endDate": "2026-01-22",
+          "cities": [
+            "Chiang Khong",
+            "Chiang Mai"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2026-01-29",
+          "endDate": "2026-02-02",
+          "cities": [
+            "Lampang",
+            "Phitsanulok",
+            "Bangkok"
+          ],
+          "notes": "",
+          "photos": []
+        },
+        {
+          "date": "2026-10-02",
+          "endDate": "2026-10-05",
+          "cities": [
+            "Bangkok",
+            "Pattaya"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ]
+    }
+  ],
   "recordTemplate": {
     "countryCode": "",
-    "countryNameZh": "",
     "countryNameEn": "",
+    "countryNameZh": "",
     "continent": "",
     "visited": false,
     "visitDate": "",
     "visitDates": [],
+    "visits": [
+      {
+        "date": "",
+        "endDate": "",
+        "cities": [],
+        "notes": "",
+        "photos": []
+      }
+    ],
     "cities": [
       {
+        "id": "",
         "name": "",
         "nameZh": "",
         "lat": null,
         "lng": null,
         "visitDate": "",
         "note": "",
-        "photos": []
+        "photos": [
+          {
+            "src": "",
+            "takenAt": "",
+            "caption": "",
+            "alt": ""
+          }
+        ]
       }
     ],
     "photos": [],

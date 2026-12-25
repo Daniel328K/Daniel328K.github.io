@@ -6,17 +6,42 @@
   const TEXTURE_URLS = {
     earth: "assets/travel/textures/earth-blue-marble.jpg",
     bump: "assets/travel/textures/earth-topology.png",
-    sky: "assets/travel/textures/night-sky.png",
   };
+  const MICROSTATE_CODES = new Set([
+    "AD",
+    "BH",
+    "FM",
+    "KI",
+    "KM",
+    "LI",
+    "MC",
+    "MH",
+    "MT",
+    "MV",
+    "NR",
+    "PW",
+    "SC",
+    "SG",
+    "SM",
+    "ST",
+    "TO",
+    "TV",
+    "VA",
+    "WS",
+  ]);
   const INITIAL_VIEW = { lat: 21, lng: 105, altitude: 2.05 };
   const INTERACTION_RESUME_DELAY = 2600;
   const WHEEL_RESUME_DELAY = 850;
+  const DATA_TIMEOUT = 25000;
+  const STARTUP_TIMEOUT = 40000;
+  const GLOBE_READY_GRACE = 4500;
 
   const dom = {
     experience: document.querySelector("#travel-experience"),
     viewport: document.querySelector("#globe-viewport"),
     container: document.querySelector("#globe-container"),
     loading: document.querySelector("#globe-loading"),
+    loadingLabel: document.querySelector("#globe-loading-label"),
     fallback: document.querySelector("#globe-fallback"),
     fallbackMessage: document.querySelector("#globe-fallback-message"),
     retry: document.querySelector("#globe-retry"),
@@ -60,9 +85,11 @@
     featureByCode: new Map(),
     travelByCode: new Map(),
     cityPoints: [],
+    microstatePoints: [],
     selectedCode: null,
     activeCityIndex: null,
     hoveredCountryCode: null,
+    hoveredMicrostateCode: null,
     hoveredPointKey: null,
     panelOpen: false,
     isInteracting: false,
@@ -78,6 +105,9 @@
     lightboxIndex: 0,
     lightboxReturnFocus: null,
     resizeObserver: null,
+    startupWatchdog: null,
+    globeReadyTimer: null,
+    startupCompleted: false,
   };
 
   function escapeHTML(value) {
@@ -128,6 +158,7 @@
             src: safeAssetUrl(photo),
             caption: `Travel photo ${index + 1}`,
             alt: `Travel photo ${index + 1}`,
+            takenAt: "",
           };
         }
 
@@ -147,6 +178,7 @@
           src,
           caption: caption || `Travel photo ${index + 1}`,
           alt: alt || `Travel photo ${index + 1}`,
+          takenAt: String(photo.takenAt ?? photo.date ?? "").trim(),
         };
       })
       .filter(Boolean);
@@ -172,12 +204,13 @@
       return null;
     }
 
-    const name = String(city.name ?? city.nameEn ?? city.city ?? "").trim();
-    const nameZh = String(city.nameZh ?? city.zhName ?? "").trim();
+    const name = String(
+      city.name ?? city.cityName ?? city.nameEn ?? city.city ?? "",
+    ).trim();
     const lat = toCoordinate(city.lat ?? city.latitude, -90, 90);
     const lng = toCoordinate(city.lng ?? city.lon ?? city.longitude, -180, 180);
 
-    if (!name && !nameZh && lat === null && lng === null) {
+    if (!name && lat === null && lng === null) {
       return null;
     }
 
@@ -185,12 +218,13 @@
       key: `${countryCode}:${index}`,
       cityIndex: index,
       countryCode,
-      name: name || nameZh,
+      name: name || "Unnamed city",
       nameEn: name,
-      nameZh,
+      nameZh: String(city.nameZh ?? "").trim(),
       lat,
       lng,
       visitDate: String(city.visitDate ?? city.date ?? "").trim(),
+      lastVisit: String(city.lastVisit ?? city.lastVisitDate ?? "").trim(),
       note: String(city.note ?? city.notes ?? "").trim(),
       photos: normalizePhotos(city.photos),
     };
@@ -257,8 +291,13 @@
 
       records.set(countryCode, {
         countryCode,
-        countryNameZh: String(entry.countryNameZh ?? entry.nameZh ?? "").trim(),
-        countryNameEn: String(entry.countryNameEn ?? entry.nameEn ?? "").trim(),
+        countryNameEn: String(
+          entry.countryNameEn ??
+            entry.countryName ??
+            entry.nameEn ??
+            entry.name ??
+            "",
+        ).trim(),
         continent: String(entry.continent ?? "").trim(),
         visited,
         visitDate: String(entry.visitDate ?? visitDates[0] ?? "").trim(),
@@ -304,11 +343,6 @@
     ).trim();
   }
 
-  function getFeatureChineseName(feature) {
-    const properties = feature?.properties ?? {};
-    return String(properties.NAME_ZH || properties.NAME || "").trim();
-  }
-
   function getRecord(countryCode) {
     return state.travelByCode.get(normalizeCountryCode(countryCode)) ?? null;
   }
@@ -327,9 +361,6 @@
       nameEn:
         record?.countryNameEn ||
         (geoFeature ? getFeatureEnglishName(geoFeature) : code || "Unknown"),
-      nameZh:
-        record?.countryNameZh ||
-        (geoFeature ? getFeatureChineseName(geoFeature) : ""),
       continent:
         record?.continent ||
         String(geoFeature?.properties?.CONTINENT ?? "").replace(
@@ -469,6 +500,18 @@
     dom.notice.hidden = false;
   }
 
+  function clearStartupTimers() {
+    window.clearTimeout(state.startupWatchdog);
+    window.clearTimeout(state.globeReadyTimer);
+    window.clearTimeout(window.__travelStartupTimer);
+  }
+
+  function setLoadingMessage(message) {
+    if (dom.loadingLabel) {
+      dom.loadingLabel.textContent = message;
+    }
+  }
+
   function announce(message) {
     dom.liveRegion.textContent = "";
     window.setTimeout(() => {
@@ -477,6 +520,8 @@
   }
 
   function showFatal(message) {
+    state.startupCompleted = true;
+    clearStartupTimers();
     dom.loading.classList.add("is-hidden");
     dom.fallback.hidden = false;
     dom.fallbackMessage.textContent = message;
@@ -484,27 +529,81 @@
   }
 
   function hideLoading() {
+    state.startupCompleted = true;
+    clearStartupTimers();
     dom.loading.classList.add("is-hidden");
     dom.experience.setAttribute("aria-busy", "false");
   }
 
   async function fetchJSON(url) {
-    const response = await fetch(url, { cache: "no-cache" });
+    const controller =
+      typeof AbortController === "function" ? new AbortController() : null;
+    const timeoutId = controller
+      ? window.setTimeout(() => controller.abort(), DATA_TIMEOUT)
+      : null;
 
-    if (!response.ok) {
-      throw new Error(`${url} returned ${response.status}.`);
+    try {
+      const response = await fetch(url, {
+        cache: "no-store",
+        signal: controller?.signal,
+      });
+
+      if (!response.ok) {
+        throw new Error(`${url} returned ${response.status}.`);
+      }
+
+      return await response.json();
+    } catch (error) {
+      if (error?.name === "AbortError") {
+        throw new Error(`${url} timed out after ${DATA_TIMEOUT}ms.`);
+      }
+
+      throw error;
+    } finally {
+      if (timeoutId) {
+        window.clearTimeout(timeoutId);
+      }
     }
-
-    return response.json();
   }
 
-  function canLoadImage(src) {
-    return new Promise((resolve) => {
-      const image = new Image();
-      image.onload = () => resolve(src);
-      image.onerror = () => resolve(null);
-      image.src = src;
-    });
+  function buildMicrostatePoints() {
+    return state.countries
+      .filter((feature) => MICROSTATE_CODES.has(getFeatureCode(feature)))
+      .map((feature) => {
+        const properties = feature.properties ?? {};
+        const lat = toCoordinate(
+          properties.LABEL_Y ?? properties.LATITUDE,
+          -90,
+          90,
+        );
+        const lng = toCoordinate(
+          properties.LABEL_X ?? properties.LONGITUDE,
+          -180,
+          180,
+        );
+
+        if (lat === null || lng === null) {
+          return null;
+        }
+
+        return {
+          key: `country:${getFeatureCode(feature)}`,
+          kind: "country",
+          countryCode: getFeatureCode(feature),
+          nameEn: getFeatureEnglishName(feature),
+          lat,
+          lng,
+          feature,
+        };
+      })
+      .filter(Boolean);
+  }
+
+  function settlePromise(promise) {
+    return promise.then(
+      (value) => ({ status: "fulfilled", value }),
+      (reason) => ({ status: "rejected", reason }),
+    );
   }
 
   function buildCityPoints() {
@@ -526,7 +625,6 @@
           lat: city.lat,
           lng: city.lng,
           countryNameEn: identity.nameEn,
-          countryNameZh: identity.nameZh,
         });
       });
     });
@@ -538,50 +636,50 @@
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#f3bd62";
+      return "#dfa253";
     }
 
     if (isCountryVisited(code)) {
-      return state.hoveredCountryCode === code ? "#63bdff" : "#2e8fe8";
+      return state.hoveredCountryCode === code ? "#df8766" : "#c96a4c";
     }
 
     if (state.hoveredCountryCode === code) {
-      return "#2b4054";
+      return "#b7856e";
     }
 
-    return "#172532";
+    return "#c9a48e";
   }
 
   function getPolygonSideColor(feature) {
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "rgba(243, 189, 98, 0.78)";
+      return "rgba(204, 139, 59, 0.88)";
     }
 
     if (isCountryVisited(code)) {
-      return "rgba(31, 116, 197, 0.72)";
+      return "rgba(158, 76, 54, 0.82)";
     }
 
-    return "rgba(7, 14, 23, 0.68)";
+    return "rgba(120, 83, 68, 0.75)";
   }
 
   function getPolygonStrokeColor(feature) {
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#ffe4ad";
+      return "#724129";
     }
 
     if (isCountryVisited(code)) {
-      return "rgba(143, 211, 255, 0.86)";
+      return "rgba(108, 57, 43, 0.86)";
     }
 
     if (state.hoveredCountryCode === code) {
-      return "rgba(184, 218, 245, 0.72)";
+      return "rgba(95, 64, 53, 0.76)";
     }
 
-    return "rgba(133, 165, 194, 0.38)";
+    return "rgba(102, 70, 58, 0.48)";
   }
 
   function getPolygonAltitude(feature) {
@@ -595,22 +693,74 @@
       return 0.009;
     }
 
-    return 0.0028;
+    return 0.004;
+  }
+
+  function getMicrostateFeature(datum) {
+    return datum?.feature ?? datum;
+  }
+
+  function getMicrostateColor(datum) {
+    const feature = getMicrostateFeature(datum);
+    const code = datum?.countryCode ?? getFeatureCode(feature);
+
+    if (state.selectedCode === code) {
+      return "#874820";
+    }
+
+    if (isCountryVisited(code)) {
+      return "#9f4b35";
+    }
+
+    if (
+      state.hoveredMicrostateCode === code ||
+      state.hoveredCountryCode === code
+    ) {
+      return "#5f382d";
+    }
+
+    return "rgba(104, 73, 61, 0.82)";
+  }
+
+  function getMicrostateRadius(datum) {
+    const feature = getMicrostateFeature(datum);
+    const code = datum?.countryCode ?? getFeatureCode(feature);
+
+    if (state.selectedCode === code) {
+      return 0.46;
+    }
+
+    if (
+      state.hoveredMicrostateCode === code ||
+      state.hoveredCountryCode === code
+    ) {
+      return 0.43;
+    }
+
+    return isCountryVisited(code) ? 0.36 : 0.28;
   }
 
   function getPointColor(point) {
+    if (point.kind === "country") {
+      return getMicrostateColor(point);
+    }
+
     if (state.hoveredPointKey === point.key) {
-      return "#ffffff";
+      return "#5f382d";
     }
 
     if (state.selectedCode === point.countryCode) {
-      return "#ffda91";
+      return state.activeCityIndex === point.cityIndex ? "#6f3c24" : "#874820";
     }
 
-    return "#62c7ff";
+    return "#b96245";
   }
 
   function getPointRadius(point) {
+    if (point.kind === "country") {
+      return getMicrostateRadius(point);
+    }
+
     if (state.hoveredPointKey === point.key) {
       return 0.5;
     }
@@ -623,6 +773,14 @@
   }
 
   function getPointAltitude(point) {
+    if (point.kind === "country") {
+      if (state.hoveredPointKey === point.key) {
+        return 0.029;
+      }
+
+      return state.selectedCode === point.countryCode ? 0.022 : 0.015;
+    }
+
     if (state.hoveredPointKey === point.key) {
       return 0.028;
     }
@@ -658,11 +816,11 @@
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
           return (progress) =>
-            `rgba(243, 189, 98, ${Math.max(0, 0.78 * (1 - progress)).toFixed(3)})`;
+            `rgba(173, 100, 43, ${Math.max(0, 0.82 * (1 - progress)).toFixed(3)})`;
         }
 
         return (progress) =>
-          `rgba(89, 184, 255, ${Math.max(0, 0.62 * (1 - progress)).toFixed(3)})`;
+          `rgba(180, 90, 62, ${Math.max(0, 0.68 * (1 - progress)).toFixed(3)})`;
       });
   }
 
@@ -673,7 +831,11 @@
 
     dom.viewport.classList.toggle(
       "has-hover",
-      Boolean(state.hoveredCountryCode || state.hoveredPointKey),
+      Boolean(
+        state.hoveredCountryCode ||
+          state.hoveredMicrostateCode ||
+          state.hoveredPointKey,
+      ),
     );
   }
 
@@ -685,8 +847,8 @@
     const code = getFeatureCode(feature);
     const name = getFeatureEnglishName(feature);
     const status = isCountryVisited(code)
-      ? "Visited · Open journal"
-      : "Not logged · Open profile";
+      ? "Visited - Open journal"
+      : "Not logged - Open profile";
 
     return `
       <div class="globe-tooltip">
@@ -701,8 +863,11 @@
       return "";
     }
 
+    if (point.kind === "country") {
+      return polygonLabel(point.feature);
+    }
+
     const secondary =
-      point.nameZh ||
       formatTravelDate(point.visitDate) ||
       point.countryNameEn ||
       "City record";
@@ -724,6 +889,7 @@
 
     state.hoveredCountryCode = nextCode;
     refreshPolygonStyles();
+    refreshPointStyles();
     syncPointerState();
   }
 
@@ -735,7 +901,10 @@
     }
 
     state.hoveredPointKey = nextKey;
+    state.hoveredMicrostateCode =
+      point?.kind === "country" ? point.countryCode : null;
     refreshPointStyles();
+    refreshPolygonStyles();
     syncPointerState();
   }
 
@@ -753,7 +922,13 @@
       return;
     }
 
-    state.pointClickGuardUntil = performance.now() + 280;
+    state.pointClickGuardUntil = performance.now() + 800;
+
+    if (point.kind === "country") {
+      openCountryPanel(point.countryCode, { feature: point.feature });
+      return;
+    }
+
     openCountryPanel(point.countryCode, {
       cityIndex: point.cityIndex,
       feature: state.featureByCode.get(point.countryCode) ?? null,
@@ -785,7 +960,7 @@
     `;
   }
 
-  function collectDrawerPhotos(record) {
+  function collectDrawerPhotosLegacy(record) {
     if (!record) {
       return [];
     }
@@ -833,7 +1008,7 @@
     `;
   }
 
-  function renderDrawer(identity, record, activeCityIndex = null) {
+  function renderDrawerLegacy(identity, record, activeCityIndex = null) {
     const visited = record?.visited === true;
     const cities = record?.cities ?? [];
     const photos = collectDrawerPhotos(record);
@@ -855,7 +1030,6 @@
         <div class="drawer-country-hero__copy">
           <h2 id="drawer-title">
             ${escapeHTML(identity.nameEn)}
-            ${identity.nameZh ? `<span>${escapeHTML(identity.nameZh)}</span>` : ""}
           </h2>
           <p class="drawer-status-chip ${
             visited ? "" : "drawer-status-chip--muted"
@@ -906,7 +1080,6 @@
             (city, index) => `
               <button class="city-pill" type="button" data-city-pill="${index}">
                 ${escapeHTML(city.name)}
-                ${city.nameZh ? `<small>${escapeHTML(city.nameZh)}</small>` : ""}
               </button>
             `,
           )
@@ -936,7 +1109,6 @@
                     <div class="city-record__top">
                       <h4>
                         ${escapeHTML(city.name)}
-                        ${city.nameZh ? `<span>${escapeHTML(city.nameZh)}</span>` : ""}
                       </h4>
                       <time>${escapeHTML(
                         formatTravelDate(city.visitDate) || "Undated",
@@ -954,7 +1126,7 @@
                               <path d="M12 21s6-5.4 6-11a6 6 0 1 0-12 0c0 5.6 6 11 6 11Z" />
                               <circle cx="12" cy="10" r="2" />
                             </svg>
-                            ${escapeHTML(cityMeta.join(" · "))}
+                            ${escapeHTML(cityMeta.join(" / "))}
                           </span>`
                         : ""
                     }
@@ -975,7 +1147,7 @@
                   class="photo-tile"
                   type="button"
                   data-photo-index="${index}"
-                  aria-label="打开照片：${escapeHTML(photo.caption)}"
+                  aria-label="Open photo: ${escapeHTML(photo.caption)}"
                 >
                   <img
                     src="${escapeHTML(photo.src)}"
@@ -1048,7 +1220,7 @@
     }
   }
 
-  function bindDrawerEvents() {
+  function bindDrawerEventsLegacy() {
     const flag = dom.drawerContent.querySelector("[data-country-flag]");
     const flagFallback = dom.drawerContent.querySelector("[data-flag-fallback]");
 
@@ -1069,6 +1241,291 @@
       .forEach((button) => {
         button.addEventListener("click", () => {
           scrollToCityRecord(Number(button.dataset.cityPill));
+        });
+      });
+
+    dom.drawerContent.querySelectorAll(".photo-tile").forEach((tile) => {
+      const image = tile.querySelector("img");
+      const index = Number(tile.dataset.photoIndex);
+
+      const markMissing = () => {
+        tile.classList.add("is-missing");
+        tile.disabled = true;
+        tile.setAttribute("aria-disabled", "true");
+      };
+
+      image.addEventListener("error", markMissing);
+      if (image.complete && image.naturalWidth === 0) {
+        markMissing();
+      }
+
+      tile.addEventListener("click", () => {
+        if (!tile.disabled) {
+          openLightbox(index, tile);
+        }
+      });
+    });
+  }
+
+  function renderDrawer(identity, record, activeCityIndex = null) {
+    const visited = record?.visited === true;
+    const cities = record?.cities ?? [];
+    const resolvedCityIndex =
+      Number.isInteger(activeCityIndex) &&
+      activeCityIndex >= 0 &&
+      activeCityIndex < cities.length
+        ? activeCityIndex
+        : cities.length
+          ? 0
+          : null;
+    const activeCity =
+      resolvedCityIndex === null ? null : cities[resolvedCityIndex];
+    const photos = activeCity?.photos ?? [];
+    const latestDate = formatTravelDate(latestTravelDate(record));
+    const notes = record?.notes?.trim() || "";
+
+    state.activeCityIndex = resolvedCityIndex;
+    state.drawerPhotos = photos;
+    dom.drawerCode.textContent = identity.codeLabel;
+    dom.drawerStatusLabel.textContent = visited
+      ? "VISITED COUNTRY"
+      : "UNVISITED COUNTRY";
+
+    const hero = `
+      <div class="drawer-country-hero">
+        ${flagMarkup(identity)}
+        <div class="drawer-country-hero__copy">
+          <h2 id="drawer-title">
+            ${escapeHTML(identity.nameEn)}
+          </h2>
+          <p class="drawer-status-chip ${
+            visited ? "" : "drawer-status-chip--muted"
+          }">
+            ${visited ? "Visited" : "Not logged"}
+          </p>
+        </div>
+      </div>
+    `;
+
+    const facts = `
+      <div class="drawer-facts">
+        <div>
+          <small>Trips</small>
+          <strong>${record?.tripCount ?? 0}</strong>
+        </div>
+        <div>
+          <small>Cities</small>
+          <strong>${cities.length}</strong>
+        </div>
+        <div>
+          <small>Latest visit</small>
+          <strong title="${escapeHTML(
+            latestDate || "No date",
+          )}">${escapeHTML(latestDate || "—")}</strong>
+        </div>
+      </div>
+    `;
+
+    if (!visited) {
+      dom.drawerContent.innerHTML = `${hero}${facts}${emptyStateMarkup(identity)}`;
+      bindDrawerEvents(identity, record);
+      return;
+    }
+
+    const dateLabels = record.visits.length
+      ? record.visits.map((visit) => {
+          const start = formatTravelDate(visit.date);
+          const end = formatTravelDate(visit.endDate);
+          return start && end && end !== start ? `${start} – ${end}` : start || end;
+        })
+      : record.visitDates.map((date) => formatTravelDate(date));
+
+    const datesMarkup = dateLabels.length
+      ? `<div class="date-list">${dateLabels
+          .filter(Boolean)
+          .map(
+            (label) =>
+              `<span class="date-chip">${escapeHTML(label)}</span>`,
+          )
+          .join("")}</div>`
+      : `<p class="drawer-empty-inline">Travel dates have not been added to this record yet.</p>`;
+
+    const cityPillsMarkup = cities.length
+      ? `<div class="city-pills">${cities
+          .map(
+            (city, index) => `
+              <button
+                class="city-pill ${
+                  index === resolvedCityIndex ? "is-active" : ""
+                }"
+                type="button"
+                data-city-pill="${index}"
+                aria-pressed="${index === resolvedCityIndex}"
+              >
+                ${escapeHTML(city.name)}
+                <small>${city.photos.length}</small>
+              </button>
+            `,
+          )
+          .join("")}</div>`
+      : `<p class="drawer-empty-inline">No city records have been added for this country yet.</p>`;
+
+    const galleryMarkup = photos.length
+      ? `<div class="photo-grid">
+          ${photos
+            .map(
+              (photo, index) => `
+                <button
+                  class="photo-tile"
+                  type="button"
+                  data-photo-index="${index}"
+                  aria-label="Open photo: ${escapeHTML(photo.caption)}"
+                >
+                  <img
+                    src="${escapeHTML(photo.src)}"
+                    alt="${escapeHTML(photo.alt)}"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="photo-tile__caption">${escapeHTML(
+                    photo.caption,
+                  )}</span>
+                  <span class="photo-tile__missing">Photo unavailable<br />${escapeHTML(
+                    photo.src,
+                  )}</span>
+                </button>
+              `,
+            )
+            .join("")}
+        </div>`
+      : `<p class="drawer-empty-inline">No photos are attached to ${escapeHTML(
+          activeCity?.name || "this city",
+        )} yet.</p>`;
+
+    const activeCityMarkup = activeCity
+      ? (() => {
+          const firstDate = formatTravelDate(activeCity.visitDate);
+          const lastDate = formatTravelDate(activeCity.lastVisit);
+          const dateRange =
+            firstDate && lastDate && lastDate !== firstDate
+              ? `${firstDate} – ${lastDate}`
+              : firstDate || lastDate || "Undated";
+          const cityMeta = [
+            `${activeCity.photos.length} photo${
+              activeCity.photos.length === 1 ? "" : "s"
+            }`,
+            activeCity.lat !== null && activeCity.lng !== null
+              ? "Located on the globe"
+              : "",
+          ].filter(Boolean);
+
+          return `
+            <section class="drawer-section" aria-labelledby="city-journal-title">
+              <div class="drawer-section__heading">
+                <span>03</span>
+                <h3 id="city-journal-title">City journal</h3>
+              </div>
+              <article
+                class="city-record city-record--selected is-highlighted"
+                data-city-card="${resolvedCityIndex}"
+              >
+                <div class="city-record__top">
+                  <h4>
+                    ${escapeHTML(activeCity.name)}
+                    ${
+                      activeCity.nameZh &&
+                      activeCity.nameZh.toLowerCase() !==
+                        activeCity.name.toLowerCase()
+                        ? `<span lang="zh-CN">${escapeHTML(activeCity.nameZh)}</span>`
+                        : ""
+                    }
+                  </h4>
+                  <time>${escapeHTML(dateRange)}</time>
+                </div>
+                ${
+                  activeCity.note
+                    ? `<p>${escapeHTML(activeCity.note)}</p>`
+                    : ""
+                }
+                <span class="city-record__meta">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21s6-5.4 6-11a6 6 0 1 0-12 0c0 5.6 6 11 6 11Z" />
+                    <circle cx="12" cy="10" r="2" />
+                  </svg>
+                  ${escapeHTML(cityMeta.join(" / "))}
+                </span>
+                <div class="city-record__gallery">
+                  ${galleryMarkup}
+                </div>
+              </article>
+            </section>
+          `;
+        })()
+      : `<p class="drawer-empty-inline">Select a city to view its photos.</p>`;
+
+    const notesMarkup = notes
+      ? `<p class="drawer-notes">${escapeHTML(notes)}</p>`
+      : `<p class="drawer-empty-inline">No personal notes have been added for this trip yet.</p>`;
+
+    dom.drawerContent.innerHTML = `
+      ${hero}
+      ${facts}
+      <section class="drawer-section" aria-labelledby="travel-dates-title">
+        <div class="drawer-section__heading">
+          <span>01</span>
+          <h3 id="travel-dates-title">Travel time</h3>
+        </div>
+        ${datesMarkup}
+      </section>
+      <section class="drawer-section" aria-labelledby="cities-visited-title">
+        <div class="drawer-section__heading">
+          <span>02</span>
+          <h3 id="cities-visited-title">Cities visited</h3>
+        </div>
+        ${cityPillsMarkup}
+      </section>
+      ${activeCityMarkup}
+      <section class="drawer-section" aria-labelledby="travel-notes-title">
+        <div class="drawer-section__heading">
+          <span>04</span>
+          <h3 id="travel-notes-title">Personal notes</h3>
+        </div>
+        ${notesMarkup}
+      </section>
+    `;
+
+    bindDrawerEvents(identity, record);
+  }
+
+  function bindDrawerEvents(identity, record) {
+    const flag = dom.drawerContent.querySelector("[data-country-flag]");
+    const flagFallback = dom.drawerContent.querySelector("[data-flag-fallback]");
+
+    if (flag && flagFallback) {
+      const showFallback = () => {
+        flag.hidden = true;
+        flagFallback.hidden = false;
+      };
+
+      flag.addEventListener("error", showFallback);
+      if (flag.complete && flag.naturalWidth === 0) {
+        showFallback();
+      }
+    }
+
+    dom.drawerContent
+      .querySelectorAll("[data-city-pill]")
+      .forEach((button) => {
+        button.addEventListener("click", () => {
+          const cityIndex = Number(button.dataset.cityPill);
+          const scrollTop = dom.drawerContent.scrollTop;
+          renderDrawer(identity, record, cityIndex);
+          dom.drawerContent.scrollTop = scrollTop;
+          refreshPointStyles();
+          const cityName = record?.cities?.[cityIndex]?.name || "City";
+          announce(
+            `${cityName} selected. ${state.drawerPhotos.length} photos shown.`,
+          );
         });
       });
 
@@ -1134,24 +1591,27 @@
     const identity = countryIdentity(code, geoFeature, record);
     const wasOpen = state.panelOpen;
 
+    const initialCityIndex =
+      cityIndex ??
+      (record?.cities?.length ? 0 : null);
+
     state.selectedCode = code;
-    state.activeCityIndex = cityIndex;
+    state.activeCityIndex = initialCityIndex;
     state.panelOpen = true;
     state.interactionCooldown = false;
     window.clearTimeout(state.interactionTimer);
     refreshPolygonStyles();
     refreshPointStyles();
-    renderDrawer(identity, record, cityIndex);
+    renderDrawer(identity, record, initialCityIndex);
     syncAutoRotate();
 
     dom.drawer.setAttribute("aria-hidden", "false");
 
     if (!wasOpen) {
       dom.scrim.hidden = false;
-      requestAnimationFrame(() => {
-        dom.scrim.classList.add("is-open");
-        dom.drawer.classList.add("is-open");
-      });
+      void dom.drawer.offsetWidth;
+      dom.scrim.classList.add("is-open");
+      dom.drawer.classList.add("is-open");
       dom.drawer.focus({ preventScroll: true });
     }
 
@@ -1575,15 +2035,13 @@
   }
 
   async function createGlobe() {
+    if (state.startupCompleted || !dom.fallback.hidden) {
+      return;
+    }
+
     if (typeof window.Globe !== "function") {
       throw new Error("Globe.gl did not load.");
     }
-
-    const [earthTexture, bumpTexture, skyTexture] = await Promise.all([
-      canLoadImage(TEXTURE_URLS.earth),
-      canLoadImage(TEXTURE_URLS.bump),
-      canLoadImage(TEXTURE_URLS.sky),
-    ]);
 
     const rect = dom.container.getBoundingClientRect();
     dom.container.innerHTML = "";
@@ -1602,16 +2060,31 @@
 
     state.globe = globe;
     state.cityPoints = buildCityPoints();
+    state.microstatePoints = buildMicrostatePoints();
+    const markerPoints = [...state.microstatePoints, ...state.cityPoints];
+    let readyHandled = false;
+
+    const markGlobeReady = () => {
+      if (readyHandled) {
+        return;
+      }
+
+      readyHandled = true;
+      window.clearTimeout(state.globeReadyTimer);
+      state.globeReadyTimer = null;
+      globe.resumeAnimation?.();
+      syncAutoRotate();
+      hideLoading();
+    };
 
     globe
       .width(Math.max(1, rect.width))
       .height(Math.max(1, rect.height))
-      .backgroundColor("#040910")
-      .backgroundImageUrl(skyTexture)
-      .globeImageUrl(earthTexture)
-      .bumpImageUrl(bumpTexture)
+      .backgroundColor("#ead3c2")
+      .globeImageUrl(TEXTURE_URLS.earth)
+      .bumpImageUrl(TEXTURE_URLS.bump)
       .showAtmosphere(true)
-      .atmosphereColor("#4c9cff")
+      .atmosphereColor("#dd8763")
       .atmosphereAltitude(0.18)
       .showGraticules(true)
       .polygonsData(state.countries)
@@ -1624,7 +2097,7 @@
       .polygonLabel((feature) => polygonLabel(feature))
       .onPolygonHover((feature) => handlePolygonHover(feature))
       .onPolygonClick((feature) => handleCountryClick(feature))
-      .pointsData(state.cityPoints)
+      .pointsData(markerPoints)
       .pointLat("lat")
       .pointLng("lng")
       .pointColor((point) => getPointColor(point))
@@ -1645,27 +2118,33 @@
       .ringRepeatPeriod(2100)
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
-          return (progress) => `rgba(243, 189, 98, ${0.78 * (1 - progress)})`;
+          return (progress) => `rgba(173, 100, 43, ${0.82 * (1 - progress)})`;
         }
 
-        return (progress) => `rgba(89, 184, 255, ${0.62 * (1 - progress)})`;
+        return (progress) => `rgba(180, 90, 62, ${0.68 * (1 - progress)})`;
       })
-      .onGlobeReady(() => {
-        syncAutoRotate();
-        window.setTimeout(hideLoading, reducedMotionQuery.matches ? 40 : 480);
-      });
+      .onGlobeReady(markGlobeReady);
+
+    // Some mobile WebViews never emit onGlobeReady after losing the GPU
+    // context. The renderer already exists at this point, so reveal the page
+    // after a short grace period instead of trapping the user on the loader.
+    state.globeReadyTimer = window.setTimeout(
+      markGlobeReady,
+      GLOBE_READY_GRACE,
+    );
 
     const material = globe.globeMaterial();
     if (material) {
-      material.color?.set(earthTexture ? "#a9b9c8" : "#173e68");
-      material.emissive?.set("#06111f");
+      material.color?.set("#e5c4af");
+      material.emissive?.set("#3a221b");
+      material.specular?.set("#a06b54");
       if ("emissiveIntensity" in material) {
         material.emissiveIntensity = 0.3;
       }
       if ("shininess" in material) {
         material.shininess = 16;
       }
-      if (bumpTexture && "bumpScale" in material) {
+      if ("bumpScale" in material) {
         material.bumpScale = 1.4;
       }
       material.needsUpdate = true;
@@ -1688,36 +2167,44 @@
 
     globe.pointOfView(getInitialView(), 0);
     syncAutoRotate();
-
-    // If a browser throttles WebGL initialization indefinitely, keep the page
-    // recoverable instead of leaving the loading veil on screen.
-    window.setTimeout(() => {
-      if (
-        !dom.loading.classList.contains("is-hidden") &&
-        !dom.fallback.hidden
-      ) {
-        return;
-      }
-
-      if (!dom.loading.classList.contains("is-hidden")) {
-        hideLoading();
-      }
-    }, 9000);
   }
 
   async function init() {
-    bindStaticInterfaceEvents();
-    syncAutoRotate();
-    updateStats();
+    state.startupWatchdog = window.setTimeout(() => {
+      if (!state.startupCompleted) {
+        showFatal(
+          "The globe took too long to start on this device. Please check your connection and try again.",
+        );
+      }
+    }, STARTUP_TIMEOUT);
 
-    const [geoResult, travelResult] = await Promise.allSettled([
-      fetchJSON(COUNTRIES_URL),
-      fetchJSON(DATA_URL),
+    try {
+      bindStaticInterfaceEvents();
+      syncAutoRotate();
+      updateStats();
+    } catch (error) {
+      console.error(error);
+      showFatal(
+        "The travel page could not finish starting in this browser. Please try again.",
+      );
+      return;
+    }
+
+    setLoadingMessage("Loading travel map…");
+
+    const [geoResult, travelResult] = await Promise.all([
+      settlePromise(fetchJSON(COUNTRIES_URL)),
+      settlePromise(fetchJSON(DATA_URL)),
     ]);
 
+    if (state.startupCompleted || !dom.fallback.hidden) {
+      return;
+    }
+
     if (geoResult.status === "rejected") {
+      console.error(geoResult.reason);
       showFatal(
-        "The country boundary data could not be loaded. Serve this site from a local web server and check data/countries.geojson.",
+        "The country map could not be loaded. Check your connection and try again.",
       );
       return;
     }
@@ -1757,6 +2244,7 @@
     }
 
     updateStats();
+    setLoadingMessage("Building your 3D world…");
 
     try {
       await createGlobe();
@@ -1769,5 +2257,12 @@
     }
   }
 
-  init();
+  init().catch((error) => {
+    console.error(error);
+    if (!state.startupCompleted) {
+      showFatal(
+        "The globe could not start because of an unexpected browser error. Please try again.",
+      );
+    }
+  });
 })();

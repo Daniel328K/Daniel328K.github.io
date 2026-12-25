@@ -1,49 +1,67 @@
 # Daniel328K.github.io
 
-Daniel Ma 的个人主页，使用纯 HTML、CSS 和 JavaScript 构建，可直接部署到 GitHub Pages，不需要后端服务。
+Daniel Ma's personal website, built with plain HTML, CSS, and JavaScript. The site is fully static and can be deployed directly to GitHub Pages without a backend.
 
-## 页面
+## Pages
 
-- `index.html`：个人主页，包含顶部页面切换、个人简介与可滚动的信息区。
-- `travel.html`：3D 交互式旅行地球仪，支持国家高亮、城市标记、旅行详情与照片灯箱。
-- `styles.css`：全站基础样式与主页响应式布局。
-- `travel.css`：Travel 页面专用视觉与响应式样式。
-- `script.js`：主页年份更新与进入视口动效。
-- `travel.js`：地球仪、旅行数据、详情面板、统计和交互逻辑。
-- `preview-server.js`：零依赖的本地静态预览服务器。
+- `index.html`: Personal homepage with navigation, profile information, education, experience, interests, and contact details.
+- `travel.html`: Interactive 3D travel globe with country highlighting, city markers, travel journals, statistics, and a photo viewer.
+- `styles.css`: Shared base styles, responsive layout, and the warm nude homepage theme.
+- `travel.css`: Travel page visual design and responsive styles.
+- `script.js`: Homepage year update and reveal-on-scroll behavior.
+- `travel.js`: Globe rendering, map interaction, travel data, statistics, country panels, and photo lightbox behavior.
+- `preview-server.js`: Zero-dependency local static preview server.
 
-## 本地预览
+## Local Preview
 
-页面通过 `fetch()` 读取 JSON 与 GeoJSON，因此请使用本地 HTTP 服务预览，不要直接双击 HTML 文件。
+The pages load JSON and GeoJSON with `fetch()`, so preview them through an HTTP server rather than opening the HTML files directly.
 
 ```powershell
 node preview-server.js
 ```
 
-也可以使用任意静态服务器，例如 `python -m http.server 4173`。打开 `http://localhost:4173/travel.html`。
+Open `http://localhost:4173/index.html` or `http://localhost:4173/travel.html`.
 
-## 旅行数据
+Any other static server is also supported, such as `python -m http.server 4173`.
 
-所有旅行记录统一保存在 `data/travel.json`，地球仪核心代码不包含任何个人旅行信息。当前 `countries` 数组为空，因为仓库中没有已经确认的旅行记录；`recordTemplate` 仅用于展示字段结构。
+## Travel Data
 
-确认某次旅行后，在 `countries` 中添加一条记录。核心字段如下：
+All travel records are stored in `data/travel.json`. The globe code contains no
+personal travel data. `recordTemplate` documents the expected fields.
 
-- `countryCode`：ISO 3166-1 两位国家代码，例如 `CN`、`JP`、`FR`，用于匹配国家边界与旗帜。
-- `countryNameZh` / `countryNameEn`：国家中文名称与英文名称。
-- `continent`：可选；未填写时由 GeoJSON 自动推导。
-- `visited`：`true` 表示已访问；未访问国家不需要写入记录。
-- `visitDate` / `visitDates`：旅行日期，建议使用 `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD`。多次旅行可在 `visitDates` 中填写多个日期。
-- `cities`：访问过的城市数组，每项支持 `name`、`nameZh`、`lat`、`lng`、`visitDate`、`note`、`photos`。
-- `photos`：国家照片数组。每项可写照片路径字符串，或 `{ "src", "caption", "alt" }` 对象。
-- `notes`：个人旅行备注，支持换行。
-- `visits`：可选的高级结构，用对象数组分别记录多次旅行的日期、城市、备注和照片。
+Photos are displayed with the city as the smallest grouping unit:
 
-示例结构：
+```text
+country -> city -> photos
+```
+
+Website-ready JPEG derivatives live under `assets/travel/photos/<country>/<city>/`.
+They are resized, rotated according to EXIF orientation, and have metadata such as
+GPS stripped. The original full-size static images are kept outside the repository
+and are not loaded by the browser.
+
+iCloud Live Photos are represented by their still JPEG image. Their companion MOV
+videos are not copied into the website assets. Photos whose location cannot be
+determined from GPS or a reliable same-trip time neighbor stay in the local
+`未定位/无GPS` archive rather than being assigned to a guessed country.
+
+Supported fields:
+
+- `countryCode`: ISO 3166-1 alpha-2 country code used to match the boundary data and flag.
+- `countryNameEn`: English country name.
+- `continent`: Optional continent name. It is derived from the GeoJSON when omitted.
+- `visited`: Set to `true` for a visited country.
+- `visitDate` / `visitDates`: Travel dates using `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Add multiple dates for repeated trips.
+- `cities`: Array of visited cities. Each item supports `name`, `nameZh`, `lat`, `lng`, `visitDate`, `lastVisit`, `note`, and `photos`.
+- `photos`: Country photo array. Each city photo object supports `src`, `takenAt`, `caption`, and `alt`.
+- `notes`: Personal travel notes. Line breaks are supported.
+- `visits`: Optional array of detailed trip objects containing dates, cities, notes, and photos.
+
+Example record structure:
 
 ```json
 {
   "countryCode": "XX",
-  "countryNameZh": "国家中文名",
   "countryNameEn": "Country Name",
   "continent": "",
   "visited": true,
@@ -52,7 +70,6 @@ node preview-server.js
   "cities": [
     {
       "name": "City Name",
-      "nameZh": "城市中文名",
       "lat": null,
       "lng": null,
       "visitDate": "",
@@ -65,27 +82,36 @@ node preview-server.js
 }
 ```
 
-新增照片放入 `assets/travel/` 下按国家或城市划分的目录，再在 JSON 中填写相对路径，例如 `assets/travel/XX/city.jpg`。图片不存在时，详情面板会显示不可用占位，不会中断页面。
+Store new photos under `assets/travel/photos/`, then add their relative paths to
+`travel.json`. Missing images display a safe placeholder and do not break the
+page. The normalized country/city names and automatic time-neighbor mappings
+used during the iCloud import are recorded in
+`scripts/travel-location-map.json`.
 
-统计数字全部由 JSON 自动计算：
+Statistics are calculated automatically from the JSON:
 
-- `Countries Visited`：`visited: true` 的国家数量。
-- `Cities Explored`：已访问国家中的唯一城市数量。
-- `Continents Explored`：已访问国家对应的大洲数量。
-- `Total Trips`：各已访问国家的旅行次数总和；优先读取 `visits`，其次读取 `visitDates`，没有日期时按至少一次旅行计算。
+- `Countries Visited`: Number of records with `visited: true`.
+- `Cities Explored`: Number of unique cities in visited countries.
+- `Continents Explored`: Number of unique continents represented by visited countries.
+- `Total Trips`: Total trip count across visited countries, using `visits`, then `visitDates`, with at least one trip for each visited country.
 
-## Travel 页面功能
+## Travel Page Features
 
-- Globe.gl 2.32.4 + Three.js 渲染完整 3D 地球，依赖文件已放在 `assets/vendor/`。
-- 本地 Natural Earth 1:110m GeoJSON 绘制 177 个国家与地区边界。
-- 自动缓慢旋转；拖动时暂停，停止操作约 2.6 秒后恢复。
-- 鼠标与触摸均可旋转，滚轮与双指手势可缩放，并限制缩放范围。
-- 悬停显示国家英文名或城市名；点击国家或城市打开旅行详情。
-- 页面进入后台时暂停 WebGL 动画，返回后恢复；支持减少动态效果偏好。
-- 地球贴图位于 `assets/travel/textures/`，国旗按需从 FlagCDN 加载并在失败时回退为国家代码。
+- Globe.gl 2.32.4 and Three.js render the complete 3D globe from locally stored dependencies.
+- Local Natural Earth 1:50m GeoJSON contains 242 countries and territories, including Vatican City, Andorra, Monaco, San Marino, and Liechtenstein.
+- Twenty microstates receive additional clickable markers so they remain accessible from the global view.
+- Automatic slow rotation pauses during dragging and resumes about 2.6 seconds after interaction ends.
+- Mouse, touch, wheel, and pinch gestures control rotation and bounded zoom.
+- Hovering displays English country or city names. Selecting a country or city opens its travel journal.
+- WebGL animation pauses while the page is hidden and resumes when it returns. Reduced-motion preferences are supported.
+- Data requests and startup include explicit timeouts and error fallbacks, preventing the loading overlay from remaining indefinitely.
+- Mobile and desktop use the same high-quality globe textures and polygon curvature settings.
+- Earth textures are stored in `assets/travel/textures/`. Country flags load from FlagCDN with a country-code fallback.
 
-## 数据与图形来源
+## Data and Visual Sources
 
-- 国家边界：Natural Earth `ne_110m_admin_0_countries`。
-- Globe.gl、Three.js、three-globe：MIT License。
-- 地球与星空贴图：Three Globe 官方示例资源。
+- Country boundaries: Natural Earth `ne_50m_admin_0_countries`.
+- Globe.gl, Three.js, and three-globe: MIT License.
+- Earth and topology textures: Official Three Globe example assets.
+- China University of Mining and Technology emblem: Official CUMT website asset.
+- AGH University of Krakow logo: Wikimedia Commons, public domain.

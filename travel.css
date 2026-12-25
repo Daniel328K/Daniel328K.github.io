@@ -980,10 +980,21 @@ body.travel-page {
   transform: translateY(-1px);
 }
 
+.city-pill.is-active {
+  color: #fffaf6;
+  background: linear-gradient(135deg, var(--sky), var(--gold));
+  border-color: var(--sky-bright);
+  box-shadow: 0 7px 18px rgba(117, 63, 44, 0.2);
+}
+
 .city-pill small {
   margin-left: 4px;
   color: rgba(182, 216, 242, 0.55);
   font-size: 9px;
+}
+
+.city-pill.is-active small {
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .city-records {
@@ -1005,6 +1016,16 @@ body.travel-page {
   background: rgba(49, 135, 207, 0.14);
   border-color: rgba(100, 194, 255, 0.45);
   box-shadow: 0 0 0 3px rgba(89, 184, 255, 0.08);
+}
+
+.city-record--selected {
+  padding-bottom: 10px;
+}
+
+.city-record__gallery {
+  margin-top: 15px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(105, 68, 54, 0.12);
 }
 
 .city-record__top {
@@ -1699,5 +1720,1023 @@ body.travel-page {
   .travel-cosmos,
   .globe-loading__orbit {
     animation: none;
+  }
+}
+
+/* Warm nude travel theme */
+body.travel-page {
+  --night: #1d1311;
+  --night-soft: #2a1b17;
+  --panel: rgba(52, 34, 29, 0.9);
+  --panel-strong: #2d1d19;
+  --panel-line: rgba(246, 201, 173, 0.17);
+  --sky: #e7a17b;
+  --sky-bright: #ffd1b3;
+  --gold: #f0bd85;
+  --gold-bright: #ffe0ba;
+  --travel-text: #fff5ed;
+  --travel-muted: #c6a695;
+  background: #1d1311;
+}
+
+.travel-page .site-header {
+  color: #fff5ed;
+  background: rgba(29, 19, 17, 0.82);
+  border-bottom-color: rgba(246, 201, 173, 0.14);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.18);
+}
+
+.travel-page .brand-mark {
+  color: #fffaf5;
+  background: linear-gradient(145deg, #cb7756, #a6533c);
+  box-shadow: 0 7px 20px rgba(173, 88, 60, 0.26);
+}
+
+.travel-page .brand:hover .brand-mark {
+  color: #fff;
+  background: linear-gradient(145deg, #da8664, #b65c42);
+}
+
+.travel-page .brand-copy small,
+.travel-page .header-note {
+  color: rgba(255, 225, 205, 0.58);
+}
+
+.travel-page .top-nav {
+  background: rgba(255, 240, 230, 0.06);
+  border-color: rgba(255, 232, 215, 0.08);
+}
+
+.travel-page .nav-link {
+  color: rgba(255, 231, 214, 0.68);
+}
+
+.travel-page .nav-link.is-active {
+  color: #fffaf6;
+  background: linear-gradient(135deg, #b75f43, #d07b59);
+  box-shadow: 0 7px 20px rgba(161, 79, 54, 0.36);
+}
+
+.travel-page .status-dot {
+  background: #f0b188;
+  box-shadow: 0 0 0 4px rgba(240, 177, 136, 0.15);
+}
+
+.travel-shell {
+  background: #1d1311;
+}
+
+.travel-experience {
+  background:
+    radial-gradient(circle at 64% 48%, #4c2f27 0%, #2d1c18 36%, #180f0e 72%),
+    #1d1311;
+}
+
+.travel-cosmos {
+  z-index: 3;
+  opacity: 0.58;
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(255, 240, 228, 0.95) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 17% 71%, rgba(255, 194, 154, 0.85) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 28% 31%, rgba(255, 235, 219, 0.8) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 39% 12%, rgba(255, 215, 172, 0.85) 0 0.8px, transparent 1.3px),
+    radial-gradient(circle at 52% 78%, rgba(255, 236, 221, 0.8) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 63% 22%, rgba(255, 201, 165, 0.9) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 76% 84%, rgba(255, 235, 220, 0.8) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 91% 38%, rgba(255, 208, 165, 0.8) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 96% 9%, rgba(255, 235, 219, 0.7) 0 0.6px, transparent 1.2px);
+  -webkit-mask-image: radial-gradient(
+    circle at 64% 50%,
+    transparent 0 29%,
+    #000 43%
+  );
+  mask-image: radial-gradient(circle at 64% 50%, transparent 0 29%, #000 43%);
+}
+
+.travel-aurora {
+  background:
+    radial-gradient(ellipse 36% 48% at 64% 50%, rgba(206, 112, 76, 0.2), transparent 68%),
+    radial-gradient(ellipse 18% 29% at 78% 18%, rgba(244, 181, 126, 0.1), transparent 72%),
+    radial-gradient(ellipse 24% 35% at 35% 89%, rgba(175, 96, 69, 0.1), transparent 74%);
+}
+
+.travel-hero-copy h1 {
+  color: #fff4eb;
+}
+
+.travel-hero-copy h1 em {
+  color: #e7b9a1;
+}
+
+.travel-hero-copy__body {
+  color: rgba(255, 226, 207, 0.62);
+}
+
+.globe-vignette {
+  background:
+    linear-gradient(90deg, rgba(26, 15, 13, 0.76) 0%, transparent 27%, transparent 82%, rgba(26, 15, 13, 0.34) 100%),
+    linear-gradient(180deg, rgba(26, 15, 13, 0.22) 0%, transparent 18%, transparent 78%, rgba(26, 15, 13, 0.56) 100%);
+}
+
+.travel-legend {
+  color: rgba(255, 230, 213, 0.72);
+  background: rgba(42, 27, 23, 0.66);
+  border-color: rgba(247, 204, 177, 0.13);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.travel-legend__title {
+  color: rgba(255, 219, 194, 0.42);
+  border-right-color: rgba(246, 201, 173, 0.15);
+}
+
+.legend-swatch--visited {
+  background: #e3916c;
+  box-shadow: 0 0 8px rgba(231, 145, 105, 0.88);
+}
+
+.legend-swatch--unvisited {
+  background: #5c463e;
+  border-color: rgba(255, 220, 196, 0.25);
+}
+
+.travel-stats {
+  background:
+    linear-gradient(135deg, rgba(68, 43, 35, 0.86), rgba(35, 22, 19, 0.78));
+  border-color: rgba(246, 201, 173, 0.18);
+  box-shadow: 0 18px 54px rgba(0, 0, 0, 0.24);
+}
+
+.travel-stats__heading {
+  border-bottom-color: rgba(246, 201, 173, 0.13);
+}
+
+.travel-stats__heading span,
+.travel-stats dt {
+  color: rgba(255, 224, 202, 0.57);
+}
+
+.travel-stats__grid > div {
+  border-right-color: rgba(246, 201, 173, 0.12);
+}
+
+.travel-stats dd {
+  color: #fff8f2;
+}
+
+.globe-control {
+  color: rgba(255, 232, 216, 0.82);
+  background: rgba(43, 28, 24, 0.74);
+  border-color: rgba(246, 202, 175, 0.17);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+}
+
+.globe-control:hover {
+  color: #fff;
+  background: rgba(156, 82, 58, 0.85);
+  border-color: rgba(255, 204, 170, 0.5);
+}
+
+.gesture-hint {
+  color: rgba(255, 220, 197, 0.48);
+}
+
+.globe-loading {
+  color: rgba(255, 226, 207, 0.76);
+  background:
+    radial-gradient(circle at 62% 50%, rgba(166, 89, 63, 0.38), transparent 29%),
+    #1c1210;
+}
+
+.globe-loading__orbit {
+  border-color: rgba(239, 162, 122, 0.28);
+}
+
+.globe-loading__orbit::before {
+  border-color: rgba(244, 190, 143, 0.4);
+}
+
+.globe-loading__orbit::after {
+  background: #ffd1b3;
+  box-shadow: 0 0 12px #e49770;
+}
+
+.globe-loading__orbit i {
+  background: rgba(244, 177, 134, 0.8);
+  box-shadow: 0 0 17px rgba(224, 134, 94, 0.88);
+}
+
+.data-notice {
+  color: #ffe0bc;
+  background: rgba(72, 42, 29, 0.92);
+  border-color: rgba(241, 179, 130, 0.3);
+}
+
+.globe-fallback {
+  background: rgba(42, 27, 23, 0.96);
+  border-color: rgba(246, 201, 173, 0.19);
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.36);
+}
+
+.globe-fallback button {
+  color: #fffaf6;
+  background: linear-gradient(135deg, #b96043, #d17d5b);
+}
+
+.travel-page .scene-tooltip,
+.globe-tooltip {
+  color: #fff5ed !important;
+}
+
+.globe-tooltip {
+  background: rgba(39, 24, 21, 0.93);
+  border-color: rgba(244, 190, 154, 0.28);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.32);
+}
+
+.globe-tooltip span {
+  color: rgba(255, 210, 182, 0.74);
+}
+
+.globe-tooltip--city {
+  border-color: rgba(245, 174, 133, 0.42);
+}
+
+.globe-tooltip--city span {
+  color: #ffd1b3;
+}
+
+.drawer-scrim.is-open {
+  opacity: 1;
+}
+
+.travel-drawer {
+  color: #fff5ed;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(199, 108, 77, 0.22), transparent 28%),
+    linear-gradient(160deg, rgba(66, 42, 35, 0.985), rgba(32, 20, 18, 0.99));
+  border-color: rgba(246, 201, 173, 0.21);
+  box-shadow: -18px 26px 80px rgba(0, 0, 0, 0.42);
+}
+
+.travel-drawer__bar {
+  border-bottom-color: rgba(246, 201, 173, 0.13);
+}
+
+.drawer-bar__meta {
+  color: rgba(255, 219, 193, 0.55);
+}
+
+#drawer-country-code {
+  color: #ffe0ba;
+  background: rgba(240, 189, 133, 0.12);
+  border-color: rgba(240, 189, 133, 0.22);
+}
+
+.drawer-close {
+  color: rgba(255, 232, 216, 0.8);
+  background: rgba(255, 240, 230, 0.06);
+  border-color: rgba(246, 202, 175, 0.14);
+}
+
+.drawer-close:hover {
+  color: #fff;
+  background: rgba(185, 96, 67, 0.34);
+}
+
+.travel-drawer__content {
+  scrollbar-color: rgba(230, 148, 110, 0.38) transparent;
+}
+
+.travel-drawer__content::-webkit-scrollbar-thumb {
+  background: rgba(230, 148, 110, 0.32);
+}
+
+.country-flag {
+  background: #4a3029;
+  border-color: rgba(255, 214, 185, 0.25);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
+}
+
+.country-flag__fallback {
+  color: #ffe0ba;
+  background:
+    linear-gradient(135deg, rgba(209, 119, 83, 0.38), rgba(240, 189, 133, 0.14)),
+    #4a2c24;
+}
+
+.drawer-country-hero h2 {
+  color: #fff7f1;
+}
+
+.drawer-status-chip {
+  color: #ffd7ba;
+  background: rgba(221, 132, 94, 0.15);
+  border-color: rgba(240, 161, 121, 0.26);
+}
+
+.drawer-status-chip::before {
+  background: #e89a73;
+  box-shadow: 0 0 8px rgba(232, 154, 115, 0.88);
+}
+
+.drawer-status-chip--muted {
+  color: #d7bfb0;
+  background: rgba(210, 173, 152, 0.08);
+  border-color: rgba(217, 176, 151, 0.18);
+}
+
+.drawer-status-chip--muted::before {
+  background: #8d7164;
+  box-shadow: none;
+}
+
+.drawer-facts {
+  background: rgba(255, 240, 228, 0.045);
+  border-color: rgba(246, 201, 173, 0.12);
+}
+
+.drawer-facts > div {
+  border-right-color: rgba(246, 201, 173, 0.12);
+}
+
+.drawer-facts small {
+  color: rgba(255, 215, 188, 0.52);
+}
+
+.drawer-facts strong {
+  color: #fff7f1;
+}
+
+.drawer-section__heading h3 {
+  color: #fff3e9;
+}
+
+.drawer-section__heading::after {
+  background: rgba(246, 201, 173, 0.13);
+}
+
+.date-chip {
+  color: #f6ded0;
+  background: rgba(255, 240, 230, 0.055);
+  border-color: rgba(246, 201, 173, 0.13);
+}
+
+.city-pill {
+  color: #ffe2cc;
+  background: rgba(205, 112, 78, 0.14);
+  border-color: rgba(235, 157, 118, 0.25);
+}
+
+.city-pill:hover {
+  background: rgba(205, 112, 78, 0.25);
+  border-color: rgba(247, 181, 144, 0.48);
+}
+
+.city-pill small {
+  color: rgba(255, 209, 180, 0.56);
+}
+
+.city-record {
+  background: rgba(255, 241, 231, 0.042);
+  border-color: rgba(246, 201, 173, 0.12);
+}
+
+.city-record.is-highlighted {
+  background: rgba(205, 112, 78, 0.18);
+  border-color: rgba(246, 174, 134, 0.48);
+  box-shadow: 0 0 0 3px rgba(231, 145, 105, 0.09);
+}
+
+.city-record h4 {
+  color: #fff6ef;
+}
+
+.city-record h4 span,
+.city-record time {
+  color: #f0bd85;
+}
+
+.city-record p {
+  color: rgba(255, 224, 204, 0.72);
+}
+
+.city-record__meta {
+  color: rgba(255, 205, 173, 0.62);
+}
+
+.photo-tile {
+  background: #4a3029;
+  border-color: rgba(246, 201, 173, 0.15);
+}
+
+.photo-tile::after {
+  background: linear-gradient(180deg, transparent 54%, rgba(31, 17, 14, 0.6));
+}
+
+.photo-tile__missing {
+  color: rgba(255, 210, 181, 0.58);
+}
+
+.drawer-notes {
+  color: rgba(255, 229, 212, 0.78);
+}
+
+.drawer-empty-inline {
+  color: rgba(255, 211, 182, 0.6);
+  background: rgba(255, 240, 230, 0.034);
+  border-color: rgba(246, 201, 173, 0.15);
+}
+
+.drawer-empty-state {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(205, 112, 78, 0.18), transparent 49%),
+    rgba(255, 240, 230, 0.032);
+  border-color: rgba(246, 201, 173, 0.13);
+}
+
+.drawer-empty-state__icon {
+  color: #ffe0ba;
+  background: rgba(240, 189, 133, 0.11);
+  border-color: rgba(240, 189, 133, 0.23);
+}
+
+.drawer-empty-state h3 {
+  color: #fff5ed;
+}
+
+.drawer-empty-state p {
+  color: rgba(255, 212, 183, 0.63);
+}
+
+.photo-lightbox {
+  color: #fff5ed;
+  background: rgba(29, 18, 16, 0.97);
+  border-color: rgba(246, 201, 173, 0.21);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.62);
+}
+
+.photo-lightbox::backdrop {
+  background: rgba(19, 10, 8, 0.86);
+}
+
+.lightbox-media {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(192, 99, 68, 0.19), transparent 45%),
+    #2e1d19;
+}
+
+.lightbox-error {
+  color: rgba(255, 210, 182, 0.62);
+}
+
+.lightbox-figure figcaption {
+  color: rgba(255, 225, 206, 0.75);
+}
+
+#lightbox-counter {
+  color: rgba(255, 204, 171, 0.54);
+}
+
+.lightbox-close,
+.lightbox-nav {
+  color: rgba(255, 238, 226, 0.86);
+  background: rgba(55, 33, 28, 0.8);
+  border-color: rgba(246, 201, 173, 0.2);
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+  color: #fff;
+  background: rgba(164, 83, 58, 0.9);
+}
+
+.globe-control:focus-visible,
+.drawer-close:focus-visible,
+.city-pill:focus-visible,
+.photo-tile:focus-visible,
+.lightbox-close:focus-visible,
+.lightbox-nav:focus-visible,
+.globe-fallback button:focus-visible,
+.drawer-scrim:focus-visible {
+  outline-color: #ffd1b3;
+}
+
+@media (max-width: 760px) {
+  .travel-cosmos {
+    -webkit-mask-image: radial-gradient(
+      circle at 50% 48%,
+      transparent 0 36%,
+      #000 51%
+    );
+    mask-image: radial-gradient(circle at 50% 48%, transparent 0 36%, #000 51%);
+  }
+}
+
+/* Light nude travel theme */
+body.travel-page {
+  --night: #f4e8df;
+  --night-soft: #ead5c7;
+  --panel: rgba(255, 249, 244, 0.86);
+  --panel-strong: #fffaf6;
+  --panel-line: rgba(109, 70, 55, 0.15);
+  --sky: #b96143;
+  --sky-bright: #9a4d36;
+  --gold: #a9573e;
+  --gold-bright: #8f432f;
+  --travel-text: #38251f;
+  --travel-muted: #7a6257;
+  background: #f4e8df;
+}
+
+.travel-page .site-header {
+  color: #35241f;
+  background: rgba(248, 239, 232, 0.9);
+  border-bottom-color: rgba(91, 56, 44, 0.12);
+  box-shadow: 0 10px 34px rgba(82, 45, 33, 0.07);
+}
+
+.travel-page .brand-mark {
+  color: #fffaf5;
+  background: linear-gradient(145deg, #c36c4c, #9e5038);
+  box-shadow: 0 7px 20px rgba(155, 78, 54, 0.22);
+}
+
+.travel-page .brand:hover .brand-mark {
+  color: #fff;
+  background: linear-gradient(145deg, #d17b59, #ad593e);
+}
+
+.travel-page .brand-copy small,
+.travel-page .header-note {
+  color: #856e63;
+}
+
+.travel-page .top-nav {
+  background: rgba(91, 58, 46, 0.055);
+  border-color: rgba(91, 58, 46, 0.07);
+}
+
+.travel-page .nav-link {
+  color: #715d53;
+}
+
+.travel-page .nav-link:hover {
+  color: #35241f;
+}
+
+.travel-page .nav-link.is-active {
+  color: #fffaf6;
+  background: linear-gradient(135deg, #b75f42, #cf7a58);
+  box-shadow: 0 7px 20px rgba(160, 80, 55, 0.25);
+}
+
+.travel-page .status-dot {
+  background: #c56b4b;
+  box-shadow: 0 0 0 4px rgba(197, 107, 75, 0.15);
+}
+
+.travel-shell {
+  background: #f4e8df;
+}
+
+.travel-experience {
+  background-color: #ecd5c5;
+  background:
+    radial-gradient(circle at 64% 45%, #f7e2d4 0%, #efd4c3 30%, #e6c8b5 67%, #ead3c3 100%);
+}
+
+.travel-cosmos {
+  z-index: 3;
+  opacity: 0.58;
+  background-image:
+    radial-gradient(circle at 8% 18%, rgba(139, 83, 63, 0.85) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 17% 71%, rgba(184, 102, 70, 0.78) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 28% 31%, rgba(122, 78, 62, 0.72) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 39% 12%, rgba(190, 121, 75, 0.8) 0 0.8px, transparent 1.3px),
+    radial-gradient(circle at 52% 78%, rgba(129, 80, 64, 0.72) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 63% 22%, rgba(178, 96, 66, 0.8) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 76% 84%, rgba(124, 79, 63, 0.7) 0 0.6px, transparent 1.2px),
+    radial-gradient(circle at 91% 38%, rgba(187, 112, 72, 0.78) 0 0.8px, transparent 1.4px),
+    radial-gradient(circle at 96% 9%, rgba(128, 82, 65, 0.68) 0 0.6px, transparent 1.2px);
+  -webkit-mask-image: radial-gradient(
+    circle at 64% 50%,
+    transparent 0 31%,
+    #000 45%
+  );
+  mask-image: radial-gradient(circle at 64% 50%, transparent 0 31%, #000 45%);
+}
+
+.travel-hero-copy h1 {
+  color: #35241f;
+}
+
+.travel-hero-copy h1 em {
+  color: #9e533d;
+}
+
+.travel-hero-copy__body {
+  color: #735c51;
+}
+
+.globe-vignette {
+  background:
+    linear-gradient(90deg, rgba(244, 232, 223, 0.78) 0%, transparent 28%, transparent 84%, rgba(229, 199, 181, 0.28) 100%),
+    linear-gradient(180deg, rgba(250, 241, 234, 0.25) 0%, transparent 20%, transparent 80%, rgba(219, 185, 164, 0.34) 100%);
+}
+
+.travel-legend {
+  color: #695248;
+  background: rgba(255, 250, 246, 0.76);
+  border-color: rgba(105, 68, 54, 0.14);
+  box-shadow: 0 10px 28px rgba(94, 53, 38, 0.08);
+}
+
+.travel-legend__title {
+  color: rgba(102, 71, 59, 0.48);
+  border-right-color: rgba(105, 68, 54, 0.14);
+}
+
+.legend-swatch--visited {
+  background: #bd6446;
+  box-shadow: 0 0 8px rgba(189, 100, 70, 0.45);
+}
+
+.legend-swatch--unvisited {
+  background: #c7a18a;
+  border-color: rgba(109, 72, 58, 0.24);
+}
+
+.travel-stats {
+  background:
+    linear-gradient(135deg, rgba(255, 251, 247, 0.86), rgba(247, 235, 226, 0.8));
+  border-color: rgba(105, 68, 54, 0.14);
+  box-shadow: 0 18px 48px rgba(91, 50, 36, 0.11);
+}
+
+.travel-stats__heading {
+  border-bottom-color: rgba(105, 68, 54, 0.13);
+}
+
+.travel-stats__heading p {
+  color: #a5533b;
+}
+
+.travel-stats__heading span,
+.travel-stats dt {
+  color: #826a5f;
+}
+
+.travel-stats__grid > div {
+  border-right-color: rgba(105, 68, 54, 0.12);
+}
+
+.travel-stats dd {
+  color: #3b2822;
+}
+
+.globe-control {
+  color: #684f45;
+  background: rgba(255, 250, 246, 0.79);
+  border-color: rgba(105, 68, 54, 0.15);
+  box-shadow: 0 10px 28px rgba(91, 50, 36, 0.1);
+}
+
+.globe-control:hover {
+  color: #fffaf6;
+  background: #b75f42;
+  border-color: #b75f42;
+}
+
+.gesture-hint {
+  color: rgba(104, 75, 63, 0.62);
+}
+
+.globe-loading {
+  color: #6d554a;
+  background:
+    radial-gradient(circle at 62% 50%, rgba(222, 149, 109, 0.26), transparent 30%),
+    #f4e8df;
+}
+
+.globe-loading__orbit {
+  border-color: rgba(164, 85, 59, 0.28);
+}
+
+.globe-loading__orbit::before {
+  border-color: rgba(205, 124, 82, 0.4);
+}
+
+.globe-loading__orbit::after {
+  background: #b76043;
+  box-shadow: 0 0 12px rgba(183, 96, 67, 0.45);
+}
+
+.globe-loading__orbit i {
+  background: rgba(183, 96, 67, 0.8);
+  box-shadow: 0 0 17px rgba(185, 92, 60, 0.5);
+}
+
+.data-notice {
+  color: #7e442f;
+  background: rgba(255, 239, 225, 0.94);
+  border-color: rgba(183, 96, 67, 0.24);
+  box-shadow: 0 12px 34px rgba(91, 50, 36, 0.1);
+}
+
+.globe-fallback {
+  color: #38251f;
+  background: rgba(255, 250, 246, 0.97);
+  border-color: rgba(105, 68, 54, 0.16);
+  box-shadow: 0 22px 65px rgba(91, 50, 36, 0.16);
+}
+
+.globe-fallback p {
+  color: #7b6257;
+}
+
+.globe-fallback button {
+  color: #fffaf6;
+  background: linear-gradient(135deg, #b75f42, #cf7958);
+}
+
+.travel-page .scene-tooltip,
+.globe-tooltip {
+  color: #38251f !important;
+}
+
+.globe-tooltip {
+  background: rgba(255, 250, 246, 0.96);
+  border-color: rgba(171, 94, 67, 0.28);
+  box-shadow: 0 12px 34px rgba(91, 50, 36, 0.15);
+}
+
+.globe-tooltip span {
+  color: #986c5a;
+}
+
+.globe-tooltip--city {
+  border-color: rgba(184, 96, 66, 0.42);
+}
+
+.globe-tooltip--city span {
+  color: #a5533b;
+}
+
+.travel-drawer {
+  color: #38251f;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(229, 157, 121, 0.23), transparent 29%),
+    linear-gradient(160deg, rgba(255, 251, 247, 0.99), rgba(245, 231, 221, 0.99));
+  border-color: rgba(105, 68, 54, 0.17);
+  box-shadow: -18px 26px 70px rgba(79, 43, 31, 0.19);
+}
+
+.travel-drawer__bar {
+  border-bottom-color: rgba(105, 68, 54, 0.12);
+}
+
+.drawer-bar__meta {
+  color: #8c7064;
+}
+
+#drawer-country-code {
+  color: #9a4b35;
+  background: rgba(190, 101, 70, 0.1);
+  border-color: rgba(168, 86, 59, 0.18);
+}
+
+.drawer-close {
+  color: #72594e;
+  background: rgba(105, 68, 54, 0.055);
+  border-color: rgba(105, 68, 54, 0.11);
+}
+
+.drawer-close:hover {
+  color: #fffaf6;
+  background: #b75f42;
+}
+
+.travel-drawer__content {
+  scrollbar-color: rgba(157, 84, 59, 0.28) transparent;
+}
+
+.travel-drawer__content::-webkit-scrollbar-thumb {
+  background: rgba(157, 84, 59, 0.23);
+}
+
+.country-flag {
+  background: #ead5c7;
+  border-color: rgba(105, 68, 54, 0.18);
+  box-shadow: 0 12px 28px rgba(91, 50, 36, 0.12);
+}
+
+.country-flag__fallback {
+  color: #984b35;
+  background:
+    linear-gradient(135deg, rgba(213, 133, 95, 0.28), rgba(255, 222, 194, 0.35)),
+    #ead5c7;
+}
+
+.drawer-country-hero h2 {
+  color: #38251f;
+}
+
+.drawer-status-chip {
+  color: #984b35;
+  background: rgba(190, 101, 70, 0.1);
+  border-color: rgba(168, 86, 59, 0.19);
+}
+
+.drawer-status-chip::before {
+  background: #b75f42;
+  box-shadow: 0 0 8px rgba(183, 95, 66, 0.45);
+}
+
+.drawer-status-chip--muted {
+  color: #7d655a;
+  background: rgba(118, 88, 75, 0.065);
+  border-color: rgba(105, 68, 54, 0.12);
+}
+
+.drawer-status-chip--muted::before {
+  background: #a38b80;
+  box-shadow: none;
+}
+
+.drawer-facts {
+  background: rgba(105, 68, 54, 0.045);
+  border-color: rgba(105, 68, 54, 0.11);
+}
+
+.drawer-facts > div {
+  border-right-color: rgba(105, 68, 54, 0.11);
+}
+
+.drawer-facts small {
+  color: #8c7064;
+}
+
+.drawer-facts strong {
+  color: #3d2923;
+}
+
+.drawer-section__heading span {
+  color: #a5533b;
+}
+
+.drawer-section__heading h3 {
+  color: #4a3129;
+}
+
+.drawer-section__heading::after {
+  background: rgba(105, 68, 54, 0.12);
+}
+
+.date-chip {
+  color: #684f45;
+  background: rgba(105, 68, 54, 0.05);
+  border-color: rgba(105, 68, 54, 0.11);
+}
+
+.city-pill {
+  color: #8e4633;
+  background: rgba(190, 101, 70, 0.1);
+  border-color: rgba(168, 86, 59, 0.18);
+}
+
+.city-pill:hover {
+  background: rgba(190, 101, 70, 0.18);
+  border-color: rgba(161, 79, 53, 0.35);
+}
+
+.city-pill small {
+  color: #9a7566;
+}
+
+.city-record {
+  background: rgba(105, 68, 54, 0.04);
+  border-color: rgba(105, 68, 54, 0.1);
+}
+
+.city-record.is-highlighted {
+  background: rgba(205, 117, 82, 0.13);
+  border-color: rgba(174, 89, 60, 0.38);
+  box-shadow: 0 0 0 3px rgba(191, 103, 72, 0.08);
+}
+
+.city-record h4 {
+  color: #432d26;
+}
+
+.city-record h4 span,
+.city-record time {
+  color: #a5533b;
+}
+
+.city-record p {
+  color: #735b50;
+}
+
+.city-record__meta {
+  color: #8f6a5b;
+}
+
+.photo-tile {
+  background: #ead5c7;
+  border-color: rgba(105, 68, 54, 0.13);
+}
+
+.photo-tile::after {
+  background: linear-gradient(180deg, transparent 55%, rgba(52, 31, 25, 0.6));
+}
+
+.photo-tile__missing {
+  color: #8b6e61;
+}
+
+.drawer-notes {
+  color: #624b42;
+}
+
+.drawer-empty-inline {
+  color: #82695e;
+  background: rgba(105, 68, 54, 0.035);
+  border-color: rgba(105, 68, 54, 0.13);
+}
+
+.drawer-empty-state {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(220, 143, 103, 0.16), transparent 50%),
+    rgba(105, 68, 54, 0.035);
+  border-color: rgba(105, 68, 54, 0.11);
+}
+
+.drawer-empty-state__icon {
+  color: #a5533b;
+  background: rgba(190, 101, 70, 0.1);
+  border-color: rgba(168, 86, 59, 0.18);
+}
+
+.drawer-empty-state h3 {
+  color: #3f2a24;
+}
+
+.drawer-empty-state p {
+  color: #7c6358;
+}
+
+.photo-lightbox {
+  color: #38251f;
+  background: rgba(255, 250, 246, 0.985);
+  border-color: rgba(105, 68, 54, 0.17);
+  box-shadow: 0 28px 90px rgba(60, 32, 23, 0.28);
+}
+
+.photo-lightbox::backdrop {
+  background: rgba(55, 33, 27, 0.66);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.lightbox-media {
+  background:
+    radial-gradient(circle at 50% 40%, rgba(221, 145, 104, 0.19), transparent 46%),
+    #ead5c7;
+}
+
+.lightbox-error {
+  color: #806458;
+}
+
+.lightbox-figure figcaption {
+  color: #72594f;
+}
+
+#lightbox-counter {
+  color: #9a7a6c;
+}
+
+.lightbox-close,
+.lightbox-nav {
+  color: #6e544a;
+  background: rgba(255, 249, 244, 0.88);
+  border-color: rgba(105, 68, 54, 0.16);
+}
+
+.lightbox-close:hover,
+.lightbox-nav:hover {
+  color: #fffaf6;
+  background: #b75f42;
+}
+
+@media (max-width: 760px) {
+  .travel-cosmos {
+    -webkit-mask-image: radial-gradient(
+      circle at 50% 48%,
+      transparent 0 37%,
+      #000 52%
+    );
+    mask-image: radial-gradient(circle at 50% 48%, transparent 0 37%, #000 52%);
   }
 }
