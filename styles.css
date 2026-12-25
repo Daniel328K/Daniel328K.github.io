@@ -240,17 +240,17 @@ svg {
 
 .avatar-wrap {
   position: relative;
-  width: 136px;
-  height: 136px;
+  width: 180px;
+  height: 180px;
   margin-bottom: clamp(22px, 3.4vh, 36px);
 }
 
 .avatar-wrap::before {
   content: "";
   position: absolute;
-  inset: -8px;
+  inset: -9px;
   border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 42px 42px 42px 12px;
+  border-radius: 46px 46px 46px 12px;
   transform: rotate(-3deg);
 }
 
@@ -259,17 +259,18 @@ svg {
   height: 100%;
   display: block;
   object-fit: cover;
+  image-rendering: auto;
   background: #e9a87f;
   border: 3px solid rgba(255, 255, 255, 0.12);
-  border-radius: 38px 38px 38px 10px;
+  border-radius: 42px 42px 42px 10px;
 }
 
 .avatar-status {
   position: absolute;
   right: -3px;
   bottom: 8px;
-  width: 21px;
-  height: 21px;
+  width: 22px;
+  height: 22px;
   background: #5fbe7f;
   border: 5px solid var(--forest);
   border-radius: 50%;
