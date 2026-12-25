@@ -51,8 +51,6 @@
     drawer: document.querySelector("#travel-drawer"),
     drawerContent: document.querySelector("#drawer-content"),
     drawerClose: document.querySelector("#drawer-close"),
-    drawerCode: document.querySelector("#drawer-country-code"),
-    drawerStatusLabel: document.querySelector("#drawer-status-label"),
     scrim: document.querySelector("#drawer-scrim"),
     lightbox: document.querySelector("#photo-lightbox"),
     lightboxImage: document.querySelector("#lightbox-image"),
@@ -389,7 +387,6 @@
 
       if (!Number.isNaN(date.getTime())) {
         return new Intl.DateTimeFormat("en", {
-          day: "numeric",
           month: "short",
           year: "numeric",
           timeZone: "UTC",
@@ -636,50 +633,52 @@
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#dfa253";
+      return "rgba(115, 215, 255, 0.78)";
     }
 
     if (isCountryVisited(code)) {
-      return state.hoveredCountryCode === code ? "#df8766" : "#c96a4c";
+      return state.hoveredCountryCode === code
+        ? "rgba(76, 191, 247, 0.66)"
+        : "rgba(43, 148, 219, 0.48)";
     }
 
     if (state.hoveredCountryCode === code) {
-      return "#b7856e";
+      return "rgba(88, 179, 233, 0.48)";
     }
 
-    return "#c9a48e";
+    return "rgba(49, 126, 184, 0.32)";
   }
 
   function getPolygonSideColor(feature) {
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "rgba(204, 139, 59, 0.88)";
+      return "rgba(58, 174, 236, 0.9)";
     }
 
     if (isCountryVisited(code)) {
-      return "rgba(158, 76, 54, 0.82)";
+      return "rgba(34, 128, 196, 0.84)";
     }
 
-    return "rgba(120, 83, 68, 0.75)";
+    return "rgba(27, 96, 151, 0.78)";
   }
 
   function getPolygonStrokeColor(feature) {
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#724129";
+      return "#b9efff";
     }
 
     if (isCountryVisited(code)) {
-      return "rgba(108, 57, 43, 0.86)";
+      return "rgba(126, 214, 250, 0.88)";
     }
 
     if (state.hoveredCountryCode === code) {
-      return "rgba(95, 64, 53, 0.76)";
+      return "rgba(154, 227, 255, 0.9)";
     }
 
-    return "rgba(102, 70, 58, 0.48)";
+    return "rgba(27, 92, 145, 0.86)";
   }
 
   function getPolygonAltitude(feature) {
@@ -705,21 +704,21 @@
     const code = datum?.countryCode ?? getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#874820";
+      return "#7fe2ff";
     }
 
     if (isCountryVisited(code)) {
-      return "#9f4b35";
+      return "#38b5ef";
     }
 
     if (
       state.hoveredMicrostateCode === code ||
       state.hoveredCountryCode === code
     ) {
-      return "#5f382d";
+      return "#c5f3ff";
     }
 
-    return "rgba(104, 73, 61, 0.82)";
+    return "rgba(47, 142, 204, 0.88)";
   }
 
   function getMicrostateRadius(datum) {
@@ -746,14 +745,14 @@
     }
 
     if (state.hoveredPointKey === point.key) {
-      return "#5f382d";
+      return "#d8f7ff";
     }
 
     if (state.selectedCode === point.countryCode) {
-      return state.activeCityIndex === point.cityIndex ? "#6f3c24" : "#874820";
+      return state.activeCityIndex === point.cityIndex ? "#a2edff" : "#58ceff";
     }
 
-    return "#b96245";
+    return "#62d8ff";
   }
 
   function getPointRadius(point) {
@@ -816,11 +815,11 @@
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
           return (progress) =>
-            `rgba(173, 100, 43, ${Math.max(0, 0.82 * (1 - progress)).toFixed(3)})`;
+            `rgba(117, 224, 255, ${Math.max(0, 0.88 * (1 - progress)).toFixed(3)})`;
         }
 
         return (progress) =>
-          `rgba(180, 90, 62, ${Math.max(0, 0.68 * (1 - progress)).toFixed(3)})`;
+          `rgba(77, 197, 247, ${Math.max(0, 0.76 * (1 - progress)).toFixed(3)})`;
       });
   }
 
@@ -1019,10 +1018,6 @@
     );
 
     state.drawerPhotos = photos;
-    dom.drawerCode.textContent = identity.codeLabel;
-    dom.drawerStatusLabel.textContent = visited
-      ? "VISITED COUNTRY"
-      : "UNVISITED COUNTRY";
 
     const hero = `
       <div class="drawer-country-hero">
@@ -1155,9 +1150,6 @@
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="photo-tile__caption">${escapeHTML(
-                    photo.caption,
-                  )}</span>
                   <span class="photo-tile__missing">Photo unavailable<br />${escapeHTML(
                     photo.src,
                   )}</span>
@@ -1267,17 +1259,30 @@
     });
   }
 
+  function getDefaultCityIndex(cities) {
+    if (!cities.length) {
+      return null;
+    }
+
+    return cities.reduce(
+      (bestIndex, city, index) =>
+        city.photos.length > cities[bestIndex].photos.length
+          ? index
+          : bestIndex,
+      0,
+    );
+  }
+
   function renderDrawer(identity, record, activeCityIndex = null) {
     const visited = record?.visited === true;
     const cities = record?.cities ?? [];
+    const defaultCityIndex = getDefaultCityIndex(cities);
     const resolvedCityIndex =
       Number.isInteger(activeCityIndex) &&
       activeCityIndex >= 0 &&
       activeCityIndex < cities.length
         ? activeCityIndex
-        : cities.length
-          ? 0
-          : null;
+        : defaultCityIndex;
     const activeCity =
       resolvedCityIndex === null ? null : cities[resolvedCityIndex];
     const photos = activeCity?.photos ?? [];
@@ -1286,10 +1291,6 @@
 
     state.activeCityIndex = resolvedCityIndex;
     state.drawerPhotos = photos;
-    dom.drawerCode.textContent = identity.codeLabel;
-    dom.drawerStatusLabel.textContent = visited
-      ? "VISITED COUNTRY"
-      : "UNVISITED COUNTRY";
 
     const hero = `
       <div class="drawer-country-hero">
@@ -1350,10 +1351,17 @@
           .join("")}</div>`
       : `<p class="drawer-empty-inline">Travel dates have not been added to this record yet.</p>`;
 
-    const cityPillsMarkup = cities.length
-      ? `<div class="city-pills">${cities
+    const orderedCities = cities
+      .map((city, index) => ({ city, index }))
+      .sort(
+        (a, b) =>
+          b.city.photos.length - a.city.photos.length || a.index - b.index,
+      );
+
+    const cityPillsMarkup = orderedCities.length
+      ? `<div class="city-pills">${orderedCities
           .map(
-            (city, index) => `
+            ({ city, index }) => `
               <button
                 class="city-pill ${
                   index === resolvedCityIndex ? "is-active" : ""
@@ -1387,9 +1395,6 @@
                     loading="lazy"
                     decoding="async"
                   />
-                  <span class="photo-tile__caption">${escapeHTML(
-                    photo.caption,
-                  )}</span>
                   <span class="photo-tile__missing">Photo unavailable<br />${escapeHTML(
                     photo.src,
                   )}</span>
@@ -1410,14 +1415,9 @@
             firstDate && lastDate && lastDate !== firstDate
               ? `${firstDate} – ${lastDate}`
               : firstDate || lastDate || "Undated";
-          const cityMeta = [
-            `${activeCity.photos.length} photo${
-              activeCity.photos.length === 1 ? "" : "s"
-            }`,
-            activeCity.lat !== null && activeCity.lng !== null
-              ? "Located on the globe"
-              : "",
-          ].filter(Boolean);
+          const cityMeta = `${activeCity.photos.length} photo${
+            activeCity.photos.length === 1 ? "" : "s"
+          }`;
 
           return `
             <section class="drawer-section" aria-labelledby="city-journal-title">
@@ -1432,13 +1432,6 @@
                 <div class="city-record__top">
                   <h4>
                     ${escapeHTML(activeCity.name)}
-                    ${
-                      activeCity.nameZh &&
-                      activeCity.nameZh.toLowerCase() !==
-                        activeCity.name.toLowerCase()
-                        ? `<span lang="zh-CN">${escapeHTML(activeCity.nameZh)}</span>`
-                        : ""
-                    }
                   </h4>
                   <time>${escapeHTML(dateRange)}</time>
                 </div>
@@ -1448,11 +1441,7 @@
                     : ""
                 }
                 <span class="city-record__meta">
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 21s6-5.4 6-11a6 6 0 1 0-12 0c0 5.6 6 11 6 11Z" />
-                    <circle cx="12" cy="10" r="2" />
-                  </svg>
-                  ${escapeHTML(cityMeta.join(" / "))}
+                  ${escapeHTML(cityMeta)}
                 </span>
                 <div class="city-record__gallery">
                   ${galleryMarkup}
@@ -1593,7 +1582,7 @@
 
     const initialCityIndex =
       cityIndex ??
-      (record?.cities?.length ? 0 : null);
+      getDefaultCityIndex(record?.cities ?? []);
 
     state.selectedCode = code;
     state.activeCityIndex = initialCityIndex;
@@ -2080,11 +2069,11 @@
     globe
       .width(Math.max(1, rect.width))
       .height(Math.max(1, rect.height))
-      .backgroundColor("#ead3c2")
+      .backgroundColor("#eaf6fc")
       .globeImageUrl(TEXTURE_URLS.earth)
       .bumpImageUrl(TEXTURE_URLS.bump)
       .showAtmosphere(true)
-      .atmosphereColor("#dd8763")
+      .atmosphereColor("#6fcaff")
       .atmosphereAltitude(0.18)
       .showGraticules(true)
       .polygonsData(state.countries)
@@ -2118,10 +2107,12 @@
       .ringRepeatPeriod(2100)
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
-          return (progress) => `rgba(173, 100, 43, ${0.82 * (1 - progress)})`;
+          return (progress) =>
+            `rgba(117, 224, 255, ${Math.max(0, 0.88 * (1 - progress)).toFixed(3)})`;
         }
 
-        return (progress) => `rgba(180, 90, 62, ${0.68 * (1 - progress)})`;
+        return (progress) =>
+          `rgba(77, 197, 247, ${Math.max(0, 0.76 * (1 - progress)).toFixed(3)})`;
       })
       .onGlobeReady(markGlobeReady);
 
@@ -2135,9 +2126,9 @@
 
     const material = globe.globeMaterial();
     if (material) {
-      material.color?.set("#e5c4af");
-      material.emissive?.set("#3a221b");
-      material.specular?.set("#a06b54");
+      material.color?.set("#d9efff");
+      material.emissive?.set("#082941");
+      material.specular?.set("#8bcded");
       if ("emissiveIntensity" in material) {
         material.emissiveIntensity = 0.3;
       }
