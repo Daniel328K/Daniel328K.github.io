@@ -1,11 +1,11 @@
 (() => {
   "use strict";
 
-  const DATA_URL = "data/travel.json";
-  const COUNTRIES_URL = "data/countries.geojson";
+  const DATA_URL = "data/travel.json?v=20261225-5";
+  const COUNTRIES_URL = "data/countries-lite.geojson?v=20261225-5";
   const TEXTURE_URLS = {
-    earth: "assets/travel/textures/earth-blue-marble.jpg",
-    bump: "assets/travel/textures/earth-topology.png",
+    earth: "assets/travel/textures/earth-blue-marble-2048.jpg",
+    bump: "assets/travel/textures/earth-topology-1024.jpg",
   };
   const MICROSTATE_CODES = new Set([
     "AD",
@@ -541,7 +541,7 @@
 
     try {
       const response = await fetch(url, {
-        cache: "no-store",
+        cache: "force-cache",
         signal: controller?.signal,
       });
 
@@ -2081,7 +2081,7 @@
       .polygonSideColor((feature) => getPolygonSideColor(feature))
       .polygonStrokeColor((feature) => getPolygonStrokeColor(feature))
       .polygonAltitude((feature) => getPolygonAltitude(feature))
-      .polygonCapCurvatureResolution(3)
+      .polygonCapCurvatureResolution(5)
       .polygonsTransitionDuration(360)
       .polygonLabel((feature) => polygonLabel(feature))
       .onPolygonHover((feature) => handlePolygonHover(feature))
