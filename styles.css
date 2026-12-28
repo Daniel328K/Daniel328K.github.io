@@ -307,13 +307,14 @@ svg {
 }
 
 .profile-facts {
-  margin: clamp(25px, 4.5vh, 45px) 0 0;
+  margin: clamp(10px, 2vh, 18px) 0 0;
   flex: 1 1 auto;
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: clamp(17px, 2.8vh, 29px);
+  justify-content: space-evenly;
+  gap: clamp(12px, 2vh, 20px);
+  overflow: visible;
 }
 
 .fact-item {
@@ -386,17 +387,21 @@ svg {
 
 .profile-footer {
   margin-top: 20px;
+  flex: 0 0 auto;
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 6px 10px;
   color: rgba(247, 243, 233, 0.36);
   font-size: 9px;
   font-weight: 650;
   letter-spacing: 0.08em;
+  line-height: 1.4;
   text-transform: uppercase;
 }
 
 .footer-line {
+  flex: 0 0 18px;
   width: 18px;
   height: 1px;
   background: currentColor;
@@ -2065,6 +2070,11 @@ body.home-page .fact-item dd a::after {
 
 body.home-page .fact-item dd a:hover {
   color: #32789b;
+}
+
+body.home-page .fact-item .current-role-value,
+body.home-page .experience-card.featured h3 {
+  color: var(--ink);
 }
 
 body.home-page .content-scroll {

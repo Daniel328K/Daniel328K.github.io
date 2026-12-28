@@ -681,8 +681,8 @@
           "id": "beijing",
           "name": "Beijing",
           "nameZh": "北京",
-          "lat": 39.916695,
-          "lng": 116.434321,
+          "lat": 39.908891,
+          "lng": 116.434067,
           "visitDate": "2019-02-14",
           "firstVisit": "2019-02-14",
           "lastVisit": "2026-07-04",
@@ -4782,8 +4782,8 @@
           "id": "rome",
           "name": "Rome",
           "nameZh": "罗马",
-          "lat": 41.883882,
-          "lng": 12.475178,
+          "lat": 41.88375,
+          "lng": 12.48345,
           "visitDate": "2025-02-08",
           "firstVisit": "2025-02-08",
           "lastVisit": "2025-02-09",
@@ -4914,24 +4914,6 @@
               "lat": 41.884034,
               "lng": 12.466678,
               "thumb": "assets/travel/thumbs/it/rome/20250209-150737-79CBFDF1.webp"
-            },
-            {
-              "src": "assets/travel/photos/it/rome/20250209-165736-F720AAFD.jpg",
-              "takenAt": "2025-02-09T16:57:36",
-              "caption": "Feb 2025",
-              "alt": "Rome travel photo, Feb 2025",
-              "lat": 41.900053,
-              "lng": 12.450192,
-              "thumb": "assets/travel/thumbs/it/rome/20250209-165736-F720AAFD.webp"
-            },
-            {
-              "src": "assets/travel/photos/it/rome/20250209-171612-14B8DEB8.jpg",
-              "takenAt": "2025-02-09T17:16:12",
-              "caption": "Feb 2025",
-              "alt": "Rome travel photo, Feb 2025",
-              "lat": 41.900144,
-              "lng": 12.450672,
-              "thumb": "assets/travel/thumbs/it/rome/20250209-171612-14B8DEB8.webp"
             }
           ]
         }
@@ -7906,6 +7888,64 @@
         }
       ],
       "tripCount": 3
+    },
+    {
+      "countryCode": "VA",
+      "countryNameEn": "Vatican City",
+      "countryNameZh": "梵蒂冈",
+      "continent": "Europe",
+      "visited": true,
+      "cities": [
+        {
+          "id": "vatican-city",
+          "name": "Vatican City",
+          "nameZh": "梵蒂冈城",
+          "lat": 41.900098,
+          "lng": 12.450432,
+          "visitDate": "2025-02-09",
+          "firstVisit": "2025-02-09",
+          "lastVisit": "2025-02-09",
+          "note": "",
+          "photos": [
+            {
+              "src": "assets/travel/photos/va/vatican-city/20250209-165736-F720AAFD.jpg",
+              "takenAt": "2025-02-09T16:57:36",
+              "caption": "Feb 2025",
+              "alt": "Vatican City travel photo, Feb 2025",
+              "lat": 41.900053,
+              "lng": 12.450192,
+              "thumb": "assets/travel/thumbs/va/vatican-city/20250209-165736-F720AAFD.webp"
+            },
+            {
+              "src": "assets/travel/photos/va/vatican-city/20250209-171612-14B8DEB8.jpg",
+              "takenAt": "2025-02-09T17:16:12",
+              "caption": "Feb 2025",
+              "alt": "Vatican City travel photo, Feb 2025",
+              "lat": 41.900144,
+              "lng": 12.450672,
+              "thumb": "assets/travel/thumbs/va/vatican-city/20250209-171612-14B8DEB8.webp"
+            }
+          ]
+        }
+      ],
+      "photos": [],
+      "notes": "",
+      "visitDate": "2025-02-09",
+      "visitDates": [
+        "2025-02-09"
+      ],
+      "visits": [
+        {
+          "date": "2025-02-09",
+          "endDate": "2025-02-09",
+          "cities": [
+            "Vatican City"
+          ],
+          "notes": "",
+          "photos": []
+        }
+      ],
+      "tripCount": 1
     }
   ],
   "recordTemplate": {

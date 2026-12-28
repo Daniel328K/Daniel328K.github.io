@@ -1,8 +1,8 @@
 (() => {
   "use strict";
 
-  const DATA_URL = "data/travel.json?v=20261228-5";
-  const COUNTRIES_URL = "data/countries-lite.geojson?v=20261228-5";
+  const DATA_URL = "data/travel.json?v=20261228-6";
+  const COUNTRIES_URL = "data/countries-lite.geojson?v=20261228-6";
   const TEXTURE_URLS = {
     earth: "assets/travel/textures/earth-blue-marble-2048.jpg",
     bump: "assets/travel/textures/earth-topology-1024.jpg",
@@ -30,8 +30,11 @@
     "WS",
   ]);
   const INITIAL_VIEW = { lat: 21, lng: 66, altitude: 2.05 };
+  const COMPACT_ALTITUDE = 2.56;
+  const WIDE_ALTITUDE = 1.75;
   const INTERACTION_RESUME_DELAY = 2600;
   const WHEEL_RESUME_DELAY = 850;
+  const MULTITOUCH_CLICK_GUARD = 750;
   const DATA_TIMEOUT = 25000;
   const STARTUP_TIMEOUT = 40000;
   const GLOBE_READY_GRACE = 4500;
@@ -706,22 +709,29 @@
     const feature = getMicrostateFeature(datum);
     const code = datum?.countryCode ?? getFeatureCode(feature);
 
-    if (state.selectedCode === code) {
-      return "#e0d7ff";
+    if (isCountryVisited(code)) {
+      if (state.selectedCode === code) {
+        return "#e0d7ff";
+      }
+
+      return state.hoveredMicrostateCode === code ||
+        state.hoveredCountryCode === code
+        ? "#f0ebff"
+        : "#ad96f5";
     }
 
-    if (isCountryVisited(code)) {
-      return "#ad96f5";
+    if (state.selectedCode === code) {
+      return "#7fe2ff";
     }
 
     if (
       state.hoveredMicrostateCode === code ||
       state.hoveredCountryCode === code
     ) {
-      return "#f0ebff";
+      return "#c5f3ff";
     }
 
-    return "rgba(143, 148, 235, 0.92)";
+    return "rgba(47, 142, 204, 0.88)";
   }
 
   function getMicrostateRadius(datum) {
@@ -748,14 +758,14 @@
     }
 
     if (state.hoveredPointKey === point.key) {
-      return "#d8f7ff";
+      return "#f0ebff";
     }
 
     if (state.selectedCode === point.countryCode) {
-      return state.activeCityIndex === point.cityIndex ? "#a2edff" : "#58ceff";
+      return state.activeCityIndex === point.cityIndex ? "#e0d7ff" : "#b9a4f7";
     }
 
-    return "#62d8ff";
+    return "#ad96f5";
   }
 
   function getPointRadius(point) {
@@ -777,21 +787,25 @@
   function getPointAltitude(point) {
     if (point.kind === "country") {
       if (state.hoveredPointKey === point.key) {
-        return 0.029;
+        return 0.034;
       }
 
-      return state.selectedCode === point.countryCode ? 0.022 : 0.015;
+      if (state.selectedCode === point.countryCode) {
+        return 0.032;
+      }
+
+      return isCountryVisited(point.countryCode) ? 0.03 : 0.018;
     }
 
     if (state.hoveredPointKey === point.key) {
-      return 0.028;
+      return 0.035;
     }
 
     if (state.selectedCode === point.countryCode) {
-      return 0.021;
+      return 0.031;
     }
 
-    return 0.013;
+    return 0.028;
   }
 
   function refreshPolygonStyles() {
@@ -818,11 +832,11 @@
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
           return (progress) =>
-            `rgba(117, 224, 255, ${Math.max(0, 0.88 * (1 - progress)).toFixed(3)})`;
+            `rgba(224, 215, 255, ${Math.max(0, 0.9 * (1 - progress)).toFixed(3)})`;
         }
 
         return (progress) =>
-          `rgba(77, 197, 247, ${Math.max(0, 0.76 * (1 - progress)).toFixed(3)})`;
+          `rgba(173, 150, 245, ${Math.max(0, 0.8 * (1 - progress)).toFixed(3)})`;
       });
   }
 
@@ -920,7 +934,7 @@
   }
 
   function handlePointClick(point) {
-    if (!point) {
+    if (!point || performance.now() < state.pointClickGuardUntil) {
       return;
     }
 
@@ -1710,11 +1724,23 @@
 
   function getInitialView() {
     const rect = dom.viewport.getBoundingClientRect();
-    const isCompact = rect.width <= 760;
+    let altitude = INITIAL_VIEW.altitude;
+
+    if (rect.width <= 760) {
+      altitude = COMPACT_ALTITUDE;
+    } else {
+      const wideProgress = Math.min(
+        1,
+        Math.max(0, (rect.width - 760) / (1100 - 760)),
+      );
+      altitude =
+        INITIAL_VIEW.altitude +
+        (WIDE_ALTITUDE - INITIAL_VIEW.altitude) * wideProgress;
+    }
 
     return {
       ...INITIAL_VIEW,
-      altitude: isCompact ? 2.56 : INITIAL_VIEW.altitude,
+      altitude,
     };
   }
 
@@ -1812,10 +1838,25 @@
     });
 
     let pointerStartedOnGlobe = false;
+    let multiTouchGesture = false;
+    const activePointers = new Set();
+
+    const suppressGlobeClicks = (delay = MULTITOUCH_CLICK_GUARD) => {
+      state.pointClickGuardUntil = Math.max(
+        state.pointClickGuardUntil,
+        performance.now() + delay,
+      );
+    };
 
     dom.viewport.addEventListener(
       "pointerdown",
-      () => {
+      (event) => {
+        activePointers.add(event.pointerId);
+        if (activePointers.size > 1) {
+          multiTouchGesture = true;
+          suppressGlobeClicks();
+        }
+
         pointerStartedOnGlobe = true;
         state.isInteracting = true;
         state.interactionCooldown = false;
@@ -1825,7 +1866,20 @@
       { passive: true },
     );
 
-    const releasePointer = () => {
+    const releasePointer = (event) => {
+      if (event?.pointerId !== undefined) {
+        activePointers.delete(event.pointerId);
+      }
+
+      const wasMultiTouch = multiTouchGesture;
+      if (activePointers.size === 0) {
+        multiTouchGesture = false;
+      }
+
+      if (wasMultiTouch || activePointers.size > 0) {
+        suppressGlobeClicks();
+      }
+
       if (!pointerStartedOnGlobe) {
         return;
       }
@@ -1837,6 +1891,31 @@
 
     window.addEventListener("pointerup", releasePointer, { passive: true });
     window.addEventListener("pointercancel", releasePointer, { passive: true });
+
+    dom.viewport.addEventListener(
+      "touchstart",
+      (event) => {
+        if (event.touches.length > 1) {
+          multiTouchGesture = true;
+          suppressGlobeClicks();
+        }
+      },
+      { passive: true },
+    );
+
+    dom.viewport.addEventListener(
+      "touchend",
+      (event) => {
+        if (multiTouchGesture || event.touches.length > 0) {
+          suppressGlobeClicks();
+        }
+
+        if (event.touches.length === 0) {
+          multiTouchGesture = false;
+        }
+      },
+      { passive: true },
+    );
 
     dom.viewport.addEventListener(
       "wheel",
@@ -2103,7 +2182,7 @@
       .ringsData(state.cityPoints)
       .ringLat("lat")
       .ringLng("lng")
-      .ringAltitude(0.012)
+      .ringAltitude(0.029)
       .ringResolution(48)
       .ringMaxRadius(0.8)
       .ringPropagationSpeed(1.25)
@@ -2111,11 +2190,11 @@
       .ringColor((point) => {
         if (state.selectedCode === point.countryCode) {
           return (progress) =>
-            `rgba(117, 224, 255, ${Math.max(0, 0.88 * (1 - progress)).toFixed(3)})`;
+            `rgba(224, 215, 255, ${Math.max(0, 0.9 * (1 - progress)).toFixed(3)})`;
         }
 
         return (progress) =>
-          `rgba(77, 197, 247, ${Math.max(0, 0.76 * (1 - progress)).toFixed(3)})`;
+          `rgba(173, 150, 245, ${Math.max(0, 0.8 * (1 - progress)).toFixed(3)})`;
       })
       .onGlobeReady(markGlobeReady);
 
@@ -2131,12 +2210,12 @@
     if (material) {
       material.color?.set("#d9efff");
       material.emissive?.set("#082941");
-      material.specular?.set("#8bcded");
+      material.specular?.set("#000000");
       if ("emissiveIntensity" in material) {
         material.emissiveIntensity = 0.3;
       }
       if ("shininess" in material) {
-        material.shininess = 16;
+        material.shininess = 0;
       }
       if ("bumpScale" in material) {
         material.bumpScale = 1.4;

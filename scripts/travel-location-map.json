@@ -21,7 +21,8 @@
     "PL": { "name": "Poland", "nameZh": "波兰", "continent": "Europe" },
     "SK": { "name": "Slovakia", "nameZh": "斯洛伐克", "continent": "Europe" },
     "TH": { "name": "Thailand", "nameZh": "泰国", "continent": "Asia" },
-    "TW": { "name": "Taiwan", "nameZh": "台湾", "continent": "Asia" }
+    "TW": { "name": "Taiwan", "nameZh": "台湾", "continent": "Asia" },
+    "VA": { "name": "Vatican City", "nameZh": "梵蒂冈", "continent": "Europe" }
   },
   "cities": {
     "al|tirana": { "name": "Tirana", "nameZh": "地拉那" },
@@ -103,6 +104,7 @@
     "tw|taipei": { "name": "Taipei", "nameZh": "台北" },
     "tw|taoyuan": { "name": "Taoyuan", "nameZh": "桃园" },
     "tw|yuchi": { "name": "Yuchi", "nameZh": "鱼池" },
+    "va|vatican-city": { "name": "Vatican City", "nameZh": "梵蒂冈城" },
     "th|bangkok": { "name": "Bangkok", "nameZh": "曼谷" },
     "th|chiang-khong": { "name": "Chiang Khong", "nameZh": "清孔" },
     "th|chiang-mai": { "name": "Chiang Mai", "nameZh": "清迈" },
