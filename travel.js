@@ -1,8 +1,8 @@
 (() => {
   "use strict";
 
-  const DATA_URL = "data/travel.json?v=20261225-5";
-  const COUNTRIES_URL = "data/countries-lite.geojson?v=20261225-5";
+  const DATA_URL = "data/travel.json?v=20261228-5";
+  const COUNTRIES_URL = "data/countries-lite.geojson?v=20261228-5";
   const TEXTURE_URLS = {
     earth: "assets/travel/textures/earth-blue-marble-2048.jpg",
     bump: "assets/travel/textures/earth-topology-1024.jpg",
@@ -29,7 +29,7 @@
     "VA",
     "WS",
   ]);
-  const INITIAL_VIEW = { lat: 21, lng: 105, altitude: 2.05 };
+  const INITIAL_VIEW = { lat: 21, lng: 66, altitude: 2.05 };
   const INTERACTION_RESUME_DELAY = 2600;
   const WHEEL_RESUME_DELAY = 850;
   const DATA_TIMEOUT = 25000;
@@ -154,6 +154,7 @@
         if (typeof photo === "string") {
           return {
             src: safeAssetUrl(photo),
+            thumb: "",
             caption: `Travel photo ${index + 1}`,
             alt: `Travel photo ${index + 1}`,
             takenAt: "",
@@ -169,11 +170,13 @@
           return null;
         }
 
+        const thumb = safeAssetUrl(photo.thumb ?? photo.thumbnail ?? "");
         const caption = String(photo.caption ?? photo.title ?? "").trim();
         const alt = String(photo.alt ?? caption ?? `Travel photo ${index + 1}`).trim();
 
         return {
           src,
+          thumb,
           caption: caption || `Travel photo ${index + 1}`,
           alt: alt || `Travel photo ${index + 1}`,
           takenAt: String(photo.takenAt ?? photo.date ?? "").trim(),
@@ -685,14 +688,14 @@
     const code = getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return 0.017;
+      return 0.022;
     }
 
     if (isCountryVisited(code)) {
-      return 0.009;
+      return 0.014;
     }
 
-    return 0.004;
+    return 0.01;
   }
 
   function getMicrostateFeature(datum) {
@@ -704,21 +707,21 @@
     const code = datum?.countryCode ?? getFeatureCode(feature);
 
     if (state.selectedCode === code) {
-      return "#7fe2ff";
+      return "#e0d7ff";
     }
 
     if (isCountryVisited(code)) {
-      return "#38b5ef";
+      return "#ad96f5";
     }
 
     if (
       state.hoveredMicrostateCode === code ||
       state.hoveredCountryCode === code
     ) {
-      return "#c5f3ff";
+      return "#f0ebff";
     }
 
-    return "rgba(47, 142, 204, 0.88)";
+    return "rgba(143, 148, 235, 0.92)";
   }
 
   function getMicrostateRadius(datum) {
@@ -1145,7 +1148,7 @@
                   aria-label="Open photo: ${escapeHTML(photo.caption)}"
                 >
                   <img
-                    src="${escapeHTML(photo.src)}"
+                    src="${escapeHTML(photo.thumb || photo.src)}"
                     alt="${escapeHTML(photo.alt)}"
                     loading="lazy"
                     decoding="async"
@@ -1390,7 +1393,7 @@
                   aria-label="Open photo: ${escapeHTML(photo.caption)}"
                 >
                   <img
-                    src="${escapeHTML(photo.src)}"
+                    src="${escapeHTML(photo.thumb || photo.src)}"
                     alt="${escapeHTML(photo.alt)}"
                     loading="lazy"
                     decoding="async"

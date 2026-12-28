@@ -40,6 +40,11 @@ They are resized, rotated according to EXIF orientation, and have metadata such 
 GPS stripped. The original full-size static images are kept outside the repository
 and are not loaded by the browser.
 
+The photo grid loads 480px WebP thumbnails from
+`assets/travel/thumbs/<country>/<city>/`. Selecting a thumbnail opens the existing
+1600px JPEG in the lightbox, so the grid stays fast without reducing the full-photo
+viewing resolution.
+
 iCloud Live Photos are represented by their still JPEG image. Their companion MOV
 videos are not copied into the website assets. Photos whose location cannot be
 determined from GPS or a reliable same-trip time neighbor stay in the local
